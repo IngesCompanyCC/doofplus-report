@@ -233,6 +233,7 @@ u20241f733 &nbsp; &nbsp; Zavaleta Gutierrez, Rodolfo Martin
 | 4.8.52 | 28/11/2026 | Zavaleta Gutierrez, Rodolfo Martin | Student Outcome: acciones del AV1 y de la TB2 de Angulo Ramírez, Marcelo Martín y de Yarleque Ruiz, Cristina Marcela, según el Registro de Versiones y sus commits. |
 | 4.8.53 | 27/11/2026 | Angulo Ramírez, Marcelo Martín | Capítulo V: 5.3.1 con el Diseño de entrevista, marcando el contenido en base al actual sprint y 5.3.2 con el video actualizado junto con el registro de estos. |
 | 4.8.54 | 27/11/2026 | Angulo Ramírez, Marcelo Martín | Capítulo V: 5.3.2 con los resúmenes de los entrevistados, revisando y corrigiendo inconsistencias en la redacción. |
+| 4.8.55 | 28/11/2026 | Zavaleta Gutierrez, Rodolfo Martin | Project Report Collaboration Insights: bloques de las entregas AV1 y TB2 con las actividades, los commits de cada integrante y la captura de Contributors; el bloque de la TB1 lleva su título. |
 
 
 ---
@@ -245,7 +246,25 @@ https://github.com/IngesCompanyCC
 **Link del repositorio del Informe:**
 https://github.com/IngesCompanyCC/doofplus-report.git
 
-El informe se elabora bajo el enfoque Docs-as-Code en el repositorio del informe, siguiendo GitFlow: cada capítulo se redacta en su rama `feature/chapter<n>` (y el README en `feature/README`), que se integra en `develop` y, para cada entrega, en `main`. Los cinco integrantes participaron en la elaboración del informe. La siguiente tabla resume sus commits en el repositorio hasta la entrega del TB1 (sin contar los commits de merge):
+El informe se elabora bajo el enfoque Docs-as-Code en el repositorio del informe, siguiendo GitFlow: cada capítulo se redacta en su rama `feature/chapter<n>` (y el README en `feature/README`), que se integra en `develop` y, para cada entrega, en `main`. Los cinco integrantes participaron en la elaboración del informe. Para cada entrega se describen las actividades de elaboración del informe, los commits de cada integrante en `main` (sin contar los commits de merge) y la captura de *Insights › Contributors* (https://github.com/IngesCompanyCC/doofplus-report/graphs/contributors).
+
+**Entrega AV1**
+
+Para la entrega AV1 (hasta el 21/09/2026) se creó el repositorio del informe con su estructura de capítulos e imágenes, y se redactaron la carátula, el Registro de Versiones, los Capítulos I a IV y la sección 5.1 y el Sprint 1 del Capítulo V, junto con el primer Landing Page. Cada integrante trabajó su parte en las ramas `feature/chapter<n>`: Angulo Ramírez, Marcelo Martín y Rojas Ambicho, Nestor Daniel concentraron sus commits en el Capítulo IV; Zavaleta Gutierrez, Rodolfo Martin creó el repositorio y el README y redactó partes de los Capítulos I, II y IV; Yarleque Ruiz, Cristina Marcela trabajó los Capítulos II y IV; y Cobades Zamora, Yhoshua Hebert dio formato a las tablas para la exportación a PDF y redactó el Capítulo V. La siguiente tabla resume los commits de cada integrante hasta esa entrega:
+
+| Team Member | GitHub Username | Commits |
+|---|---|:---:|
+| Zavaleta Gutierrez, Rodolfo Martin | gutierrezrodolfo360-bit | 36 |
+| Angulo Ramírez, Marcelo Martín | Zock2005 | 32 |
+| Rojas Ambicho, Nestor Daniel | danRO-20 | 26 |
+| Yarleque Ruiz, Cristina Marcela | Cris06luna | 16 |
+| Cobades Zamora, Yhoshua Hebert | YhoshuaCZ | 11 |
+
+![Contributors del repositorio del informe - AV1](assets/img/readme/insights/av1-contributors.png)
+
+**Entrega TB1**
+
+La siguiente tabla resume los commits de cada integrante en el repositorio hasta la entrega del TB1 (sin contar los commits de merge):
 
 | Team Member | GitHub Username | Commits |
 |---|---|:---:|
@@ -291,6 +310,20 @@ Para la entrega AV2 (10/10/2026 al 15/11/2026) se agregó la sección 5.2.3 Spri
 La cantidad de commits cuenta los commits de `main` sin merges desde el 10/10/2026. La captura de *Contributors* de GitHub muestra los commits de todo el proyecto.
 
 ![Contributors del repositorio del informe - AV2](assets/img/readme/insights/av2-contributors.png)
+
+**Entrega TB2**
+
+Para la entrega TB2 (16/11/2026 al 29/11/2026) se agregó la sección 5.2.4 Sprint 4 y se aplicaron las correcciones del docente: Technical Stories desde el rol que consume el servicio, User Flow Diagrams con los mock-ups de cada pantalla, rutas del API en sustantivos plurales, nuevas entrevistas de validación en 5.3, evaluación heurística con los problemas encontrados, bibliografía en APA y los Anexos A (videos de exposición), B (videos de evidencia) y C (repositorios y productos desplegados). También se actualizaron el Registro de Versiones, estos insights y el Student Outcome. Cada cambio se hizo en su rama `feature/`, unida a `develop` con `--no-ff`. La siguiente tabla resume los commits de cada integrante en ese periodo:
+
+| Team Member | GitHub Username | Commits |
+|---|---|:---:|
+| Zavaleta Gutierrez, Rodolfo Martin | gutierrezrodolfo360-bit | 13 |
+| Rojas Ambicho, Nestor Daniel | danRO-20 | 10 |
+| Angulo Ramírez, Marcelo Martín | Zock2005 | 8 |
+| Cobades Zamora, Yhoshua Hebert | YhoshuaCZ | 3 |
+| Yarleque Ruiz, Cristina Marcela | Cris06luna | 0 |
+
+![Contributors del repositorio del informe - TB2](assets/img/readme/insights/tb2-contributors.png)
 
 ## Contenido
 
