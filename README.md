@@ -260,7 +260,6 @@ Para la entrega AV1 (hasta el 21/09/2026) se creó el repositorio del informe co
 | Yarleque Ruiz, Cristina Marcela | Cris06luna | 16 |
 | Cobades Zamora, Yhoshua Hebert | YhoshuaCZ | 11 |
 
-<!-- COMPLETAR: guardar la captura de Insights › Contributors del AV1 en assets/img/readme/insights/av1-contributors.png -->
 ![Contributors del repositorio del informe - AV1](assets/img/readme/insights/av1-contributors.png)
 
 **Entrega TB1**
@@ -316,7 +315,6 @@ La cantidad de commits cuenta los commits de `main` sin merges desde el 10/10/20
 
 Para la entrega TB2 (16/11/2026 al 29/11/2026) se agregó la sección 5.2.4 Sprint 4 y se aplicaron las correcciones del docente: Technical Stories desde el rol que consume el servicio, User Flow Diagrams con los mock-ups de cada pantalla, rutas del API en sustantivos plurales, nuevas entrevistas de validación en 5.3, evaluación heurística con los problemas encontrados, bibliografía en APA y los Anexos A (videos de exposición), B (videos de evidencia) y C (repositorios y productos desplegados). También se actualizaron el Registro de Versiones, estos insights y el Student Outcome. Cada cambio se hizo en su rama `feature/`, unida a `develop` con `--no-ff`. La siguiente tabla resume los commits de cada integrante en ese periodo:
 
-<!-- COMPLETAR: recontar después del release del 29/11 con: git log origin/main --no-merges --since=2026-11-16 --format='%an' | sort | uniq -c -->
 | Team Member | GitHub Username | Commits |
 |---|---|:---:|
 | Zavaleta Gutierrez, Rodolfo Martin | gutierrezrodolfo360-bit | 13 |
@@ -325,7 +323,6 @@ Para la entrega TB2 (16/11/2026 al 29/11/2026) se agregó la sección 5.2.4 Spri
 | Cobades Zamora, Yhoshua Hebert | YhoshuaCZ | 3 |
 | Yarleque Ruiz, Cristina Marcela | Cris06luna | 0 |
 
-<!-- COMPLETAR: guardar la captura de Insights › Contributors del TB2 en assets/img/readme/insights/tb2-contributors.png -->
 ![Contributors del repositorio del informe - TB2](assets/img/readme/insights/tb2-contributors.png)
 
 ## Contenido
