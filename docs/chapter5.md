@@ -1635,6 +1635,275 @@ El objetivo del Sprint es completar, asegurar y probar los RESTful Web Services 
 | — | Tareas técnicas | T219 | Platform: pruebas unitarias y de integración de Manufacturing | Pruebas de los value objects y del ciclo de vida de lotes y órdenes, y pruebas por HTTP de los endpoints de lotes, órdenes y materias primas; un comando sobre un registro inexistente responde 404. | 6 | Zavaleta Gutierrez, Rodolfo Martin | Done |
 | — | Tareas técnicas | T220 | Web App: rechazo de una orden de producción con su motivo | Rechazar desde la lista y el detalle de órdenes una orden planificada, con su motivo, mediante POST /api/v1/production-orders/{productionOrderId}/rejections, y mostrar el estado Rechazada con el motivo. | 4 | Cobades Zamora, Yhoshua Hebert | Done |
 
+#### 5.2.4.4. Development Evidence for Sprint Review
+
+En el Sprint 4 se trabajó siguiendo GitFlow: una feature branch por cambio, integrada en `develop` con merges `--no-ff`; un hotfix sobre `main` (`hotfix/v1.1.1`, 25/11/2026) y, al cierre del Sprint, un release por producto: los RESTful Web Services llegaron a `v2.0.0` y la Web Application a `v3.0.0` el 29/11/2026. Las tablas siguientes presentan los commits de `main` del Sprint (desde el 16/11/2026, después de las versiones publicadas al cierre del Sprint 3); la columna *Branch* indica la rama en la que se hizo cada commit.
+
+**Web Application** (12 commits)
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|------------|--------|-----------|----------------|---------------------|---------------------|
+| IngesCompanyCC/doofplus-web-application | feature/plural-sub-resources | `0ad0a0c` | refactor(manufacturing): call the plural sub-resources of the api | — | 26/11/2026 |
+| IngesCompanyCC/doofplus-web-application | develop | `ed4acc4` | Merge branch 'feature/plural-sub-resources' into develop | — | 26/11/2026 |
+| IngesCompanyCC/doofplus-web-application | feature/remove-unused-endpoints | `936e080` | refactor(organizations): remove the unused activity and invoice endpoints | — | 26/11/2026 |
+| IngesCompanyCC/doofplus-web-application | develop | `33307bf` | Merge branch 'feature/remove-unused-endpoints' into develop | — | 26/11/2026 |
+| IngesCompanyCC/doofplus-web-application | feature/remove-fake-api | `c12822b` | chore(api): remove the fake api and json-server | — | 29/11/2026 |
+| IngesCompanyCC/doofplus-web-application | feature/remove-fake-api | `26ff6af` | docs(readme): describe the app against the doofplus platform | — | 29/11/2026 |
+| IngesCompanyCC/doofplus-web-application | feature/remove-fake-api | `903fc20` | docs(changelog): note the removal of the fake api | — | 29/11/2026 |
+| IngesCompanyCC/doofplus-web-application | develop | `dfb21d4` | Merge branch 'feature/remove-fake-api' into develop | — | 29/11/2026 |
+| IngesCompanyCC/doofplus-web-application | feature/reject-production-order | `51fdef0` | feat(manufacturing): reject a planned production order with its reason | — | 29/11/2026 |
+| IngesCompanyCC/doofplus-web-application | develop | `8620cd8` | Merge branch 'feature/reject-production-order' into develop | — | 29/11/2026 |
+| IngesCompanyCC/doofplus-web-application | release/v3.0.0 | `c163647` | chore(release): prepare version 3.0.0 | — | 29/11/2026 |
+| IngesCompanyCC/doofplus-web-application | main | `6f77789` | Merge branch 'release/v3.0.0' into main | — | 29/11/2026 |
+
+**RESTful Web Services** (69 commits)
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|------------|--------|-----------|----------------|---------------------|---------------------|
+| IngesCompanyCC/doofplus-platform | hotfix/v1.1.1 | `88c6f6b` | fix(iam): stop taking the role and organization of a sign-up from the client | The first user of an organization becomes its administrator, an invited user takes the role, organization and facility of the pending invitation, and any other sign-up for an organization that already has users answers 403. | 25/11/2026 |
+| IngesCompanyCC/doofplus-platform | hotfix/v1.1.1 | `b57beec` | chore(release): prepare version 1.1.1 | — | 25/11/2026 |
+| IngesCompanyCC/doofplus-platform | develop | `9838a50` | Merge branch 'hotfix/v1.1.1' into develop | — | 25/11/2026 |
+| IngesCompanyCC/doofplus-platform | main | `ef234b3` | Merge branch 'hotfix/v1.1.1' into main | — | 25/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/authorize-endpoints | `7fcade7` | fix(api): require the token on every endpoint except the public ones | Every controller has [Authorize]; only the sign-in and sign-up, the Contact us form, the ThingsBoard telemetry (API key), the plans and the calls of the registration of a new organization are [AllowAnonymous]. Without a token, GET /organizations only searches by RUC and POST /facilities only adds the first plant of an organization. | 25/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/authorize-endpoints | `baa4e27` | docs(changelog): note that every endpoint requires the token | — | 25/11/2026 |
+| IngesCompanyCC/doofplus-platform | develop | `2550955` | Merge branch 'feature/authorize-endpoints' into develop | — | 25/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/readme | `fa1aa3a` | docs(readme): describe the platform, how to run, configure, test and deploy it | — | 25/11/2026 |
+| IngesCompanyCC/doofplus-platform | develop | `7492319` | Merge branch 'feature/readme' into develop | — | 25/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/plural-sub-resources | `3711ae8` | refactor(api): use plural nouns for event sub-resources | — | 26/11/2026 |
+| IngesCompanyCC/doofplus-platform | develop | `21a5817` | Merge branch 'feature/plural-sub-resources' into develop | — | 26/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/security-parity | `5e6b2a6` | fix(api): restrict cors, require the jwt secret and list equipment by code | — | 26/11/2026 |
+| IngesCompanyCC/doofplus-platform | develop | `85b2269` | Merge branch 'feature/security-parity' into develop | — | 26/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/openapi-version-https | `a9658a7` | feat(shared): show the project version in the openapi document | — | 27/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/openapi-version-https | `065175b` | feat(shared): register the version transformer in the openapi document | — | 27/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/openapi-version-https | `325ae61` | fix(shared): honor the forwarded headers so openapi uses https behind render | — | 27/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/openapi-version-https | `577a0ea` | docs(changelog): note the openapi version and https fixes | — | 27/11/2026 |
+| IngesCompanyCC/doofplus-platform | develop | `16feb8d` | Merge branch 'feature/openapi-version-https' into develop | — | 27/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/manufacturing-facade | `1669720` | feat(manufacturing): add the manufacturing context facade | — | 27/11/2026 |
+| IngesCompanyCC/doofplus-platform | develop | `889d3ab` | Merge branch 'feature/manufacturing-facade' into develop | — | 27/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/incident-opens-deviation | `2672205` | fix(shared): publish each domain event with its own type so its handlers run | — | 27/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/incident-opens-deviation | `369904c` | feat(manufacturing): publish an event when an incident is registered on a batch | — | 27/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/incident-opens-deviation | `e334afb` | feat(quality): read the batch through the manufacturing facade | — | 27/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/incident-opens-deviation | `894d5cc` | feat(quality): open a deviation when an incident is registered on a batch | — | 27/11/2026 |
+| IngesCompanyCC/doofplus-platform | develop | `b193b24` | Merge branch 'feature/incident-opens-deviation' into develop | — | 27/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/production-order-rejection | `73bada8` | feat(manufacturing): reject a planned production order with its reason | — | 27/11/2026 |
+| IngesCompanyCC/doofplus-platform | develop | `e0fd9b4` | Merge branch 'feature/production-order-rejection' into develop | — | 27/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/manufacturing-tests | `4e6b4db` | test(manufacturing): cover the value objects, the batch and order life cycles and the batch command service | — | 27/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/manufacturing-tests | `c1337a1` | fix(manufacturing): answer 404 instead of 500 when a command targets an unknown record | — | 27/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/manufacturing-tests | `dcc649d` | test(manufacturing): add integration tests of the batch, order and lot endpoints through HTTP | — | 27/11/2026 |
+| IngesCompanyCC/doofplus-platform | develop | `3246c7b` | Merge branch 'feature/manufacturing-tests' into develop | — | 27/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/organizations-facade | `4d8dbe9` | feat(organizations): add files from organization context facade in application and interfaces | — | 27/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/organizations-facade | `c249b3f` | feat(subscriptions): add external organization service from application | — | 27/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/organizations-facade | `159b81f` | feat: add news using and builder services from IAM and Subscriptions | — | 27/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/organizations-facade | `57dcdb2` | feat(subscriptions): reject a subscription of an organization that does not exist | — | 27/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/organizations-facade | `33554a8` | test(subscriptions): cover the subscription of a missing organization | — | 27/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/organizations-facade | `a4e8714` | test(organizations): Add context facade unit tests | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/organizations-facade | `72a5913` | docs(changelog): note the organizations facade | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | develop | `eab252d` | Merge branch 'feature/organizations-facade' into develop | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/monitoring-tests | `c60d223` | test(api): expose the entry point to the integration tests | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/monitoring-tests | `fbfa02b` | test(monitoring): add value object and query service tests | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | develop | `5bc2417` | Merge branch 'feature/monitoring-tests' into develop | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/monitoring-additions | `cb90fd9` | feat(monitoring): add equipment calibration and maintenance tracking | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/monitoring-additions | `926ca2b` | feat(monitoring): add equipment calibration and maintenance history tracking | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/monitoring-additions | `a752a88` | feat(monitoring): implement equipment calibration and maintenance recording and querying | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/monitoring-additions | `4a082fe` | feat(monitoring): add MaintenanceOverdue flag to equipment resource | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/monitoring-additions | `55c61f2` | feat(monitoring): add endpoints for recording and retrieving equipment calibrations and maintenance history | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/monitoring-additions | `9ce0769` | feat(monitoring): enhance equipment resource with maintenance overdue status and add command assemblers for calibration and maintenance | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/monitoring-additions | `3f4aa9b` | feat(monitoring): add EquipmentCalibration and EquipmentMaintenance entities with properties for tracking calibration and maintenance details | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/monitoring-additions | `76d7569` | feat(monitoring): add repositories for EquipmentCalibration and EquipmentMaintenance | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/monitoring-additions | `d36e129` | feat(monitoring): update CHANGELOG with calibration and maintenance API details | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/monitoring-additions | `896fb8f` | Merge branch 'develop' into feature/monitoring-additions | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/monitoring-additions | `64e59e7` | feat(monitoring): add migration for EquipmentCalibrations and EquipmentMaintenances tables | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/monitoring-additions | `54f0dd4` | feat(monitoring): add commands and queries for recording calibrations and maintenances | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/monitoring-additions | `d4b2227` | feat(monitoring): implement EquipmentCalibrationRepository for managing calibrations | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/monitoring-additions | `daeb618` | feat(monitoring): add EquipmentMaintenanceRepository for managing equipment maintenance records | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/monitoring-additions | `4cd72e3` | feat(monitoring): add resource models for calibrations and maintenances | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/monitoring-additions | `aad640e` | feat(monitoring): add unit tests for equipment calibration and maintenance functionalities | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/monitoring-additions | `f65bf63` | refactor(monitoring): remove unused command and entity references in service interfaces | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/monitoring-additions | `0e3381a` | feat(monitoring): enhance EquipmentQueryService with calibration and maintenance repositories | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/monitoring-additions | `37a7195` | feat(monitoring): add entity references to EquipmentCommandService for improved functionality | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | develop | `759b720` | Merge branch 'feature/monitoring-additions' into develop | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/integration-tests | `5c4c5d2` | test(subscriptions): add integration test for missing organization | — | 29/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/integration-tests | `87abcb7` | test(organizations): add endpoint integration tests | — | 29/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/iot-monitoring-tests | `85a93c4` | test(monitoring): document IoT monitoring test coverage | — | 29/11/2026 |
+| IngesCompanyCC/doofplus-platform | develop | `dbe8f7a` | Merge branch 'feature/iot-monitoring-tests' into develop | — | 29/11/2026 |
+| IngesCompanyCC/doofplus-platform | develop | `c325e76` | Merge remote-tracking branch 'origin/feature/integration-tests' into develop | # Conflicts: # CHANGELOG.md | 29/11/2026 |
+| IngesCompanyCC/doofplus-platform | release/v2.0.0 | `9d6c655` | chore(release): prepare version 2.0.0 | — | 29/11/2026 |
+| IngesCompanyCC/doofplus-platform | main | `e674343` | Merge branch 'release/v2.0.0' into main | — | 29/11/2026 |
+
+#### 5.2.4.5. Execution Evidence for Sprint Review
+
+En este Sprint la Web Application trabaja solo con los RESTful Web Services: se quitó la Fake API y cada petición lleva el token JWT del usuario. El jefe de producción puede rechazar una orden planificada con su motivo desde la lista o el detalle de la orden, y la orden queda en estado Rechazada con el motivo a la vista. En los RESTful Web Services se agregaron el historial de calibraciones y de mantenimientos de cada equipo, con el equipo marcado como no apto cuando su calibración vence, y la fachada de Organizations, con la que Subscriptions rechaza la suscripción de una organización que no existe.
+
+- **Website:** https://ingescompanycc.github.io/doofplus-website/
+- **Web Application:** https://ingescompanycc-frontend.web.app
+- **RESTful Web Services (Scalar):** https://doofplus-platform-aw.onrender.com/scalar
+
+#### 5.2.4.6. Services Documentation Evidence for Sprint Review
+
+Los RESTful Web Services se documentan con OpenAPI (Microsoft.AspNetCore.OpenApi) y Scalar. La versión `v2.0.0` expone 91 rutas y 137 operaciones bajo el prefijo `/api/v1`, nombradas con sustantivos en plural. Las operaciones nuevas de este Sprint son el historial de calibraciones (`GET` y `POST /equipment/{equipmentId}/calibrations`), el de mantenimientos (`GET` y `POST /equipment/{equipmentId}/maintenances`) y el rechazo de una orden de producción (`POST /production-orders/{productionOrderId}/rejections`). Todas las operaciones exigen el token JWT, salvo las públicas: el sign-in, el sign-up, las consultas de contacto y la telemetría de ThingsBoard, que usa su propia API key. El documento publicado muestra la versión del proyecto y el servidor con `https://`. La especificación se puede descargar en https://doofplus-platform-aw.onrender.com/openapi/v1.json y la URL base publicada es `https://doofplus-platform-aw.onrender.com/api/v1`. La siguiente tabla documenta cada operación, con su enlace a Scalar. El servicio usa el plan gratuito de Render, que lo suspende cuando no recibe peticiones, por lo que la primera petición puede tardar cerca de un minuto.
+
+| Endpoint | Verbo HTTP | Sintaxis | Parámetros | Response | URL documentación |
+|---|---|---|---|---|---|
+| `/administrative-activities` | GET | `/api/v1/administrative-activities` | `organizationId` (query) | 200: Get the administrative activities | https://doofplus-platform-aw.onrender.com/scalar/#tag/administrative-activities/GET/api/v1/administrative-activities |
+| `/alerts` | GET | `/api/v1/alerts` | `sensorCode` (query), `batchCode` (query) | 200, 400: Get the alerts | https://doofplus-platform-aw.onrender.com/scalar/#tag/alerts/GET/api/v1/alerts |
+| `/alerts` | POST | `/api/v1/alerts` | recurso en el body (JSON) | 201, 400, 409: Raise an alert | https://doofplus-platform-aw.onrender.com/scalar/#tag/alerts/POST/api/v1/alerts |
+| `/alerts` | GET | `/api/v1/alerts/{alertId}` | `alertId` (path) | 200, 404: Get an alert by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/alerts/GET/api/v1/alerts/{alertId} |
+| `/alerts` | PUT | `/api/v1/alerts/{alertId}` | `alertId` (path), recurso en el body (JSON) | 200, 400, 404: Update the handling of an alert | https://doofplus-platform-aw.onrender.com/scalar/#tag/alerts/PUT/api/v1/alerts/{alertId} |
+| `/analytical-results` | GET | `/api/v1/analytical-results` | `batchCode` (query) | 200: Get the analytical results | https://doofplus-platform-aw.onrender.com/scalar/#tag/analytical-results/GET/api/v1/analytical-results |
+| `/analytical-results` | POST | `/api/v1/analytical-results` | recurso en el body (JSON) | 201, 400: Create a analytical result | https://doofplus-platform-aw.onrender.com/scalar/#tag/analytical-results/POST/api/v1/analytical-results |
+| `/analytical-results` | GET | `/api/v1/analytical-results/{analyticalResultId}` | `analyticalResultId` (path) | 200, 404: Get a analytical result by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/analytical-results/GET/api/v1/analytical-results/{analyticalResultId} |
+| `/analytical-results` | PUT | `/api/v1/analytical-results/{analyticalResultId}` | `analyticalResultId` (path), recurso en el body (JSON) | 200, 400, 404: Update a analytical result | https://doofplus-platform-aw.onrender.com/scalar/#tag/analytical-results/PUT/api/v1/analytical-results/{analyticalResultId} |
+| `/audit-events` | GET | `/api/v1/audit-events` | `record` (query) | 200: Get the audit events | https://doofplus-platform-aw.onrender.com/scalar/#tag/audit-events/GET/api/v1/audit-events |
+| `/audit-events` | POST | `/api/v1/audit-events` | recurso en el body (JSON) | 201, 400: Create a audit event | https://doofplus-platform-aw.onrender.com/scalar/#tag/audit-events/POST/api/v1/audit-events |
+| `/audit-events` | GET | `/api/v1/audit-events/{auditEventId}` | `auditEventId` (path) | 200, 404: Get a audit event by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/audit-events/GET/api/v1/audit-events/{auditEventId} |
+| `/audit-findings` | GET | `/api/v1/audit-findings` | `auditCode` (query) | 200: Get the audit findings | https://doofplus-platform-aw.onrender.com/scalar/#tag/audit-findings/GET/api/v1/audit-findings |
+| `/audit-findings` | POST | `/api/v1/audit-findings` | recurso en el body (JSON) | 201, 400: Create a audit finding | https://doofplus-platform-aw.onrender.com/scalar/#tag/audit-findings/POST/api/v1/audit-findings |
+| `/audit-findings` | GET | `/api/v1/audit-findings/{auditFindingId}` | `auditFindingId` (path) | 200, 404: Get a audit finding by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/audit-findings/GET/api/v1/audit-findings/{auditFindingId} |
+| `/audits` | GET | `/api/v1/audits` | — | 200: Get the audits | https://doofplus-platform-aw.onrender.com/scalar/#tag/audits/GET/api/v1/audits |
+| `/audits` | POST | `/api/v1/audits` | recurso en el body (JSON) | 201, 400, 409: Create a audit | https://doofplus-platform-aw.onrender.com/scalar/#tag/audits/POST/api/v1/audits |
+| `/audits` | GET | `/api/v1/audits/{auditId}` | `auditId` (path) | 200, 404: Get a audit by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/audits/GET/api/v1/audits/{auditId} |
+| `/authentication` | POST | `/api/v1/authentication/sign-in` | recurso en el body (JSON) | 200, 401: Sign in | https://doofplus-platform-aw.onrender.com/scalar/#tag/authentication/POST/api/v1/authentication/sign-in |
+| `/authentication` | POST | `/api/v1/authentication/sign-up` | recurso en el body (JSON) | 201, 400, 403, 409: Sign up | https://doofplus-platform-aw.onrender.com/scalar/#tag/authentication/POST/api/v1/authentication/sign-up |
+| `/batch-releases` | GET | `/api/v1/batch-releases` | `batchId` (query) | 200: Get the batch releases | https://doofplus-platform-aw.onrender.com/scalar/#tag/batch-releases/GET/api/v1/batch-releases |
+| `/batch-releases` | POST | `/api/v1/batch-releases` | recurso en el body (JSON) | 201, 400, 404, 409: Create a batch release | https://doofplus-platform-aw.onrender.com/scalar/#tag/batch-releases/POST/api/v1/batch-releases |
+| `/batch-releases` | GET | `/api/v1/batch-releases/{batchReleaseId}` | `batchReleaseId` (path) | 200, 404: Get a batch release by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/batch-releases/GET/api/v1/batch-releases/{batchReleaseId} |
+| `/batch-releases` | POST | `/api/v1/batch-releases/{batchReleaseId}/approvals` | `batchReleaseId` (path), recurso en el body (JSON) | 200, 400, 404, 409: Approve a batch release | https://doofplus-platform-aw.onrender.com/scalar/#tag/batch-releases/POST/api/v1/batch-releases/{batchReleaseId}/approvals |
+| `/batch-releases` | POST | `/api/v1/batch-releases/{batchReleaseId}/rejections` | `batchReleaseId` (path), recurso en el body (JSON) | 200, 400, 404, 409: Reject a batch release | https://doofplus-platform-aw.onrender.com/scalar/#tag/batch-releases/POST/api/v1/batch-releases/{batchReleaseId}/rejections |
+| `/capa-actions` | GET | `/api/v1/capa-actions` | `capaCode` (query) | 200: Get the capa actions | https://doofplus-platform-aw.onrender.com/scalar/#tag/capa-actions/GET/api/v1/capa-actions |
+| `/capa-actions` | POST | `/api/v1/capa-actions` | recurso en el body (JSON) | 201, 400: Create a capa action | https://doofplus-platform-aw.onrender.com/scalar/#tag/capa-actions/POST/api/v1/capa-actions |
+| `/capa-actions` | GET | `/api/v1/capa-actions/{capaActionId}` | `capaActionId` (path) | 200, 404: Get a capa action by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/capa-actions/GET/api/v1/capa-actions/{capaActionId} |
+| `/capa-actions` | PUT | `/api/v1/capa-actions/{capaActionId}` | `capaActionId` (path), recurso en el body (JSON) | 200, 400, 404: Update a capa action | https://doofplus-platform-aw.onrender.com/scalar/#tag/capa-actions/PUT/api/v1/capa-actions/{capaActionId} |
+| `/capa-plans` | GET | `/api/v1/capa-plans` | `sourceDeviation` (query) | 200: Get the capa plans | https://doofplus-platform-aw.onrender.com/scalar/#tag/capa-plans/GET/api/v1/capa-plans |
+| `/capa-plans` | POST | `/api/v1/capa-plans` | recurso en el body (JSON) | 201, 400, 409: Create a capa plan | https://doofplus-platform-aw.onrender.com/scalar/#tag/capa-plans/POST/api/v1/capa-plans |
+| `/capa-plans` | GET | `/api/v1/capa-plans/{capaPlanId}` | `capaPlanId` (path) | 200, 404: Get a capa plan by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/capa-plans/GET/api/v1/capa-plans/{capaPlanId} |
+| `/capa-plans` | PUT | `/api/v1/capa-plans/{capaPlanId}` | `capaPlanId` (path), recurso en el body (JSON) | 200, 400, 404: Update a capa plan | https://doofplus-platform-aw.onrender.com/scalar/#tag/capa-plans/PUT/api/v1/capa-plans/{capaPlanId} |
+| `/collaboration-tasks` | GET | `/api/v1/collaboration-tasks` | `recordCode` (query) | 200: Get the collaboration tasks | https://doofplus-platform-aw.onrender.com/scalar/#tag/collaboration-tasks/GET/api/v1/collaboration-tasks |
+| `/collaboration-tasks` | POST | `/api/v1/collaboration-tasks` | recurso en el body (JSON) | 201, 400: Create a collaboration task | https://doofplus-platform-aw.onrender.com/scalar/#tag/collaboration-tasks/POST/api/v1/collaboration-tasks |
+| `/collaboration-tasks` | GET | `/api/v1/collaboration-tasks/{collaborationTaskId}` | `collaborationTaskId` (path) | 200, 404: Get a collaboration task by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/collaboration-tasks/GET/api/v1/collaboration-tasks/{collaborationTaskId} |
+| `/contact-inquiries` | GET | `/api/v1/contact-inquiries` | — | 401, 403, 200: Get all contact inquiries | https://doofplus-platform-aw.onrender.com/scalar/#tag/contact-inquiries/GET/api/v1/contact-inquiries |
+| `/contact-inquiries` | POST | `/api/v1/contact-inquiries` | recurso en el body (JSON) | 201, 400: Send contact inquiry | https://doofplus-platform-aw.onrender.com/scalar/#tag/contact-inquiries/POST/api/v1/contact-inquiries |
+| `/contact-inquiries` | GET | `/api/v1/contact-inquiries/{inquiryId}` | `inquiryId` (path) | 401, 403, 200, 404: Get contact inquiry by id | https://doofplus-platform-aw.onrender.com/scalar/#tag/contact-inquiries/GET/api/v1/contact-inquiries/{inquiryId} |
+| `/deviation-trends` | GET | `/api/v1/deviation-trends` | — | 200: Get the deviation trend | https://doofplus-platform-aw.onrender.com/scalar/#tag/deviation-trends/GET/api/v1/deviation-trends |
+| `/deviations` | GET | `/api/v1/deviations` | `batchCode` (query) | 200: Get the deviations | https://doofplus-platform-aw.onrender.com/scalar/#tag/deviations/GET/api/v1/deviations |
+| `/deviations` | POST | `/api/v1/deviations` | recurso en el body (JSON) | 201, 400, 409: Create a deviation | https://doofplus-platform-aw.onrender.com/scalar/#tag/deviations/POST/api/v1/deviations |
+| `/deviations` | GET | `/api/v1/deviations/{deviationId}` | `deviationId` (path) | 200, 404: Get a deviation by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/deviations/GET/api/v1/deviations/{deviationId} |
+| `/deviations` | PUT | `/api/v1/deviations/{deviationId}` | `deviationId` (path), recurso en el body (JSON) | 200, 400, 404: Update a deviation | https://doofplus-platform-aw.onrender.com/scalar/#tag/deviations/PUT/api/v1/deviations/{deviationId} |
+| `/equipment` | GET | `/api/v1/equipment` | `code` (query) | 200, 400: Get the equipment | https://doofplus-platform-aw.onrender.com/scalar/#tag/equipment/GET/api/v1/equipment |
+| `/equipment` | POST | `/api/v1/equipment` | recurso en el body (JSON) | 201, 400, 409: Register a piece of equipment | https://doofplus-platform-aw.onrender.com/scalar/#tag/equipment/POST/api/v1/equipment |
+| `/equipment` | GET | `/api/v1/equipment/{equipmentId}` | `equipmentId` (path) | 200, 404: Get a piece of equipment by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/equipment/GET/api/v1/equipment/{equipmentId} |
+| `/equipment` | PUT | `/api/v1/equipment/{equipmentId}` | `equipmentId` (path), recurso en el body (JSON) | 200, 400, 404: Update a piece of equipment | https://doofplus-platform-aw.onrender.com/scalar/#tag/equipment/PUT/api/v1/equipment/{equipmentId} |
+| `/equipment` | DELETE | `/api/v1/equipment/{equipmentId}` | `equipmentId` (path) | 204, 404, 409: Remove a piece of equipment | https://doofplus-platform-aw.onrender.com/scalar/#tag/equipment/DELETE/api/v1/equipment/{equipmentId} |
+| `/equipment` | GET | `/api/v1/equipment/{equipmentId}/calibrations` | `equipmentId` (path) | 200, 404: Get an equipment calibration history | https://doofplus-platform-aw.onrender.com/scalar/#tag/equipment/GET/api/v1/equipment/{equipmentId}/calibrations |
+| `/equipment` | POST | `/api/v1/equipment/{equipmentId}/calibrations` | `equipmentId` (path), recurso en el body (JSON) | 201, 400, 404: Record an equipment calibration | https://doofplus-platform-aw.onrender.com/scalar/#tag/equipment/POST/api/v1/equipment/{equipmentId}/calibrations |
+| `/equipment` | GET | `/api/v1/equipment/{equipmentId}/maintenances` | `equipmentId` (path) | 200, 404: Get an equipment maintenance history | https://doofplus-platform-aw.onrender.com/scalar/#tag/equipment/GET/api/v1/equipment/{equipmentId}/maintenances |
+| `/equipment` | POST | `/api/v1/equipment/{equipmentId}/maintenances` | `equipmentId` (path), recurso en el body (JSON) | 201, 400, 404: Record an equipment maintenance | https://doofplus-platform-aw.onrender.com/scalar/#tag/equipment/POST/api/v1/equipment/{equipmentId}/maintenances |
+| `/evidence` | GET | `/api/v1/evidence` | `recordCode` (query) | 200: Get the evidence | https://doofplus-platform-aw.onrender.com/scalar/#tag/evidence/GET/api/v1/evidence |
+| `/evidence` | POST | `/api/v1/evidence` | recurso en el body (JSON) | 201, 400: Create a evidence | https://doofplus-platform-aw.onrender.com/scalar/#tag/evidence/POST/api/v1/evidence |
+| `/evidence` | GET | `/api/v1/evidence/{evidenceId}` | `evidenceId` (path) | 200, 404: Get a evidence by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/evidence/GET/api/v1/evidence/{evidenceId} |
+| `/evidence` | PUT | `/api/v1/evidence/{evidenceId}` | `evidenceId` (path), recurso en el body (JSON) | 200, 400, 404: Update a evidence | https://doofplus-platform-aw.onrender.com/scalar/#tag/evidence/PUT/api/v1/evidence/{evidenceId} |
+| `/evidence` | DELETE | `/api/v1/evidence/{evidenceId}` | `evidenceId` (path) | 204, 404, 409: Remove a evidence | https://doofplus-platform-aw.onrender.com/scalar/#tag/evidence/DELETE/api/v1/evidence/{evidenceId} |
+| `/facilities` | GET | `/api/v1/facilities` | `organizationId` (query) | 200: Get facilities | https://doofplus-platform-aw.onrender.com/scalar/#tag/facilities/GET/api/v1/facilities |
+| `/facilities` | POST | `/api/v1/facilities` | recurso en el body (JSON) | 201, 400, 401, 404, 409: Add a facility | https://doofplus-platform-aw.onrender.com/scalar/#tag/facilities/POST/api/v1/facilities |
+| `/invitations` | GET | `/api/v1/invitations` | `organizationId` (query) | 200, 401, 403: Get the invitations | https://doofplus-platform-aw.onrender.com/scalar/#tag/invitations/GET/api/v1/invitations |
+| `/invitations` | POST | `/api/v1/invitations` | recurso en el body (JSON) | 201, 400, 401, 403, 409: Send an invitation | https://doofplus-platform-aw.onrender.com/scalar/#tag/invitations/POST/api/v1/invitations |
+| `/invitations` | GET | `/api/v1/invitations/{invitationId}` | `invitationId` (path) | 200, 404: Get an invitation by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/invitations/GET/api/v1/invitations/{invitationId} |
+| `/master-formulas` | GET | `/api/v1/master-formulas` | `productCode` (query) | 200, 400: Get the master formulas | https://doofplus-platform-aw.onrender.com/scalar/#tag/master-formulas/GET/api/v1/master-formulas |
+| `/master-formulas` | POST | `/api/v1/master-formulas` | recurso en el body (JSON) | 201, 400, 404, 409: Write a master formula | https://doofplus-platform-aw.onrender.com/scalar/#tag/master-formulas/POST/api/v1/master-formulas |
+| `/master-formulas` | GET | `/api/v1/master-formulas/{masterFormulaId}` | `masterFormulaId` (path) | 200, 404: Get a master formula by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/master-formulas/GET/api/v1/master-formulas/{masterFormulaId} |
+| `/master-formulas` | POST | `/api/v1/master-formulas/{masterFormulaId}/approvals` | `masterFormulaId` (path), recurso en el body (JSON) | 200, 400, 404, 409: Approve a master formula | https://doofplus-platform-aw.onrender.com/scalar/#tag/master-formulas/POST/api/v1/master-formulas/{masterFormulaId}/approvals |
+| `/material-lots` | GET | `/api/v1/material-lots` | — | 200: Get all lots | https://doofplus-platform-aw.onrender.com/scalar/#tag/material-lots/GET/api/v1/material-lots |
+| `/material-lots` | POST | `/api/v1/material-lots` | recurso en el body (JSON) | 201, 400, 409: Receive a lot | https://doofplus-platform-aw.onrender.com/scalar/#tag/material-lots/POST/api/v1/material-lots |
+| `/material-lots` | GET | `/api/v1/material-lots/{rawMaterialLotId}` | `rawMaterialLotId` (path) | 200, 404: Get a lot by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/material-lots/GET/api/v1/material-lots/{rawMaterialLotId} |
+| `/material-lots` | POST | `/api/v1/material-lots/{rawMaterialLotId}/allocations` | `rawMaterialLotId` (path), recurso en el body (JSON) | 200, 404, 409: Allocate a lot to a batch | https://doofplus-platform-aw.onrender.com/scalar/#tag/material-lots/POST/api/v1/material-lots/{rawMaterialLotId}/allocations |
+| `/material-lots` | POST | `/api/v1/material-lots/{rawMaterialLotId}/approvals` | `rawMaterialLotId` (path) | 200, 404, 409: Release a lot | https://doofplus-platform-aw.onrender.com/scalar/#tag/material-lots/POST/api/v1/material-lots/{rawMaterialLotId}/approvals |
+| `/material-lots` | POST | `/api/v1/material-lots/{rawMaterialLotId}/inspections` | `rawMaterialLotId` (path), recurso en el body (JSON) | 200, 400, 404, 409: Record the inspection of a lot | https://doofplus-platform-aw.onrender.com/scalar/#tag/material-lots/POST/api/v1/material-lots/{rawMaterialLotId}/inspections |
+| `/material-lots` | POST | `/api/v1/material-lots/{rawMaterialLotId}/rejections` | `rawMaterialLotId` (path) | 200, 404, 409: Reject a lot | https://doofplus-platform-aw.onrender.com/scalar/#tag/material-lots/POST/api/v1/material-lots/{rawMaterialLotId}/rejections |
+| `/organizations` | GET | `/api/v1/organizations` | `ruc` (query) | 200, 401: Get every organization, or the one registered with a RUC | https://doofplus-platform-aw.onrender.com/scalar/#tag/organizations/GET/api/v1/organizations |
+| `/organizations` | POST | `/api/v1/organizations` | recurso en el body (JSON) | 201, 400, 409: Register organization | https://doofplus-platform-aw.onrender.com/scalar/#tag/organizations/POST/api/v1/organizations |
+| `/organizations` | GET | `/api/v1/organizations/{organizationId}` | `organizationId` (path) | 200, 404: Get organization by id | https://doofplus-platform-aw.onrender.com/scalar/#tag/organizations/GET/api/v1/organizations/{organizationId} |
+| `/plans` | GET | `/api/v1/plans` | — | 200: Get all plans | https://doofplus-platform-aw.onrender.com/scalar/#tag/plans/GET/api/v1/plans |
+| `/plans` | POST | `/api/v1/plans` | recurso en el body (JSON) | 201, 400, 409: Create a plan | https://doofplus-platform-aw.onrender.com/scalar/#tag/plans/POST/api/v1/plans |
+| `/plans` | GET | `/api/v1/plans/{planId}` | `planId` (path) | 200, 404: Get a plan by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/plans/GET/api/v1/plans/{planId} |
+| `/production-batches` | GET | `/api/v1/production-batches` | `batchNumber` (query) | 200, 400: Get all production batches or filter by batch number | https://doofplus-platform-aw.onrender.com/scalar/#tag/production-batches/GET/api/v1/production-batches |
+| `/production-batches` | POST | `/api/v1/production-batches` | recurso en el body (JSON) | 201, 400, 409: Create a new production batch | https://doofplus-platform-aw.onrender.com/scalar/#tag/production-batches/POST/api/v1/production-batches |
+| `/production-batches` | GET | `/api/v1/production-batches/{id}` | `id` (path) | 200, 404: Get production batch by ID | https://doofplus-platform-aw.onrender.com/scalar/#tag/production-batches/GET/api/v1/production-batches/{id} |
+| `/production-batches` | POST | `/api/v1/production-batches/{id}/closures` | `id` (path), recurso en el body (JSON) | 200, 400, 404, 409: Close a production batch | https://doofplus-platform-aw.onrender.com/scalar/#tag/production-batches/POST/api/v1/production-batches/{id}/closures |
+| `/production-batches` | POST | `/api/v1/production-batches/{id}/distribution-releases` | `id` (path), recurso en el body (JSON) | 200, 404, 409: Release a production batch | https://doofplus-platform-aw.onrender.com/scalar/#tag/production-batches/POST/api/v1/production-batches/{id}/distribution-releases |
+| `/production-batches` | POST | `/api/v1/production-batches/{id}/executions` | `id` (path) | 200, 404, 409: Start a production batch | https://doofplus-platform-aw.onrender.com/scalar/#tag/production-batches/POST/api/v1/production-batches/{id}/executions |
+| `/production-batches` | POST | `/api/v1/production-batches/{id}/incidents` | `id` (path), recurso en el body (JSON) | 201, 400, 404: Register an incident in a production batch | https://doofplus-platform-aw.onrender.com/scalar/#tag/production-batches/POST/api/v1/production-batches/{id}/incidents |
+| `/production-batches` | PATCH | `/api/v1/production-batches/{id}/progress` | `id` (path), recurso en el body (JSON) | 200, 400, 404: Record the progress of a production batch | https://doofplus-platform-aw.onrender.com/scalar/#tag/production-batches/PATCH/api/v1/production-batches/{id}/progress |
+| `/production-batches` | POST | `/api/v1/production-batches/{id}/resumptions` | `id` (path) | 200, 404, 409: Resume a production batch | https://doofplus-platform-aw.onrender.com/scalar/#tag/production-batches/POST/api/v1/production-batches/{id}/resumptions |
+| `/production-orders` | GET | `/api/v1/production-orders` | — | 200: Get all production orders | https://doofplus-platform-aw.onrender.com/scalar/#tag/production-orders/GET/api/v1/production-orders |
+| `/production-orders` | POST | `/api/v1/production-orders` | recurso en el body (JSON) | 201, 400, 404, 409: Plan a production order | https://doofplus-platform-aw.onrender.com/scalar/#tag/production-orders/POST/api/v1/production-orders |
+| `/production-orders` | GET | `/api/v1/production-orders/{productionOrderId}` | `productionOrderId` (path) | 200, 404: Get a production order by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/production-orders/GET/api/v1/production-orders/{productionOrderId} |
+| `/production-orders` | PUT | `/api/v1/production-orders/{productionOrderId}/operations/{sequence}` | `productionOrderId` (path), `sequence` (path), recurso en el body (JSON) | 200, 400, 404: Record the progress of an operation | https://doofplus-platform-aw.onrender.com/scalar/#tag/production-orders/PUT/api/v1/production-orders/{productionOrderId}/operations/{sequence} |
+| `/production-orders` | POST | `/api/v1/production-orders/{productionOrderId}/rejections` | `productionOrderId` (path), recurso en el body (JSON) | 200, 400, 404, 409: Reject a production order | https://doofplus-platform-aw.onrender.com/scalar/#tag/production-orders/POST/api/v1/production-orders/{productionOrderId}/rejections |
+| `/production-orders` | PUT | `/api/v1/production-orders/{productionOrderId}/status` | `productionOrderId` (path), recurso en el body (JSON) | 200, 400, 404, 409: Change the status of a production order | https://doofplus-platform-aw.onrender.com/scalar/#tag/production-orders/PUT/api/v1/production-orders/{productionOrderId}/status |
+| `/products` | GET | `/api/v1/products` | — | 200: Get all products | https://doofplus-platform-aw.onrender.com/scalar/#tag/products/GET/api/v1/products |
+| `/products` | POST | `/api/v1/products` | recurso en el body (JSON) | 201, 400, 409: Register a product | https://doofplus-platform-aw.onrender.com/scalar/#tag/products/POST/api/v1/products |
+| `/products` | GET | `/api/v1/products/{productId}` | `productId` (path) | 200, 404: Get a product by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/products/GET/api/v1/products/{productId} |
+| `/products` | PUT | `/api/v1/products/{productId}` | `productId` (path), recurso en el body (JSON) | 200, 400, 404: Update a product | https://doofplus-platform-aw.onrender.com/scalar/#tag/products/PUT/api/v1/products/{productId} |
+| `/quality-documents` | GET | `/api/v1/quality-documents` | `code` (query) | 200: Get the quality documents | https://doofplus-platform-aw.onrender.com/scalar/#tag/quality-documents/GET/api/v1/quality-documents |
+| `/quality-documents` | POST | `/api/v1/quality-documents` | recurso en el body (JSON) | 201, 400: Create a quality document | https://doofplus-platform-aw.onrender.com/scalar/#tag/quality-documents/POST/api/v1/quality-documents |
+| `/quality-documents` | GET | `/api/v1/quality-documents/{qualityDocumentId}` | `qualityDocumentId` (path) | 200, 404: Get a quality document by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/quality-documents/GET/api/v1/quality-documents/{qualityDocumentId} |
+| `/quality-documents` | PUT | `/api/v1/quality-documents/{qualityDocumentId}` | `qualityDocumentId` (path), recurso en el body (JSON) | 200, 400, 404: Update a quality document | https://doofplus-platform-aw.onrender.com/scalar/#tag/quality-documents/PUT/api/v1/quality-documents/{qualityDocumentId} |
+| `/readings` | GET | `/api/v1/readings` | `sensorCode` (query), `batchCode` (query) | 200, 400: Get the readings | https://doofplus-platform-aw.onrender.com/scalar/#tag/readings/GET/api/v1/readings |
+| `/readings` | POST | `/api/v1/readings` | recurso en el body (JSON) | 201, 400, 404: Record a reading | https://doofplus-platform-aw.onrender.com/scalar/#tag/readings/POST/api/v1/readings |
+| `/readings` | GET | `/api/v1/readings/{readingId}` | `readingId` (path) | 200, 404: Get a reading by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/readings/GET/api/v1/readings/{readingId} |
+| `/regulatory-reports` | GET | `/api/v1/regulatory-reports` | — | 200: Get the regulatory reports | https://doofplus-platform-aw.onrender.com/scalar/#tag/regulatory-reports/GET/api/v1/regulatory-reports |
+| `/regulatory-reports` | POST | `/api/v1/regulatory-reports` | recurso en el body (JSON) | 201, 400, 409: Create a regulatory report | https://doofplus-platform-aw.onrender.com/scalar/#tag/regulatory-reports/POST/api/v1/regulatory-reports |
+| `/regulatory-reports` | GET | `/api/v1/regulatory-reports/{regulatoryReportId}` | `regulatoryReportId` (path) | 200, 404: Get a regulatory report by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/regulatory-reports/GET/api/v1/regulatory-reports/{regulatoryReportId} |
+| `/roles` | GET | `/api/v1/roles` | — | 200, 401: Get all roles | https://doofplus-platform-aw.onrender.com/scalar/#tag/roles/GET/api/v1/roles |
+| `/sensors` | GET | `/api/v1/sensors` | `equipmentCode` (query) | 200, 400: Get the sensors | https://doofplus-platform-aw.onrender.com/scalar/#tag/sensors/GET/api/v1/sensors |
+| `/sensors` | POST | `/api/v1/sensors` | recurso en el body (JSON) | 201, 400, 404, 409: Register a sensor | https://doofplus-platform-aw.onrender.com/scalar/#tag/sensors/POST/api/v1/sensors |
+| `/sensors` | GET | `/api/v1/sensors/{sensorId}` | `sensorId` (path) | 200, 404: Get a sensor by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/sensors/GET/api/v1/sensors/{sensorId} |
+| `/sensors` | PUT | `/api/v1/sensors/{sensorId}` | `sensorId` (path), recurso en el body (JSON) | 200, 400, 404: Update a sensor | https://doofplus-platform-aw.onrender.com/scalar/#tag/sensors/PUT/api/v1/sensors/{sensorId} |
+| `/subscriptions` | GET | `/api/v1/subscriptions` | `organizationId` (query) | 200, 400: Get the subscriptions of an organization | https://doofplus-platform-aw.onrender.com/scalar/#tag/subscriptions/GET/api/v1/subscriptions |
+| `/subscriptions` | POST | `/api/v1/subscriptions` | recurso en el body (JSON) | 201, 400, 404, 409: Create a subscription | https://doofplus-platform-aw.onrender.com/scalar/#tag/subscriptions/POST/api/v1/subscriptions |
+| `/subscriptions` | GET | `/api/v1/subscriptions/{subscriptionId}` | `subscriptionId` (path) | 200, 404: Get a subscription by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/subscriptions/GET/api/v1/subscriptions/{subscriptionId} |
+| `/subscriptions` | POST | `/api/v1/subscriptions/{subscriptionId}/activations` | `subscriptionId` (path) | 200, 404, 409: Activate a subscription | https://doofplus-platform-aw.onrender.com/scalar/#tag/subscriptions/POST/api/v1/subscriptions/{subscriptionId}/activations |
+| `/subscriptions` | POST | `/api/v1/subscriptions/{subscriptionId}/cancellations` | `subscriptionId` (path) | 200, 404, 409: Cancel a subscription | https://doofplus-platform-aw.onrender.com/scalar/#tag/subscriptions/POST/api/v1/subscriptions/{subscriptionId}/cancellations |
+| `/subscriptions` | POST | `/api/v1/subscriptions/{subscriptionId}/payments` | `subscriptionId` (path), recurso en el body (JSON) | 200, 400, 404, 409, 422, 503: Pay a subscription | https://doofplus-platform-aw.onrender.com/scalar/#tag/subscriptions/POST/api/v1/subscriptions/{subscriptionId}/payments |
+| `/subscriptions` | PUT | `/api/v1/subscriptions/{subscriptionId}/plan` | `subscriptionId` (path), recurso en el body (JSON) | 200, 400, 404, 409: Change the plan of a subscription | https://doofplus-platform-aw.onrender.com/scalar/#tag/subscriptions/PUT/api/v1/subscriptions/{subscriptionId}/plan |
+| `/subscriptions` | POST | `/api/v1/subscriptions/{subscriptionId}/renewals` | `subscriptionId` (path) | 200, 404, 409: Renew a subscription | https://doofplus-platform-aw.onrender.com/scalar/#tag/subscriptions/POST/api/v1/subscriptions/{subscriptionId}/renewals |
+| `/task-comments` | GET | `/api/v1/task-comments` | `recordCode` (query) | 200: Get the task comments | https://doofplus-platform-aw.onrender.com/scalar/#tag/task-comments/GET/api/v1/task-comments |
+| `/task-comments` | POST | `/api/v1/task-comments` | recurso en el body (JSON) | 201, 400: Create a task comment | https://doofplus-platform-aw.onrender.com/scalar/#tag/task-comments/POST/api/v1/task-comments |
+| `/task-comments` | GET | `/api/v1/task-comments/{taskCommentId}` | `taskCommentId` (path) | 200, 404: Get a task comment by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/task-comments/GET/api/v1/task-comments/{taskCommentId} |
+| `/telemetry` | POST | `/api/v1/telemetry` | `X-Api-Key` (header), recurso en el body (JSON) | 202, 400, 401, 404: Receive a reading from ThingsBoard | https://doofplus-platform-aw.onrender.com/scalar/#tag/telemetry/POST/api/v1/telemetry |
+| `/tokens` | POST | `/api/v1/tokens` | recurso en el body (JSON) | 200, 401: Create authentication token (sign-in) | https://doofplus-platform-aw.onrender.com/scalar/#tag/tokens/POST/api/v1/tokens |
+| `/traceability-gaps` | GET | `/api/v1/traceability-gaps` | `batchCode` (query) | 200: Get the traceability gaps | https://doofplus-platform-aw.onrender.com/scalar/#tag/traceability-gaps/GET/api/v1/traceability-gaps |
+| `/traceability-gaps` | POST | `/api/v1/traceability-gaps` | recurso en el body (JSON) | 201, 400: Create a traceability gap | https://doofplus-platform-aw.onrender.com/scalar/#tag/traceability-gaps/POST/api/v1/traceability-gaps |
+| `/traceability-gaps` | GET | `/api/v1/traceability-gaps/{traceabilityGapId}` | `traceabilityGapId` (path) | 200, 404: Get a traceability gap by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/traceability-gaps/GET/api/v1/traceability-gaps/{traceabilityGapId} |
+| `/user-profiles` | GET | `/api/v1/user-profiles` | `organizationId` (query) | 200: Get every user profile, or the ones of an organization | https://doofplus-platform-aw.onrender.com/scalar/#tag/user-profiles/GET/api/v1/user-profiles |
+| `/user-profiles` | POST | `/api/v1/user-profiles` | recurso en el body (JSON) | 201, 400, 404, 409: Create user profile | https://doofplus-platform-aw.onrender.com/scalar/#tag/user-profiles/POST/api/v1/user-profiles |
+| `/user-profiles` | GET | `/api/v1/user-profiles/{profileId}` | `profileId` (path) | 200, 404: Get user profile by id | https://doofplus-platform-aw.onrender.com/scalar/#tag/user-profiles/GET/api/v1/user-profiles/{profileId} |
+| `/user-profiles` | PUT | `/api/v1/user-profiles/{profileId}` | `profileId` (path), recurso en el body (JSON) | 200, 404: Update the notification preferences and the language of a user profile | https://doofplus-platform-aw.onrender.com/scalar/#tag/user-profiles/PUT/api/v1/user-profiles/{profileId} |
+| `/users` | GET | `/api/v1/users` | — | 200, 401, 403: Get all users | https://doofplus-platform-aw.onrender.com/scalar/#tag/users/GET/api/v1/users |
+| `/users` | POST | `/api/v1/users` | recurso en el body (JSON) | 201, 400, 403, 409: Create user (sign-up) | https://doofplus-platform-aw.onrender.com/scalar/#tag/users/POST/api/v1/users |
+| `/users` | GET | `/api/v1/users/{userId}` | `userId` (path) | 200, 401, 404: Get user by id | https://doofplus-platform-aw.onrender.com/scalar/#tag/users/GET/api/v1/users/{userId} |
+
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review
+
+En este Sprint se publicaron las siguientes versiones, siguiendo GitFlow:
+
+- **RESTful Web Services:** `hotfix/v1.1.1` (25/11/2026) se fusionó en `main` y en `develop`, con el tag `v1.1.1`: el sign-up deja de tomar el rol y la organización que envía el cliente. Al cierre del Sprint se publicó `release/v2.0.0` (29/11/2026), con el tag `v2.0.0`: rutas sin verbos, token JWT en todos los endpoints salvo los públicos, CORS restringido a los productos de la solución, secreto JWT obligatorio, OpenAPI con la versión del proyecto y `https`, fachada de Organizations, historial de calibraciones y mantenimientos, rechazo de órdenes de producción y 233 pruebas automatizadas. El API se publica como contenedor Docker en Render desde `main`, con la base de datos MySQL en Railway. URL: https://doofplus-platform-aw.onrender.com/scalar
+- **Web Application:** `release/v3.0.0` (29/11/2026) se fusionó en `main` y en `develop`, con el tag `v3.0.0`: usa las rutas en plural de los RESTful Web Services `v2.0.0`, ya no incluye la Fake API y permite rechazar una orden de producción. Se publica en Firebase Hosting. URL: https://ingescompanycc-frontend.web.app
+
+#### 5.2.4.8. Team Collaboration Insights during Sprint
+
+Los cinco integrantes participaron en el Sprint. La siguiente tabla resume los commits de cada integrante en el Sprint (desde el 16/11/2026, sin contar los commits de merge) en `main` de la Web Application y de los RESTful Web Services.
+
+| Team Member | GitHub Username | Web Application | RESTful Web Services | Total |
+|---|---|:---:|:---:|:---:|
+| Angulo Ramírez, Marcelo Martín | Zock2005 | 0 | 18 | 18 |
+| Yarleque Ruiz, Cristina Marcela | Cris06luna | 3 | 12 | 15 |
+| Rojas Ambicho, Nestor Daniel | danRO-20 | 3 | 7 | 10 |
+| Zavaleta Gutierrez, Rodolfo Martin | gutierrezrodolfo360-bit | 0 | 9 | 9 |
+| Cobades Zamora, Yhoshua Hebert | YhoshuaCZ | 1 | 5 | 6 |
+
+- **Web Application:** https://github.com/IngesCompanyCC/doofplus-web-application/graphs/contributors y https://github.com/IngesCompanyCC/doofplus-web-application/network
+- **RESTful Web Services:** https://github.com/IngesCompanyCC/doofplus-platform/graphs/contributors y https://github.com/IngesCompanyCC/doofplus-platform/network
+
 ## 5.3. Validation Interviews
 
 ### 5.3.1. Diseño de Entrevistas
