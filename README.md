@@ -239,6 +239,7 @@ u20241f733 &nbsp; &nbsp; Zavaleta Gutierrez, Rodolfo Martin
 | 4.8.58 | 29/11/2026 | Zavaleta Gutierrez, Rodolfo Martin | Student Outcome: acciones del AV1 y de la TB2 de Angulo Ramírez, Marcelo Martín, redactadas por él, en los dos criterios. |
 | 4.8.59 | 29/11/2026 | Angulo Ramírez, Marcelo Martín | Capítulo V: 5.3.2 con la adición de una nueva entrevista de validación, el resumen de esta y cumplimiento de nuevas tareas.|
 | 4.8.60 | 29/11/2026 | Rojas Ambicho, Nestor Daniel | Capítulo V: 5.3.3 con las fechas de las sesiones de validación de 5.3.2; 5.3.2 con cinco sesiones y los nombres de la entrevistada y del entrevistador corregidos. |
+| 4.8.61 | 29/11/2026 | Rojas Ambicho, Nestor Daniel | Capítulo V: 5.2.4.3 con los estados de Jira de T140, T149, T209, T210 y T211, que pasan a Done. |
 
 ---
 
