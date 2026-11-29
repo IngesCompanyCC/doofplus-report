@@ -1761,10 +1761,23 @@ En el marco de la TB2 se realizaron cuatro sesiones de validación de las funcio
 | Edad | 64  |
 | Distrito | San Miguel  |
 | Evidencia | ![Entrevista 1 - Segmento 1](../assets/img/chapter5/validation/entrevista-julia-zotelo.jpg) |
-| Link | https://shorturl.at/hiomx|
+| Link | https://shorturl.at/RJb7R|
 | Inicio | 00:00 min |
-| Duración | 05:00 min |
+| Duración | 04:59 min |
 | Resumen | Julia Collasos es química farmacéutica en el área de Aseguramiento de la Calidad. La entrevista la realizó Angulo Ramírez, Marcelo Martín el 26/11/2026 por videollamada, con la Web Application en pantalla compartida. Julia completó las tareas asignadas: en el flujo QA-2 navegó por el repositorio de documentos de calidad, revisó versiones y el flujo de aprobación con firma electrónica; en el flujo QA-3 revisó una desviación, realizó su evaluación de riesgo y revisó el seguimiento de las acciones CAPA asociadas. Julia consideró que la plataforma puede ser una buena opción para su área, pero señaló que debe mejorar en la presentación de información al momento de reportar o generar documentos —indicando con mayor claridad los límites y campos requeridos— y que los proveedores deberían quedar mejor diferenciados visualmente una vez registrados. |
+
+| Número | 2|
+|---------|--------|
+| **Campo** | **Información** |
+| Nombre | Mariana    |
+| Apellido | Morocho Pinedo |
+| Edad | 27  |
+| Distrito | Chorrillos  |
+| Evidencia | ![Entrevista 2 - Segmento 1](../assets/img/chapter5/validation/entrevista-mariana-pinedo.jpg) |
+| Link | https://shorturl.at/RJb7R|
+| Inicio | 05:00 min |
+| Duración | 05:00 min |
+| Resumen | Mariana Morucho, profesional del área de Calidad, participó en una entrevista realizada por Cobardes Zamora, Yoshua Hebert el 28/11/2026 por videollamada, con la aplicación DoofPlus compartida en pantalla. Mariana completó las tareas asignadas: en el flujo QA-1 ingresó a DoofPlus y accedió al entorno de QA/QC; en el flujo QA-2 buscó procedimientos y revisó versiones vigentes de documentación de calidad; en el flujo QA-3 revisó una desviación y el seguimiento de las acciones CAPA asociadas; y en el flujo QA-6 revisó la trazabilidad de un lote y evaluó su liberación. Mariana consideró que la plataforma puede ser una buena opción para la gestión de calidad, pero señaló que algunos procesos podrían ser más intuitivos para usuarios nuevos. Indicó que la diferenciación entre ciertos elementos del resumen de calidad debería ser más clara y recomendó contar con tutoriales o guías paso a paso para facilitar la comprensión de funcionalidades complejas. |
 
 **Segmento: Jefe o Supervisor de Producción Farmacéutica**
 
@@ -1776,10 +1789,10 @@ En el marco de la TB2 se realizaron cuatro sesiones de validación de las funcio
 | Edad | 68 |
 | Distrito | Cercado de Arequipa  |
 | Evidencia | ![Entrevista 1 - Segmento 2](../assets/img/chapter5/validation/entrevista-alberto-vega.jpg) |
-| Link | https://shorturl.at/hiomx|
-| Inicio | 05:01 min |
-| Duración | 04:59 min |
-| Resumen | Alberto Valle es químico farmacéutico con cerca de cuarenta años de experiencia en producción farmacéutica. La entrevista la realizó Angulo Ramírez, Marcelo Martín el 25/11/2026 por videollamada. Alberto visitó primero el Website de DoofPlus, donde exploró la propuesta de valor del producto, e inició sesión en el entorno de Producción de la Web Application (PR-1). A continuación ejecutó el flujo PR-2: consultó las órdenes de producción activas, revisó el catálogo de productos con sus fórmulas maestras y el historial de los lotes. Alberto destacó como punto positivo el chat integrado entre equipos, que facilita la comunicación sin salir de la plataforma; sin embargo, indicó que la sección de lotes carece de información clave para el seguimiento real del proceso productivo y que ese apartado debería ampliarse. |
+| Link | https://shorturl.at/RJb7R|
+| Inicio | 09:59 min |
+| Duración | 05:00 min |
+| Resumen | Alberto Valle es químico farmacéutico con cerca de cuarenta años de experiencia en producción farmacéutica. La entrevista la realizó Angulo Ramírez,Marcelo Martín el 25/11/2026 por videollamada. Alberto visitó primero el Website de DoofPlus, donde exploró la propuesta de valor del producto, e inició sesión en el entorno de Producción de la Web Application (PR-1). A continuación ejecutó el flujo PR-2: consultó las órdenes de producción activas, revisó el catálogo de productos con sus fórmulas maestras y el historial de los lotes. Alberto destacó como punto positivo el chat integrado entre equipos, que facilita la comunicación sin salir de la plataforma; sin embargo, indicó que la sección de lotes carece de información clave para el seguimiento real del proceso productivo y que ese apartado debería ampliarse. |
 
 | Número | 2|
 |---------|--------|
@@ -1789,9 +1802,9 @@ En el marco de la TB2 se realizaron cuatro sesiones de validación de las funcio
 | Edad | 35  |
 | Distrito | Cercado de Lima  |
 | Evidencia | ![Entrevista 2 - Segmento 2](../assets/img/chapter5/validation/entrevista-mariela-mercado.jpg) |
-| Link | https://shorturl.at/hiomx|
-| Inicio | 10:01 min |
-| Duración | 04:59 min |
+| Link | https://shorturl.at/RJb7R|
+| Inicio | 15:00 min |
+| Duración | 05:00 min |
 | Resumen | Mariela Alanya es química farmacéutica y responsable del laboratorio de Control de Calidad del Centro Nacional de Productos Biológicos del Instituto Nacional de Salud. La entrevista la realizó Angulo Ramírez, Marcelo Martín el 26/11/2026 por videollamada, con la Web Application en pantalla compartida. Mariela ejecutó los flujos PR-2 y PR-3: en PR-2 consultó el inventario de materias primas y verificó su asignación a lotes de producción; en PR-3 revisó el resumen de monitoreo IoT e inspeccionó el estado de los equipos y sensores. Mariela valoró positivamente el chat integrado en la misma página y el formato general de presentación de datos; no obstante, señaló que la información necesita estar mejor agrupada cuando se ejecutan comandos dentro de la plataforma, para facilitar la lectura e interpretación de los resultados. |
 
 | Número | 3|
@@ -1802,8 +1815,8 @@ En el marco de la TB2 se realizaron cuatro sesiones de validación de las funcio
 | Edad | 23 |
 | Distrito | Chorrillos |
 | Evidencia | ![Entrevista 3 - Segmento 2](../assets/img/chapter5/validation/entrevista-jorge-cruz.jpg) |
-| Link | https://shorturl.at/hiomx|
-| Inicio | 15:01 min |
+| Link | https://shorturl.at/RJb7R|
+| Inicio | 20:00 min |
 | Duración | 04:59 min |
 | Resumen | Jorge Cruz es supervisor de producción. La entrevista la realizó Zavaleta Gutierrez, Rodolfo Martin el 15/11/2026 por videollamada, con la Web Application en pantalla compartida; las cámaras de los participantes solo son visibles al inicio del video. Jorge ejecutó los flujos PR-2 y PR-4: en PR-2 consultó las órdenes de producción, revisó el estado de los lotes activos y la recepción de materias primas; en PR-4 revisó las incidencias registradas en los equipos de producción. Jorge consideró que DoofPlus es muy útil para su trabajo diario y manifestó intención de adoptarlo; sin embargo, señaló que la interfaz le resultó saturada, ya que cada pantalla concentra demasiada información simultánea, lo que dificulta identificar rápidamente los datos relevantes. |
 
@@ -1821,7 +1834,7 @@ Para el AV2 el equipo hizo una primera evaluación heurística sobre los product
 | **SECCIÓN** | 8130 |
 | **PROFESORES** | Todos |
 | **AUDITOR** | IngesCompanyCC |
-| **CLIENTE(S)** | Evaluación interna del equipo y entrevistas de validación (5.3.2) con Julia Collasos Zotelo, especialista de Aseguramiento de la Calidad (12/11/2026); Alberto Valle Vega, químico farmacéutico de producción (11/11/2026); Mariela Alanya Mercado, responsable del laboratorio de Control de Calidad (12/11/2026), y Jorge Cruz, supervisor de producción (15/11/2026) |
+| **CLIENTE(S)** | Evaluación interna del equipo y entrevistas de validación (5.3.2) con Julia Collasos Zotelo, especialista de Aseguramiento de la Calidad (12/11/2026); Mariana Morocho Pinedo, especialista de Aseguramiento de la Calidad (15/11/2026); Alberto Valle Vega, químico farmacéutico de producción (11/11/2026); Mariela Alanya Mercado, responsable del laboratorio de Control de Calidad (12/11/2026), y Jorge Cruz, supervisor de producción (15/11/2026) |
 
 **SITE o APP A EVALUAR:** DoofPlus: Website (https://ingescompanycc.github.io/doofplus-website/) y Web Application (https://ingescompanycc-frontend.web.app).
 
@@ -1837,11 +1850,11 @@ El alcance de esta evaluación incluye la revisión de la usabilidad de las sigu
 6. Consultar las órdenes de producción, los productos, las fórmulas maestras y los lotes (Producción).
 7. Revisar las materias primas, el resumen IoT y los equipos y sensores (QA/QC y Producción).
 8. Recibir materias primas y monitorear los equipos de la planta (Producción).
+9. Liberar un lote con firma electrónica.
 
 No están incluidas en esta versión de la evaluación las siguientes tareas, porque ninguna sesión de validación llegó a ejecutarlas:
 
-1. Liberar un lote con firma electrónica.
-2. Invitar a un usuario y gestionar la suscripción.
+1. Invitar a un usuario y gestionar la suscripción.
 
 **ESCALA DE SEVERIDAD:**
 
@@ -2219,7 +2232,8 @@ En este anexo se reúnen los enlaces a los videos de evidencia que se presentan 
 | Navegación del prototipo | upc-pre-202620-1asi0730-8130-IngesCompanyCC-prototypenavigation-sprint-3 | [4.5. Web Applications Prototyping](chapter4.md#45-web-applications-prototyping) | https://youtu.be/uWBS95rbGdk |
 | Navegación del producto (Sprint 2) | upc-pre-202620-1asi0730-8130-IngesCompanyCC-productnavigation-sprint-2 | [5.2.2.5. Execution Evidence for Sprint Review](#5225-execution-evidence-for-sprint-review) | https://shorturl.at/0Cnai |
 | Navegación del producto (Sprint 3) | upc-pre-202620-1asi0730-8130-IngesCompanyCC-productnavigation-sprint-3 | [5.2.3.5. Execution Evidence for Sprint Review](#5235-execution-evidence-for-sprint-review) | https://shorturl.at/ct3fQ (Website 0:00 - 5:00, Web Application 5:01 - 10:00, RESTful Web Services 10:01 - 14:58) |
-| Entrevistas de validación | upc-pre-202620-1asi0730-8130-IngesCompanyCC-validation-sprint-3 | [5.3.2. Registro de Entrevistas](#532-registro-de-entrevistas) | https://youtu.be/inIPauYigW0 |
+| Entrevistas de validación (Sprint 3) | upc-pre-202620-1asi0730-8130-IngesCompanyCC-validation-sprint-3 | [5.3.2. Registro de Entrevistas](#532-registro-de-entrevistas) | https://youtu.be/inIPauYigW0 |
+| Entrevistas de validación (Sprint 4) | upc-pre-202620-1asi0730-8130-IngesCompanyCC-validation-sprint-4 | [5.3.2. Registro de Entrevistas](#532-registro-de-entrevistas) | https://shorturl.at/RJb7R|
 | About-the-Product | upc-pre-202620-1asi0730-8130-IngesCompanyCC-about-the-product-sprint-3 | [5.4. Video About-the-Product](#54-video-about-the-product) | https://youtu.be/m5nkEdCl6PY |
 | About-the-Team | upc-pre-202620-1asi0730-8130-IngesCompanyCC-about-the-team-sprint-3 | [Video About-The-Team](#video-about-the-team) | https://www.youtube.com/watch?v=pE0AvoDX4XY |
 
