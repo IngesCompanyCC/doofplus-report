@@ -244,6 +244,7 @@ u20241f733 &nbsp; &nbsp; Zavaleta Gutierrez, Rodolfo Martin
 | 4.8.63 | 29/11/2026 | Rojas Ambicho, Nestor Daniel | Capítulo V: 5.2.4.4 a 5.2.4.8 con los commits del Sprint 4, la evidencia de ejecución, la documentación de la API `v2.0.0` (91 rutas y 137 operaciones), los releases `v2.0.0` de los RESTful Web Services y `v3.0.0` de la Web Application, y los commits por integrante. |
 | 4.8.64 | 29/11/2026 | Rojas Ambicho, Nestor Daniel | Capítulo V: 5.2.2.5 sin la contraseña ni el código de dos pasos de las cuentas de prueba, que el equipo entrega al docente por separado. |
 | 4.8.65 | 29/11/2026 | Rojas Ambicho, Nestor Daniel | Capítulo V: 5.2.4.3 con T212 en Done, tras publicar los RESTful Web Services `v2.0.0` y la Web Application `v3.0.0`. |
+| 4.8.66 | 29/11/2026 | Rojas Ambicho, Nestor Daniel | Capítulo V: 5.2.2.5 remite a las cuentas de prueba del README de la Web Application; 5.2.4.7 con su `hotfix/v3.0.1`. |
 
 ---
 

@@ -632,7 +632,7 @@ En este Sprint se completó el Website, publicada en GitHub Pages, y se implemen
 
 *Figura: Menú de navegación en mobile (US44).*
 
-**Web Application:** https://ingescompanycc-frontend.web.app (cuentas de prueba por rol: QA/QC, Producción y Administración; el equipo entrega sus credenciales al docente por separado).
+**Web Application:** https://ingescompanycc-frontend.web.app (cuentas de prueba por rol, QA/QC, Producción y Administración, en la sección *Demo access* del README del repositorio).
 
 ![Elección de entorno (US06)](../assets/img/chapter5/sprint2/web-app/01-sign-in.png)
 
@@ -1887,7 +1887,7 @@ Los RESTful Web Services se documentan con OpenAPI (Microsoft.AspNetCore.OpenApi
 En este Sprint se publicaron las siguientes versiones, siguiendo GitFlow:
 
 - **RESTful Web Services:** `hotfix/v1.1.1` (25/11/2026) se fusionó en `main` y en `develop`, con el tag `v1.1.1`: el sign-up deja de tomar el rol y la organización que envía el cliente. Al cierre del Sprint se publicó `release/v2.0.0` (29/11/2026), con el tag `v2.0.0`: rutas sin verbos, token JWT en todos los endpoints salvo los públicos, CORS restringido a los productos de la solución, secreto JWT obligatorio, OpenAPI con la versión del proyecto y `https`, fachada de Organizations, historial de calibraciones y mantenimientos, rechazo de órdenes de producción y 233 pruebas automatizadas. El API se publica como contenedor Docker en Render desde `main`, con la base de datos MySQL en Railway. URL: https://doofplus-platform-aw.onrender.com/scalar
-- **Web Application:** `release/v3.0.0` (29/11/2026) se fusionó en `main` y en `develop`, con el tag `v3.0.0`: usa las rutas en plural de los RESTful Web Services `v2.0.0`, ya no incluye la Fake API y permite rechazar una orden de producción. Se publica en Firebase Hosting. URL: https://ingescompanycc-frontend.web.app
+- **Web Application:** `release/v3.0.0` (29/11/2026) se fusionó en `main` y en `develop`, con el tag `v3.0.0`: usa las rutas en plural de los RESTful Web Services `v2.0.0`, ya no incluye la Fake API y permite rechazar una orden de producción. Después se publicó `hotfix/v3.0.1` (29/11/2026), con las cuentas de prueba de cada entorno en el README. Se publica en Firebase Hosting. URL: https://ingescompanycc-frontend.web.app
 
 #### 5.2.4.8. Team Collaboration Insights during Sprint
 
