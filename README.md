@@ -241,6 +241,7 @@ u20241f733 &nbsp; &nbsp; Zavaleta Gutierrez, Rodolfo Martin
 | 4.8.60 | 29/11/2026 | Rojas Ambicho, Nestor Daniel | Capítulo V: 5.3.3 con las fechas de las sesiones de validación de 5.3.2; 5.3.2 con cinco sesiones y los nombres de la entrevistada y del entrevistador corregidos. |
 | 4.8.61 | 29/11/2026 | Rojas Ambicho, Nestor Daniel | Capítulo V: 5.2.4.3 con los estados de Jira de T140, T149, T209, T210 y T211, que pasan a Done. |
 | 4.8.62 | 29/11/2026 | Rojas Ambicho, Nestor Daniel | Capítulo V: 5.2.4.3 con la tarea T220, el rechazo de una orden de producción en la Web Application. |
+| 4.8.63 | 29/11/2026 | Rojas Ambicho, Nestor Daniel | Capítulo V: 5.2.4.4 a 5.2.4.8 con los commits del Sprint 4, la evidencia de ejecución, la documentación de la API `v2.0.0` (91 rutas y 137 operaciones), los releases `v2.0.0` de los RESTful Web Services y `v3.0.0` de la Web Application, y los commits por integrante. |
 
 ---
 
@@ -473,6 +474,11 @@ Para la entrega TB2 (16/11/2026 al 29/11/2026) se agregó la sección 5.2.4 Spri
       - [5.2.4.1. Sprint Planning 4](docs/chapter5.md#5241-sprint-planning-4)
       - [5.2.4.2. Aspect Leaders and Collaborators](docs/chapter5.md#5242-aspect-leaders-and-collaborators)
       - [5.2.4.3. Sprint Backlog 4](docs/chapter5.md#5243-sprint-backlog-4)
+      - [5.2.4.4. Development Evidence for Sprint Review](docs/chapter5.md#5244-development-evidence-for-sprint-review)
+      - [5.2.4.5. Execution Evidence for Sprint Review](docs/chapter5.md#5245-execution-evidence-for-sprint-review)
+      - [5.2.4.6. Services Documentation Evidence for Sprint Review](docs/chapter5.md#5246-services-documentation-evidence-for-sprint-review)
+      - [5.2.4.7. Software Deployment Evidence for Sprint Review](docs/chapter5.md#5247-software-deployment-evidence-for-sprint-review)
+      - [5.2.4.8. Team Collaboration Insights during Sprint](docs/chapter5.md#5248-team-collaboration-insights-during-sprint)
   - [5.3. Validation Interviews](docs/chapter5.md#53-validation-interviews)
     - [5.3.1. Diseño de Entrevistas](docs/chapter5.md#531-diseño-de-entrevistas)
     - [5.3.2. Registro de Entrevistas](docs/chapter5.md#532-registro-de-entrevistas)
