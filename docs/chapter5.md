@@ -1749,7 +1749,7 @@ Durante las tareas se anota, para cada una: si la completó, cuánto tardó, dó
 
 ### 5.3.2. Registro de Entrevistas
 
-En el marco de la TB2 se realizaron cuatro sesiones de validación de las funcionalidades implementadas hasta el Sprint 4, con representantes de los dos segmentos objetivo, con la Web Application publicada en pantalla compartida.
+En el marco de la TB2 se realizaron cinco sesiones de validación de las funcionalidades implementadas hasta el Sprint 4, con representantes de los dos segmentos objetivo, con la Web Application publicada en pantalla compartida.
 
 **Segmento: Especialista de Aseguramiento y Control de Calidad (QA/QC)**
 
@@ -1777,7 +1777,7 @@ En el marco de la TB2 se realizaron cuatro sesiones de validación de las funcio
 | Link | https://shorturl.at/RJb7R|
 | Inicio | 05:00 min |
 | Duración | 05:00 min |
-| Resumen | Mariana Morucho, profesional del área de Calidad, participó en una entrevista realizada por Cobardes Zamora, Yoshua Hebert el 28/11/2026 por videollamada, con la aplicación DoofPlus compartida en pantalla. Mariana completó las tareas asignadas: en el flujo QA-1 ingresó a DoofPlus y accedió al entorno de QA/QC; en el flujo QA-2 buscó procedimientos y revisó versiones vigentes de documentación de calidad; en el flujo QA-3 revisó una desviación y el seguimiento de las acciones CAPA asociadas; y en el flujo QA-6 revisó la trazabilidad de un lote y evaluó su liberación. Mariana consideró que la plataforma puede ser una buena opción para la gestión de calidad, pero señaló que algunos procesos podrían ser más intuitivos para usuarios nuevos. Indicó que la diferenciación entre ciertos elementos del resumen de calidad debería ser más clara y recomendó contar con tutoriales o guías paso a paso para facilitar la comprensión de funcionalidades complejas. |
+| Resumen | Mariana Morocho, profesional del área de Calidad, participó en una entrevista realizada por Cobades Zamora, Yhoshua Hebert el 28/11/2026 por videollamada, con la aplicación DoofPlus compartida en pantalla. Mariana completó las tareas asignadas: en el flujo QA-1 ingresó a DoofPlus y accedió al entorno de QA/QC; en el flujo QA-2 buscó procedimientos y revisó versiones vigentes de documentación de calidad; en el flujo QA-3 revisó una desviación y el seguimiento de las acciones CAPA asociadas; y en el flujo QA-6 revisó la trazabilidad de un lote y evaluó su liberación. Mariana consideró que la plataforma puede ser una buena opción para la gestión de calidad, pero señaló que algunos procesos podrían ser más intuitivos para usuarios nuevos. Indicó que la diferenciación entre ciertos elementos del resumen de calidad debería ser más clara y recomendó contar con tutoriales o guías paso a paso para facilitar la comprensión de funcionalidades complejas. |
 
 **Segmento: Jefe o Supervisor de Producción Farmacéutica**
 
@@ -1792,7 +1792,7 @@ En el marco de la TB2 se realizaron cuatro sesiones de validación de las funcio
 | Link | https://shorturl.at/RJb7R|
 | Inicio | 09:59 min |
 | Duración | 05:00 min |
-| Resumen | Alberto Valle es químico farmacéutico con cerca de cuarenta años de experiencia en producción farmacéutica. La entrevista la realizó Angulo Ramírez,Marcelo Martín el 25/11/2026 por videollamada. Alberto visitó primero el Website de DoofPlus, donde exploró la propuesta de valor del producto, e inició sesión en el entorno de Producción de la Web Application (PR-1). A continuación ejecutó el flujo PR-2: consultó las órdenes de producción activas, revisó el catálogo de productos con sus fórmulas maestras y el historial de los lotes. Alberto destacó como punto positivo el chat integrado entre equipos, que facilita la comunicación sin salir de la plataforma; sin embargo, indicó que la sección de lotes carece de información clave para el seguimiento real del proceso productivo y que ese apartado debería ampliarse. |
+| Resumen | Alberto Valle es químico farmacéutico con cerca de cuarenta años de experiencia en producción farmacéutica. La entrevista la realizó Angulo Ramírez, Marcelo Martín el 25/11/2026 por videollamada. Alberto visitó primero el Website de DoofPlus, donde exploró la propuesta de valor del producto, e inició sesión en el entorno de Producción de la Web Application (PR-1). A continuación ejecutó el flujo PR-2: consultó las órdenes de producción activas, revisó el catálogo de productos con sus fórmulas maestras y el historial de los lotes. Alberto destacó como punto positivo el chat integrado entre equipos, que facilita la comunicación sin salir de la plataforma; sin embargo, indicó que la sección de lotes carece de información clave para el seguimiento real del proceso productivo y que ese apartado debería ampliarse. |
 
 | Número | 2|
 |---------|--------|
@@ -1834,7 +1834,7 @@ Para el AV2 el equipo hizo una primera evaluación heurística sobre los product
 | **SECCIÓN** | 8130 |
 | **PROFESORES** | Todos |
 | **AUDITOR** | IngesCompanyCC |
-| **CLIENTE(S)** | Evaluación interna del equipo y entrevistas de validación (5.3.2) con Julia Collasos Zotelo, especialista de Aseguramiento de la Calidad (12/11/2026); Mariana Morocho Pinedo, especialista de Aseguramiento de la Calidad (15/11/2026); Alberto Valle Vega, químico farmacéutico de producción (11/11/2026); Mariela Alanya Mercado, responsable del laboratorio de Control de Calidad (12/11/2026), y Jorge Cruz, supervisor de producción (15/11/2026) |
+| **CLIENTE(S)** | Evaluación interna del equipo y entrevistas de validación (5.3.2) con Julia Collasos Zotelo, especialista de Aseguramiento de la Calidad (26/11/2026); Mariana Morocho Pinedo, especialista de Aseguramiento de la Calidad (28/11/2026); Alberto Valle Vega, químico farmacéutico de producción (25/11/2026); Mariela Alanya Mercado, responsable del laboratorio de Control de Calidad (26/11/2026), y Jorge Cruz, supervisor de producción (15/11/2026) |
 
 **SITE o APP A EVALUAR:** DoofPlus: Website (https://ingescompanycc.github.io/doofplus-website/) y Web Application (https://ingescompanycc-frontend.web.app).
 

@@ -238,6 +238,7 @@ u20241f733 &nbsp; &nbsp; Zavaleta Gutierrez, Rodolfo Martin
 | 4.8.57 | 29/11/2026 | Rojas Ambicho, Nestor Daniel | Bibliografía: entradas de Agencia Andina (2024), Gestión (2026) y Minero & Kuger (2024), citadas en el Capítulo I; la cita de Agencia Andina pasa al año de su publicación y se quita el número de países de la encuesta de ISPE, que la fuente no indica. |
 | 4.8.58 | 29/11/2026 | Zavaleta Gutierrez, Rodolfo Martin | Student Outcome: acciones del AV1 y de la TB2 de Angulo Ramírez, Marcelo Martín, redactadas por él, en los dos criterios. |
 | 4.8.59 | 29/11/2026 | Angulo Ramírez, Marcelo Martín | Capítulo V: 5.3.2 con la adición de una nueva entrevista de validación, el resumen de esta y cumplimiento de nuevas tareas.|
+| 4.8.60 | 29/11/2026 | Rojas Ambicho, Nestor Daniel | Capítulo V: 5.3.3 con las fechas de las sesiones de validación de 5.3.2; 5.3.2 con cinco sesiones y los nombres de la entrevistada y del entrevistador corregidos. |
 
 ---
 
