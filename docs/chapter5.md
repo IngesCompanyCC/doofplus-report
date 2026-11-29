@@ -1738,6 +1738,16 @@ En este Sprint la Web Application trabaja solo con los RESTful Web Services: se 
 - **Web Application:** https://ingescompanycc-frontend.web.app
 - **RESTful Web Services (Scalar):** https://doofplus-platform-aw.onrender.com/scalar
 
+Video de navegación del producto: upc-pre-202620-1asi0730-8130-IngesCompanyCC-productnavigation-sprint-4 (duración: [DURACIÓN]), ver en Microsoft Stream: [ENLACE DE STREAM]. Muestra la navegación de los tres productos en este orden:
+
+- **Website:** 0:00 - [FIN].
+- **Web Application:** [INICIO] - [FIN].
+- **RESTful Web Services (Scalar):** [INICIO] - [FIN].
+
+[![Video de navegación del producto del Sprint 4](../assets/img/chapter5/sprint4/product-navigation-sprint-4.jpg)]([ENLACE DE STREAM])
+
+*Figura: Cuadro del video de navegación del producto del Sprint 4 (minuto [MINUTO], [QUÉ SE VE EN LA CAPTURA]).*
+
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
 
 Los RESTful Web Services se documentan con OpenAPI (Microsoft.AspNetCore.OpenApi) y Scalar. La versión `v2.0.0` expone 91 rutas y 137 operaciones bajo el prefijo `/api/v1`, nombradas con sustantivos en plural. Las operaciones nuevas de este Sprint son el historial de calibraciones (`GET` y `POST /equipment/{equipmentId}/calibrations`), el de mantenimientos (`GET` y `POST /equipment/{equipmentId}/maintenances`) y el rechazo de una orden de producción (`POST /production-orders/{productionOrderId}/rejections`). Todas las operaciones exigen el token JWT, salvo las públicas: el sign-in, el sign-up, las consultas de contacto y la telemetría de ThingsBoard, que usa su propia API key. El documento publicado muestra la versión del proyecto y el servidor con `https://`. La especificación se puede descargar en https://doofplus-platform-aw.onrender.com/openapi/v1.json y la URL base publicada es `https://doofplus-platform-aw.onrender.com/api/v1`. La siguiente tabla documenta cada operación, con su enlace a Scalar. El servicio usa el plan gratuito de Render, que lo suspende cuando no recibe peticiones, por lo que la primera petición puede tardar cerca de un minuto.
@@ -2511,6 +2521,7 @@ En este anexo se reúnen los enlaces a los videos de evidencia que se presentan 
 | Navegación del prototipo | upc-pre-202620-1asi0730-8130-IngesCompanyCC-prototypenavigation-sprint-3 | [4.5. Web Applications Prototyping](chapter4.md#45-web-applications-prototyping) | https://youtu.be/uWBS95rbGdk |
 | Navegación del producto (Sprint 2) | upc-pre-202620-1asi0730-8130-IngesCompanyCC-productnavigation-sprint-2 | [5.2.2.5. Execution Evidence for Sprint Review](#5225-execution-evidence-for-sprint-review) | https://shorturl.at/0Cnai |
 | Navegación del producto (Sprint 3) | upc-pre-202620-1asi0730-8130-IngesCompanyCC-productnavigation-sprint-3 | [5.2.3.5. Execution Evidence for Sprint Review](#5235-execution-evidence-for-sprint-review) | https://shorturl.at/ct3fQ (Website 0:00 - 5:00, Web Application 5:01 - 10:00, RESTful Web Services 10:01 - 14:58) |
+| Navegación del producto (Sprint 4) | upc-pre-202620-1asi0730-8130-IngesCompanyCC-productnavigation-sprint-4 | [5.2.4.5. Execution Evidence for Sprint Review](#5245-execution-evidence-for-sprint-review) | [ENLACE DE STREAM] (Website 0:00 - [FIN], Web Application [INICIO] - [FIN], RESTful Web Services [INICIO] - [FIN]) |
 | Entrevistas de validación (Sprint 3) | upc-pre-202620-1asi0730-8130-IngesCompanyCC-validation-sprint-3 | [5.3.2. Registro de Entrevistas](#532-registro-de-entrevistas) | https://youtu.be/inIPauYigW0 |
 | Entrevistas de validación (Sprint 4) | upc-pre-202620-1asi0730-8130-IngesCompanyCC-validation-sprint-4 | [5.3.2. Registro de Entrevistas](#532-registro-de-entrevistas) | https://shorturl.at/RJb7R|
 | About-the-Product | upc-pre-202620-1asi0730-8130-IngesCompanyCC-about-the-product-sprint-3 | [5.4. Video About-the-Product](#54-video-about-the-product) | https://youtu.be/m5nkEdCl6PY |
