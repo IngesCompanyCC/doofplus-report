@@ -1777,7 +1777,7 @@ En el marco de la TB2 se realizaron cuatro sesiones de validación de las funcio
 | Link | https://shorturl.at/RJb7R|
 | Inicio | 05:00 min |
 | Duración | 05:00 min |
-| Resumen | Mariana Morucho, profesional del área de Calidad, participó en una entrevista realizada por Angulo Ramírez, Marcelo Martín mediante videollamada con la plataforma DoofPlus compartida en pantalla. Mariana completó las tareas asignadas: en el flujo QA-1 ingresó a la plataforma y accedió al entorno de QA/QC; en el flujo QA-2 buscó procedimientos y revisó versiones aprobadas de documentación de calidad; y en el flujo QA-3 revisó el proceso para gestionar desviaciones y las acciones CAPA asociadas.Mariana consideró que la plataforma puede ser una buena opción para centralizar los procesos de calidad, destacando que cuenta con las funcionalidades necesarias para la gestión documental, el seguimiento de acciones y el control de calidad. Sin embargo, señaló que algunos procesos podrían ser más claros para los usuarios nuevos, recomendando mejorar la diferenciación visual de ciertos elementos del resumen de calidad y proporcionar tutoriales o guías paso a paso para facilitar el uso de funcionalidades más complejas. |
+| Resumen | Mariana Morucho, profesional del área de Calidad, participó en una entrevista realizada por Cobardes Zamora, Yoshua Hebert el 28/11/2026 por videollamada, con la aplicación DoofPlus compartida en pantalla. Mariana completó las tareas asignadas: en el flujo QA-1 ingresó a DoofPlus y accedió al entorno de QA/QC; en el flujo QA-2 buscó procedimientos y revisó versiones vigentes de documentación de calidad; en el flujo QA-3 revisó una desviación y el seguimiento de las acciones CAPA asociadas; y en el flujo QA-6 revisó la trazabilidad de un lote y evaluó su liberación. Mariana consideró que la plataforma puede ser una buena opción para la gestión de calidad, pero señaló que algunos procesos podrían ser más intuitivos para usuarios nuevos. Indicó que la diferenciación entre ciertos elementos del resumen de calidad debería ser más clara y recomendó contar con tutoriales o guías paso a paso para facilitar la comprensión de funcionalidades complejas. |
 
 **Segmento: Jefe o Supervisor de Producción Farmacéutica**
 
@@ -1792,7 +1792,7 @@ En el marco de la TB2 se realizaron cuatro sesiones de validación de las funcio
 | Link | https://shorturl.at/RJb7R|
 | Inicio | 09:59 min |
 | Duración | 05:00 min |
-| Resumen | Alberto Valle es químico farmacéutico con cerca de cuarenta años de experiencia en producción farmacéutica. La entrevista la realizó Cobardes Zamora, Yoshua Hebert el 28/11/2026 por videollamada. Alberto visitó primero el Website de DoofPlus, donde exploró la propuesta de valor del producto, e inició sesión en el entorno de Producción de la Web Application (PR-1). A continuación ejecutó el flujo PR-2: consultó las órdenes de producción activas, revisó el catálogo de productos con sus fórmulas maestras y el historial de los lotes. Alberto destacó como punto positivo el chat integrado entre equipos, que facilita la comunicación sin salir de la plataforma; sin embargo, indicó que la sección de lotes carece de información clave para el seguimiento real del proceso productivo y que ese apartado debería ampliarse. |
+| Resumen | Alberto Valle es químico farmacéutico con cerca de cuarenta años de experiencia en producción farmacéutica. La entrevista la realizó Angulo Ramírez,Marcelo Martín el 25/11/2026 por videollamada. Alberto visitó primero el Website de DoofPlus, donde exploró la propuesta de valor del producto, e inició sesión en el entorno de Producción de la Web Application (PR-1). A continuación ejecutó el flujo PR-2: consultó las órdenes de producción activas, revisó el catálogo de productos con sus fórmulas maestras y el historial de los lotes. Alberto destacó como punto positivo el chat integrado entre equipos, que facilita la comunicación sin salir de la plataforma; sin embargo, indicó que la sección de lotes carece de información clave para el seguimiento real del proceso productivo y que ese apartado debería ampliarse. |
 
 | Número | 2|
 |---------|--------|
@@ -1850,11 +1850,11 @@ El alcance de esta evaluación incluye la revisión de la usabilidad de las sigu
 6. Consultar las órdenes de producción, los productos, las fórmulas maestras y los lotes (Producción).
 7. Revisar las materias primas, el resumen IoT y los equipos y sensores (QA/QC y Producción).
 8. Recibir materias primas y monitorear los equipos de la planta (Producción).
+9. Liberar un lote con firma electrónica.
 
 No están incluidas en esta versión de la evaluación las siguientes tareas, porque ninguna sesión de validación llegó a ejecutarlas:
 
-1. Liberar un lote con firma electrónica.
-2. Invitar a un usuario y gestionar la suscripción.
+1. Invitar a un usuario y gestionar la suscripción.
 
 **ESCALA DE SEVERIDAD:**
 
