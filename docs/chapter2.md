@@ -274,13 +274,17 @@ En esta sección se presentan los resultados obtenidos de las entrevistas realiz
 
 En esta sección se presenta el análisis detallado de la información recolectada. Para cada segmento, se explican primero los hallazgos estadísticos objetivos y subjetivos, seguidos de la evidencia gráfica correspondiente.
 
+Los datos de dispositivo, sistema operativo, navegador, software y canales de comunicación se complementaron con una consulta posterior del equipo a los entrevistados.
+
 ##### Segmento 1: Especialista de Aseguramiento y Control de Calidad (QA/QC)
 
 **Caracteristicas Objetivas:**
 
-- Respecto a la infraestructura tecnológica utilizada, el 100% utiliza computadoras o laptops como herramienta principal de trabajo. Asimismo, el 33% utiliza dispositivos Android como apoyo para actividades operativas y consulta de información.
-- En relación con las tecnologías empleadas, el 100% utiliza sistemas digitales de registro o gestión institucional, mientras que el 33% utiliza Microsoft Word, el 33% utiliza Microsoft Excel y el 33% utiliza Google Chrome como herramientas complementarias para la gestión documental y el acceso a información corporativa.
-- Además, el 100% trabaja bajo un modelo híbrido de documentación física y digital, administrando procedimientos, protocolos, registros, historiales, reportes y evidencias necesarias para auditorías o procesos regulatorios.
+- Respecto a la infraestructura tecnológica, el 100% (3 de 3) utiliza computadoras o laptops como herramienta principal de trabajo y el 67% (2 de 3) trabaja con Windows; el tercer entrevistado no mencionó su sistema operativo. Además, el 33% (1 de 3) utiliza dispositivos Android como apoyo para actividades operativas y consulta de información.
+- En cuanto a los navegadores, el 67% utiliza Google Chrome y el 33% Microsoft Edge.
+- En relación con el software de trabajo, el 67% utiliza Microsoft Excel y el 33% Microsoft Word. El 33% utiliza sistemas digitales de registro institucional y otro 33% no emplea una herramienta específica, pues documenta en papel.
+- Respecto a los canales de comunicación, el 100% utiliza WhatsApp y el 67% utiliza el correo electrónico.
+- Además, el 67% (2 de 3) conserva sus registros en papel, administrando procedimientos, protocolos, registros, historiales, reportes y evidencias necesarias para auditorías o procesos regulatorios.
 - Por otro lado, el 67% de los entrevistados manifestó dificultades relacionadas con la búsqueda, acceso o integración de información proveniente de diferentes fuentes, situación que genera retrasos en actividades de validación, consulta y seguimiento de registros.
 - Finalmente, el 100% participa en procesos de gestión de incidencias, desviaciones, no conformidades o eventos que requieren trazabilidad y seguimiento documental, reflejando la necesidad de mantener información confiable y actualizada.
 
@@ -299,8 +303,10 @@ En esta sección se presenta el análisis detallado de la información recolecta
 
 **Caracteristicas Objetivas:**
 
-- Respecto a los dispositivos de trabajo, el 67% de los entrevistados manifestó utilizar computadoras o laptops como herramienta principal para realizar actividades relacionadas con el seguimiento de lotes, gestión documental y consulta de información operativa.
-- En relación con las tecnologías empleadas, el 67% utiliza Microsoft Excel como herramienta para registrar, controlar o analizar información relacionada con la producción, mientras que el 67% utiliza correos electrónicos para coordinar actividades con otras áreas. Además, el 33% utiliza sistemas internos de gestión documental para acceder y administrar registros asociados a la fabricación y control de calidad.
+- Respecto a los dispositivos de trabajo, el 100% (3 de 3) utiliza computadoras o laptops como herramienta principal y el 67% (2 de 3) trabaja con Windows; el tercer entrevistado no mencionó su sistema operativo.
+- En cuanto al navegador, el 100% utiliza Google Chrome.
+- En relación con el software de trabajo, el 100% utiliza Microsoft Excel y el 67% Microsoft Word, para registrar, controlar o analizar información de la producción. Además, el 33% utiliza sistemas internos de gestión documental.
+- Respecto a los canales de comunicación, el 100% utiliza WhatsApp y el 67% utiliza el correo electrónico.
 - Por otra parte, el 100% de los entrevistados utiliza registros físicos, formularios o documentación documental para realizar actividades de seguimiento y control de producción, evidenciando que gran parte de la trazabilidad continúa dependiendo de mecanismos manuales o esquemas híbridos de gestión de información.
 - Asimismo, el 100% considera fundamental el seguimiento de lotes, las desviaciones, los resultados de calidad y los parámetros de producción para la toma de decisiones operativas. Sin embargo, el 67% manifestó dificultades para acceder rápidamente al historial completo de un lote debido a que la información se encuentra distribuida entre documentos físicos, correos electrónicos y archivos digitales independientes.
 
@@ -351,7 +357,7 @@ A partir del análisis de las entrevistas y la información recopilada sobre los
 
 **1) Segmento 1: Especialista de Aseguramiento y Control de Calidad (QA/QC)**
 
-Para este segmento se elaboró el User Persona María México, tomando como referencia el perfil de los profesionales responsables de las actividades de aseguramiento y control de calidad dentro de laboratorios farmacéuticos. Se consideraron factores como su experiencia en validaciones, revisión documental, verificación de equipos y evaluación de personal analista, así como su participación en la gestión de protocolos, registros y auditorías regulatorias. Sus principales frustraciones se relacionan con la dependencia de procesos manuales para revisar cálculos, informes y documentación antes de registrar los resultados en los sistemas de la organización, lo que incrementa el tiempo invertido en tareas operativas y dificulta la preparación de evidencias para inspecciones y auditorías. Asimismo, se tomó en cuenta su necesidad de disponer de una plataforma que centralice la información de calidad, facilite la trazabilidad de los lotes, automatice la generación de reportes y reduzca la carga administrativa asociada a la gestión documental, permitiéndole dedicar más tiempo a actividades de supervisión y mejora continua de los procesos de calidad.
+Para este segmento se elaboró el User Persona María México, tomando como referencia el perfil de los profesionales responsables de las actividades de aseguramiento y control de calidad dentro de laboratorios farmacéuticos. Se consideraron factores como su experiencia en validaciones, revisión documental, verificación de equipos y evaluación de personal analista, así como su participación en la gestión de protocolos, registros y auditorías regulatorias. Sus principales frustraciones se relacionan con la dependencia de procesos manuales para revisar cálculos, informes y documentación antes de registrar los resultados, lo que incrementa el tiempo invertido en tareas operativas y dificulta la preparación de evidencias para inspecciones y auditorías. Asimismo, se tomó en cuenta su necesidad de disponer de una plataforma que centralice la información de calidad, facilite la trazabilidad de los lotes, automatice la generación de reportes y reduzca la carga administrativa asociada a la gestión documental, permitiéndole dedicar más tiempo a actividades de supervisión y mejora continua de los procesos de calidad.
 
 ![User - Segmento 1](../assets/img/chapter2/interview/segmento1/user-persona1.png)
 
