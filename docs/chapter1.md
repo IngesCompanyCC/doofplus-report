@@ -305,6 +305,6 @@ Características demográficas:
 Información estadística de sustento:
 
 - Las BPM de la OMS exigen que durante la fabricación se registre, manual o automáticamente, que se cumplieron todos los pasos de los procedimientos y que la cantidad y calidad del producto son las esperadas; estos registros los genera y supervisa Producción (World Health Organization, 2014).
-- En la encuesta Pharma 4.0 de ISPE (418 profesionales de 45 países), la proporción de organizaciones que aún no iniciaban su transformación digital bajó de 31.2% en 2021 a 15.1% en 2023, y el 58.1% ya contaba con pilotos o acciones sistemáticas en curso (Minero & Kuger, 2024).
-- El sector farmacéutico peruano proyectó un crecimiento de 4% para 2025 según la Asociación Nacional de Laboratorios Farmacéuticos (Agencia Andina, 2025), lo que incrementa el volumen de lotes que los supervisores deben controlar y documentar.
+- En la encuesta Pharma 4.0 de ISPE (418 profesionales), la proporción de organizaciones que aún no iniciaban su transformación digital bajó de 31.2% en 2021 a 15.1% en 2023, y el 58.1% ya contaba con pilotos o acciones sistemáticas en curso (Minero & Kuger, 2024).
+- El sector farmacéutico peruano proyectó un crecimiento de 4% para 2025 según la Asociación Nacional de Laboratorios Farmacéuticos (Agencia Andina, 2024), lo que incrementa el volumen de lotes que los supervisores deben controlar y documentar.
 - Las BPM evaluadas por DIGEMID incluyen procesos de producción, calidad de materias primas, controles de laboratorio, condiciones de almacenamiento y trazabilidad de productos (Gestión, 2026), aspectos que dependen de los registros que genera Producción.

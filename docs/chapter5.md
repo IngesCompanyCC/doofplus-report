@@ -2012,6 +2012,10 @@ Adzic, G. (2012). <em>Impact mapping: Making a big impact with software products
 </div>
 
 <div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
+Agencia Andina. (2024, 8 de diciembre). <em>Sector farmacéutico proyecta un crecimiento de 4% para el 2025</em>. https://andina.pe/agencia/noticia-sector-farmaceutico-proyecta-un-crecimiento-4-para-2025-1010718.aspx
+</div>
+
+<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
 Brandolini, A. (2021). <em>Introducing EventStorming: An act of deliberate collective learning</em>. Leanpub. https://leanpub.com/introducing_eventstorming
 </div>
 
@@ -2048,6 +2052,10 @@ Fielding, R. T. (2000). <em>Architectural styles and the design of network-based
 </div>
 
 <div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
+Gestión. (2026, 29 de septiembre). <em>Buenas prácticas: solo 4 de cada 10 laboratorios inspeccionados lograron certificación</em>. https://gestion.pe/peru/buenas-practicas-de-manufactura-solo-4-de-cada-10-laboratorios-inspeccionados-lograron-certificacion-noticia/
+</div>
+
+<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
 Google. (s. f.). <em>Firebase Hosting documentation</em>. https://firebase.google.com/docs/hosting
 </div>
 
@@ -2081,6 +2089,10 @@ Microsoft. (s. f.). <em>ASP.NET Core documentation</em>. https://learn.microsoft
 
 <div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
 Microsoft. (s. f.). <em>Entity Framework Core documentation</em>. https://learn.microsoft.com/en-us/ef/core/
+</div>
+
+<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
+Minero, T., & Kuger, L. (2024). The 7th ISPE Pharma 4.0™ survey: Digital transformation. <em>Pharmaceutical Engineering</em>. https://ispe.org/pharmaceutical-engineering/september-october-2024/7th-ispe-pharma-40tm-survey-digital
 </div>
 
 <div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">

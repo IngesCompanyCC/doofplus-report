@@ -235,6 +235,7 @@ u20241f733 &nbsp; &nbsp; Zavaleta Gutierrez, Rodolfo Martin
 | 4.8.54 | 28/11/2026 | Angulo Ramírez, Marcelo Martín | Capítulo V: 5.3.2 con los resúmenes de los entrevistados, revisando y corrigiendo inconsistencias en la redacción. |
 | 4.8.55 | 28/11/2026 | Zavaleta Gutierrez, Rodolfo Martin | Project Report Collaboration Insights: bloques de las entregas AV1 y TB2 con las actividades, los commits de cada integrante y la captura de Contributors; el bloque de la TB1 lleva su título. |
 | 4.8.56 | 29/11/2026 | Rojas Ambicho, Nestor Daniel | Student Outcome: acciones de la TB2 de Rojas Ambicho, Nestor Daniel en los dos criterios. |
+| 4.8.57 | 29/11/2026 | Rojas Ambicho, Nestor Daniel | Bibliografía: entradas de Agencia Andina (2024), Gestión (2026) y Minero & Kuger (2024), citadas en el Capítulo I; la cita de Agencia Andina pasa al año de su publicación y se quita el número de países de la encuesta de ISPE, que la fuente no indica. |
 
 
 ---
