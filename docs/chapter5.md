@@ -2237,20 +2237,29 @@ El video About-the-Product está dirigido a los visitantes del Website que quier
 - **Microsoft Stream:** https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231h117_upc_edu_pe/IQD67i89t5nPQbnN8YPxIrulAX0VVWMwZsYa9bOdPo2Yu3o?e=3U79az
 - **YouTube:** https://youtu.be/m5nkEdCl6PY
 
-# Conclusiones
-
 ## Conclusiones y recomendaciones
 
 ### Conclusiones
 
-1. **Sobre los Problem Statements:** En relación a los *Problem Statements* especificados, se concluye que la falta de digitalización y la trazabilidad manual generan un riesgo regulatorio crítico y pérdidas invisibles en los laboratorios farmacéuticos. DoofPlus aborda directamente este problema centralizando la documentación de calidad y los datos de producción en una única plataforma alineada a las normativas BPM/GMP.
-2. **Assumptions vs. Comportamiento Real:** Durante el proceso, el equipo estableció como *Assumption* que los especialistas de QA/QC y Supervisores de Producción tendrían una alta resistencia al cambio tecnológico. Sin embargo, en contraste con el comportamiento real observado durante las entrevistas y validaciones, los segmentos mostraron una alta disposición a adoptar la herramienta, siempre y cuando la experiencia de usuario (UX) reduzca los clics necesarios para liberar un lote.
-3. **Hypotheses Statements y Criterios de Éxito (Lean UX):** Respecto a nuestros *Hypotheses Statements*, se confirmó la hipótesis de que implementar firmas electrónicas y un *Audit Trail* automatizado reduce drásticamente el tiempo de revisión de lotes. Los resultados obtenidos de las validaciones de nuestros prototipos y *wireframes* superaron los criterios de éxito especificados en el proceso de Lean UX (logrando una aceptación del flujo de trabajo superior a la métrica esperada).
+1. **Sobre el Problem Statement:** El needfinding (2.2.3) respalda el problema planteado: los entrevistados gestionan su información con Excel (100% en Producción y 67% en QA/QC), Word, papel y WhatsApp (100% en ambos segmentos). En la validación (5.3.2), los cuatro entrevistados ejecutaron los flujos que se les asignaron —consulta de documentos, desviaciones y CAPA en QA/QC; órdenes, lotes, materias primas e IoT en Producción—, lo que respalda que la plataforma reúne en un solo lugar lo que hoy está disperso. El criterio de éxito del 80% de consultas resueltas en la plataforma solo puede medirse en los seis meses posteriores al lanzamiento, por lo que aún no se comprueba.
+2. **Assumptions frente al comportamiento real:** De usuario, se confirmó que QA/QC es usuario principal (Julia ejecutó los flujos QA-2 y QA-3 y consideró que la plataforma puede ser una buena opción para su área) y que Producción valora la comunicación rápida con el área de calidad (Alberto y Mariela destacaron el chat integrado). Se confirmó parcialmente que Producción necesita una vista consolidada del lote: el entrevistado la usó, pero indicó que el detalle del lote carece de información clave. De negocio (precio de US$ 199 a 599, urgencia por DIGEMID, decisión de compra del jefe de QA, ThingsBoard), las sesiones no incluyeron preguntas para contrastarlos; solo Jorge manifestó intención de adoptar la plataforma.
+3. **Hypothesis Statements:** Ninguna hipótesis puede darse por confirmada con cuatro sesiones sin medición de tiempos ni de uso real.
+    - H1 (−50% de búsqueda): parcial. Julia recorrió el repositorio de documentos, sus versiones y el flujo de aprobación; no se midió el tiempo.
+    - H2 (−40% de liberación y trazabilidad): parcial. Tres entrevistados consultaron lotes; uno señaló que su detalle es insuficiente (problema #5). Nadie ejecutó la liberación con firma electrónica.
+    - H3 (90% de desviaciones cerradas con causa raíz y CAPA): parcial. Julia revisó una desviación, su evaluación de riesgo y el seguimiento CAPA; el cierre a tiempo no es medible aún.
+    - H4 (−80% del tiempo de auditoría): no comprobada; ninguna sesión generó paquetes de evidencia. Solo hay un indicio: se pidió especificar los límites al reportar o generar documentos (#7).
+    - H5 (uso diario ≥ 70%): no medible aún; Jorge la consideró muy útil para su trabajo diario.
+    - H6 (cero errores de transcripción con IoT): no medible aún; Mariela y Jorge revisaron el resumen IoT, los equipos y las incidencias.
+    - H7 (−40% de espera en aprobaciones): no comprobada; el chat valorado mejora la comunicación, pero las solicitudes de aprobación no se probaron.
+    - H8 (100% de auditorías sin observaciones críticas): no comprobable hasta contar con auditorías reales; solo se observó el flujo de aprobación con firma en QA-2.
+4. **Criterios de éxito (Lean UX) y heurísticas:** Los cuatro entrevistados ejecutaron los flujos asignados. En 5.3.3 se registraron ocho problemas: uno de severidad 3 (la primera petición al API puede tardar cerca de un minuto por el plan gratuito de Render), siete de severidad 2 y ninguno de severidad 4. El problema #3 (Scalar con `http://` y versión 1.0.0) ya se corrigió en la TB2. Los criterios numéricos del Problem Statement (80%, 50%, 80% y 10 laboratorios) corresponden a los seis meses posteriores al lanzamiento y no se midieron. La muestra de cuatro sesiones es pequeña, así que estos resultados son formativos.
+5. **Producto final:** Se entregó el Website (GitHub Pages) y la Web Application (Firebase Hosting), conectada a los RESTful Web Services desplegados en Render, con seis bounded contexts.
 
 ### Recomendaciones
 
-1. **Roadmap - Desarrollo Backend y Seguridad:** En relación al *Roadmap* de los productos digitales, se recomienda priorizar para el siguiente sprint o hito (AV2) la construcción de la arquitectura Backend y la base de datos relacional. Es imperativo consolidar el *Bounded Context* de IAM (Identity and Access Management) antes de avanzar, ya que el valor del sistema depende de las firmas electrónicas y la seguridad de los roles.
-2. **Roadmap - Integración de Telemetría (IoT):** Como siguiente paso en el alcance del modelo de negocio digital, se sugiere que el equipo investigue e integre simuladores de *WebSockets* o APIs en tiempo real. Esto permitirá validar técnicamente el módulo de monitoreo IoT (temperatura y humedad) establecido en el *Roadmap* sin necesidad de depender de hardware físico inmediato.
+1. **Roadmap · corto plazo:** Corregir el problema de severidad 3 (mostrar Conectando con DoofPlus y usar un plan que no suspenda el servicio) y los de severidad 2 (idioma según el navegador, saturación en Producción, detalle del lote, agrupación de resultados, límites en formularios y proveedores registrados).
+2. **Roadmap · mediano plazo:** Validar con usuarios las tareas que ninguna sesión ejecutó (liberar un lote con firma electrónica; invitar usuarios y gestionar la suscripción) y ampliar las sesiones QA/QC. Medir tiempos en esas pruebas para poder contrastar H1, H2, H4 y H7. Dado que WhatsApp es el canal de comunicación del 100% de los entrevistados, evaluar el envío de avisos por ese canal además del correo.
+3. **Modelo de negocio:** Contrastar con laboratorios reales el rango de precios (US$ 199 a 599) y quién decide la compra, y hacer pilotos con 2 o 3 laboratorios para medir los criterios de éxito de seis meses.
 
 ## Video About-The-Team
 
