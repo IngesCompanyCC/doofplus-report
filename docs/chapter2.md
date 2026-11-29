@@ -361,12 +361,16 @@ Para este segmento se elaboró el User Persona María México, tomando como refe
 
 ![User - Segmento 1](../assets/img/chapter2/interview/segmento1/user-persona1.jpeg)
 
+Las marcas e influencias provienen de la pregunta de valores de las entrevistas de validación (5.3.2), según lo reportado por el equipo que las realizó: los entrevistados de este segmento se identificaron con los valores de ACFarma y SAP.
+
 
 **2) Segmento 2: Jefe o Supervisor de Producción Farmacéutica**
 
 Para este segmento se elaboró el User Persona Alberto Valle Vega. Se consideraron factores como su amplia experiencia en la industria farmacéutica, su responsabilidad en la supervisión de los procesos de fabricación y su participación en la coordinación con las áreas de aseguramiento y control de calidad. Sus principales motivaciones están orientadas a garantizar que la producción se desarrolle conforme a los procedimientos establecidos, manteniendo la calidad, la trazabilidad y el cumplimiento de los estándares regulatorios durante todas las etapas de fabricación. Entre sus principales dificultades se encuentra el acceso oportuno a información consolidada sobre los lotes en producción, así como la gestión y comunicación de incidencias que requieren seguimiento y documentación formal. Asimismo, se tomó en cuenta su necesidad de disponer de herramientas que faciliten la consulta del historial de producción, mejoren la coordinación entre las diferentes áreas involucradas y permitan acceder a información confiable para la toma de decisiones operativas, contribuyendo a una gestión más eficiente y a la reducción de errores durante el proceso productivo.
 
 ![User - Segmento 2](../assets/img/chapter2/interview/segmento2/user-persona2.jpeg)
+
+Las marcas e influencias provienen de la pregunta de valores de las entrevistas de validación (5.3.2), según lo reportado por el equipo que las realizó: los entrevistados de este segmento se identificaron con los valores de ACFarma y SAP.
 
 ### 2.3.2. User Task Matrix
 
