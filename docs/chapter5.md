@@ -1633,6 +1633,7 @@ El objetivo del Sprint es completar, asegurar y probar los RESTful Web Services 
 | — | Tareas técnicas | T213 | Website: videos finales y release | Incrustar los videos finales About-the-Product y About-the-Team en el Website y publicar su versión final en GitHub Pages. | 4 | Rojas Ambicho, Nestor Daniel | To-do |
 | — | Tareas técnicas | T218 | Platform: rechazo de una orden de producción con su motivo | Rechazar una orden de producción planificada con su motivo en el sub-recurso /rejections. | 4 | Zavaleta Gutierrez, Rodolfo Martin | Done |
 | — | Tareas técnicas | T219 | Platform: pruebas unitarias y de integración de Manufacturing | Pruebas de los value objects y del ciclo de vida de lotes y órdenes, y pruebas por HTTP de los endpoints de lotes, órdenes y materias primas; un comando sobre un registro inexistente responde 404. | 6 | Zavaleta Gutierrez, Rodolfo Martin | Done |
+| — | Tareas técnicas | T220 | Web App: rechazo de una orden de producción con su motivo | Rechazar desde la lista y el detalle de órdenes una orden planificada, con su motivo, mediante POST /api/v1/production-orders/{productionOrderId}/rejections, y mostrar el estado Rechazada con el motivo. | 4 | Cobades Zamora, Yhoshua Hebert | Done |
 
 ## 5.3. Validation Interviews
 
