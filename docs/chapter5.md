@@ -1776,8 +1776,8 @@ En el marco de la TB2 se realizaron cinco sesiones de validación de las funcion
 | Evidencia | ![Entrevista 2 - Segmento 1](../assets/img/chapter5/validation/entrevista-mariana-pinedo.jpg) |
 | Link | https://shorturl.at/RJb7R|
 | Inicio | 05:00 min |
-| Duración | 05:00 min |
-| Resumen | Mariana Morocho, profesional del área de Calidad, participó en una entrevista realizada por Cobades Zamora, Yhoshua Hebert el 28/11/2026 por videollamada, con la aplicación DoofPlus compartida en pantalla. Mariana completó las tareas asignadas: en el flujo QA-1 ingresó a DoofPlus y accedió al entorno de QA/QC; en el flujo QA-2 buscó procedimientos y revisó versiones vigentes de documentación de calidad; en el flujo QA-3 revisó una desviación y el seguimiento de las acciones CAPA asociadas; y en el flujo QA-6 revisó la trazabilidad de un lote y evaluó su liberación. Mariana consideró que la plataforma puede ser una buena opción para la gestión de calidad, pero señaló que algunos procesos podrían ser más intuitivos para usuarios nuevos. Indicó que la diferenciación entre ciertos elementos del resumen de calidad debería ser más clara y recomendó contar con tutoriales o guías paso a paso para facilitar la comprensión de funcionalidades complejas. |
+| Duración | 04:59 min |
+| Resumen | Mariana Morocho, profesional del área de Calidad, participó en una entrevista realizada por Cobades Zamora, Yhoshua Hebert el 28/11/2026 por videollamada, con la aplicación DoofPlus compartida en pantalla. Mariana completó las tareas asignadas: en el flujo QA-1 ingresó a DoofPlus y accedió al entorno de QA/QC; en el flujo QA-2 buscó procedimientos y revisó versiones vigentes de documentación de calidad; en el flujo QA-3 revisó una desviación y el seguimiento de las acciones CAPA asociadas; y en el flujo QA-6 revisó la trazabilidad de un lote y realizó su liberación. Mariana consideró que la plataforma puede ser una buena opción para la gestión de calidad, pero señaló que algunos procesos podrían ser más intuitivos para usuarios nuevos. Indicó que la diferenciación entre ciertos elementos del resumen de calidad debería ser más clara y recomendó contar con tutoriales o guías paso a paso para facilitar la comprensión de funcionalidades complejas. |
 
 **Segmento: Jefe o Supervisor de Producción Farmacéutica**
 
@@ -1790,8 +1790,8 @@ En el marco de la TB2 se realizaron cinco sesiones de validación de las funcion
 | Distrito | Cercado de Arequipa  |
 | Evidencia | ![Entrevista 1 - Segmento 2](../assets/img/chapter5/validation/entrevista-alberto-vega.jpg) |
 | Link | https://shorturl.at/RJb7R|
-| Inicio | 09:59 min |
-| Duración | 05:00 min |
+| Inicio | 10:00 min |
+| Duración | 04:59 min |
 | Resumen | Alberto Valle es químico farmacéutico con cerca de cuarenta años de experiencia en producción farmacéutica. La entrevista la realizó Angulo Ramírez, Marcelo Martín el 25/11/2026 por videollamada. Alberto visitó primero el Website de DoofPlus, donde exploró la propuesta de valor del producto, e inició sesión en el entorno de Producción de la Web Application (PR-1). A continuación ejecutó el flujo PR-2: consultó las órdenes de producción activas, revisó el catálogo de productos con sus fórmulas maestras y el historial de los lotes. Alberto destacó como punto positivo el chat integrado entre equipos, que facilita la comunicación sin salir de la plataforma; sin embargo, indicó que la sección de lotes carece de información clave para el seguimiento real del proceso productivo y que ese apartado debería ampliarse. |
 
 | Número | 2|
