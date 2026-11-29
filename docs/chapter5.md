@@ -1834,7 +1834,7 @@ Para el AV2 el equipo hizo una primera evaluación heurística sobre los product
 | **SECCIÓN** | 8130 |
 | **PROFESORES** | Todos |
 | **AUDITOR** | IngesCompanyCC |
-| **CLIENTE(S)** | Evaluación interna del equipo y entrevistas de validación (5.3.2) con Julia Collasos Zotelo, especialista de Aseguramiento de la Calidad (12/11/2026); Alberto Valle Vega, químico farmacéutico de producción (11/11/2026); Mariela Alanya Mercado, responsable del laboratorio de Control de Calidad (12/11/2026), y Jorge Cruz, supervisor de producción (15/11/2026) |
+| **CLIENTE(S)** | Evaluación interna del equipo y entrevistas de validación (5.3.2) con Julia Collasos Zotelo, especialista de Aseguramiento de la Calidad (12/11/2026); Mariana Morocho Pinedo, especialista de Aseguramiento de la Calidad (15/11/2026); Alberto Valle Vega, químico farmacéutico de producción (11/11/2026); Mariela Alanya Mercado, responsable del laboratorio de Control de Calidad (12/11/2026), y Jorge Cruz, supervisor de producción (15/11/2026) |
 
 **SITE o APP A EVALUAR:** DoofPlus: Website (https://ingescompanycc.github.io/doofplus-website/) y Web Application (https://ingescompanycc-frontend.web.app).
 
