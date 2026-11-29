@@ -231,8 +231,8 @@ u20241f733 &nbsp; &nbsp; Zavaleta Gutierrez, Rodolfo Martin
 | 4.8.50 | 27/11/2026 | Angulo Ramírez, Marcelo Martín | Capítulo V: 5.3.1 con el Website, los user flows que se validan, el perfil de cada entrevistado y las preguntas de tecnología y de valores. |
 | 4.8.51 | 28/11/2026 | Zavaleta Gutierrez, Rodolfo Martin | Student Outcome: acciones de la TB2 de Zavaleta Gutierrez, Rodolfo Martin en los dos criterios. |
 | 4.8.52 | 28/11/2026 | Zavaleta Gutierrez, Rodolfo Martin | Student Outcome: acciones del AV1 y de la TB2 de Angulo Ramírez, Marcelo Martín y de Yarleque Ruiz, Cristina Marcela, según el Registro de Versiones y sus commits. |
-| 4.8.53 | 27/11/2026 | Angulo Ramírez, Marcelo Martín | Capítulo V: 5.3.1 con el Diseño de entrevista, marcando el contenido en base al actual sprint y 5.3.2 con el video actualizado junto con el registro de estos. |
-| 4.8.54 | 27/11/2026 | Angulo Ramírez, Marcelo Martín | Capítulo V: 5.3.2 con los resúmenes de los entrevistados, revisando y corrigiendo inconsistencias en la redacción. |
+| 4.8.53 | 28/11/2026 | Angulo Ramírez, Marcelo Martín | Capítulo V: 5.3.1 con el Diseño de entrevista, marcando el contenido en base al actual sprint y 5.3.2 con el video actualizado junto con el registro de estos. |
+| 4.8.54 | 28/11/2026 | Angulo Ramírez, Marcelo Martín | Capítulo V: 5.3.2 con los resúmenes de los entrevistados, revisando y corrigiendo inconsistencias en la redacción. |
 | 4.8.55 | 28/11/2026 | Zavaleta Gutierrez, Rodolfo Martin | Project Report Collaboration Insights: bloques de las entregas AV1 y TB2 con las actividades, los commits de cada integrante y la captura de Contributors; el bloque de la TB1 lleva su título. |
 
 
