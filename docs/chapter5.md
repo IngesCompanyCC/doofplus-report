@@ -632,7 +632,7 @@ En este Sprint se completó el Website, publicada en GitHub Pages, y se implemen
 
 *Figura: Menú de navegación en mobile (US44).*
 
-**Web Application:** https://ingescompanycc-frontend.web.app (cuentas de prueba en el README del repositorio; contraseña `DoofPlus2026!` y código 2FA `482106`).
+**Web Application:** https://ingescompanycc-frontend.web.app (cuentas de prueba por rol: QA/QC, Producción y Administración; el equipo entrega sus credenciales al docente por separado).
 
 ![Elección de entorno (US06)](../assets/img/chapter5/sprint2/web-app/01-sign-in.png)
 
