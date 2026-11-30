@@ -737,7 +737,7 @@ En mobile, la navegación del entorno se agrupa en una barra inferior y las pant
 
 ### 4.4.4. Web Applications User Flow Diagrams
 
-Los User Flow Diagrams representan, para los mismos user goals de la sección 4.4.2, la secuencia de pantallas y acciones del camino principal (happy path) y las decisiones que llevan a caminos alternativos (unhappy paths). Se elaboraron en FigJam, en el mismo tablero: https://www.figma.com/board/WxYyDGMJ42w7w7yQNNnGNN que los Wireflow Diagrams.
+Los User Flow Diagrams representan, para los mismos user goals de la sección 4.4.2, la secuencia de pantallas y acciones del camino principal (happy path) y las decisiones que llevan a caminos alternativos (unhappy paths). Cada paso muestra el mock-up de su pantalla (sección 4.4.3) y cada camino alternativo, con borde rojo, el mock-up del estado que ve el usuario; así cada User Flow es consistente con el Wireflow del que deriva, que usa los wireframes de las mismas pantallas. Se elaboraron en FigJam, en el mismo tablero: https://www.figma.com/board/WxYyDGMJ42w7w7yQNNnGNN que los Wireflow Diagrams.
 
 #### Segmento 1 – Especialista QA/QC
 
@@ -868,7 +868,7 @@ El diseño del prototipo se guió por cuatro criterios:
 
 Prototipo navegable en Figma (página "Prototype", que une los mock-ups del Website y de la Web Application para navegar entre ambas): abrir el prototipo: https://www.figma.com/proto/YYtMivGL4tZEsLacA8HQmN/Aplicaciones-Web?page-id=1%3A1117&node-id=191-3378&starting-point-node-id=191%3A3378. Desde el selector de flujos del visor se accede a los puntos de inicio de cada user goal.
 
-Video de navegación del prototipo (Sprint 1): ver en Microsoft Stream: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202321425_upc_edu_pe/IQB6KXl0Q3rpS73VQX4ZXL-IAdP6slQTYltOl3rXLg04FwE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=BPBEqj (copia en YouTube: https://youtu.be/uWBS95rbGdk). Inicio: 00:00. Duración: 17:09.
+Video de navegación del prototipo: upc-pre-202620-1asi0730-8130-IngesCompanyCC-prototypenavigation-sprint-3, ver en Microsoft Stream: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202321425_upc_edu_pe/IQB6KXl0Q3rpS73VQX4ZXL-IAdP6slQTYltOl3rXLg04FwE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=BPBEqj (copia en YouTube: https://youtu.be/uWBS95rbGdk). Inicio: 00:00. Duración: 17:09.
 
 **Website** (desde 00:00 hasta 01:05)
 

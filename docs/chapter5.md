@@ -524,7 +524,7 @@ En el Sprint 2 se trabajó en dos repositorios siguiendo GitFlow: una feature br
 | IngesCompanyCC/doofplus-web-application | feature/organizations | `fe01a88` | feat(subscriptions): manage the plan change and the payment retry in a Pinia store | The store loads the public plans, the subscription of an organization and its invoices, creates the pending subscription of a new organization, changes the plan or billing cycle, and retries a declined charge by issuing an approved invoice and activating the subscription. | 09/10/2026 |
 | IngesCompanyCC/doofplus-web-application | feature/organizations | `0b5589c` | feat(subscriptions): model plans, subscriptions and invoices and read them through the fake API | Adds the JavaScript entities, the assemblers and SubscriptionsApi over BaseApi, the plans, the subscription of Laboratorios Andinos and its invoices to the fake API, and the endpoint paths. | 09/10/2026 |
 | IngesCompanyCC/doofplus-web-application | feature/manufacturing | `86168aa` | refactor(routing): open the production orders as the production home until the overview arrives with IoT monitoring | The production overview shows the open IoT incidents, so its placeholder leaves the routes and the sidebar; Alberto Valle now lands on the production orders after signing in. | 09/10/2026 |
-| IngesCompanyCC/doofplus-web-application | feature/manufacturing | `b657401` | feat(product-view): add the product catalog with master formulas and the raw-material receipt with quarantine inspection | The catalog registers products with a unique code and shows the components of the effective master formula. The receipt validates the internal lot, attaches the certificate of analysis, moves the new lot to sampling and requests the QC inspection. Alerts and form fields move to the global styles. | 09/10/2026 |
+| IngesCompanyCC/doofplus-web-application | feature/manufacturing | `b657401` | feat(product-view): add the product catalog with master frmulas and the raw-material receipt with quarantine inspection | The catalog registers products with a unique code and shows the components of the effective master formula. The receipt validates the internal lot, attaches the certificate of analysis, moves the new lot to sampling and requests the QC inspection. Alerts and form fields move to the global styles. | 09/10/2026 |
 | IngesCompanyCC/doofplus-web-application | feature/manufacturing | `dfd11eb` | feat(order-view): add the production orders and the order execution against the master formula | The order list links each order to its detail. The detail records the next operation in sequence, blocks recording while an operation is on hold, and shows the effective master formula and the order context. | 09/10/2026 |
 | IngesCompanyCC/doofplus-web-application | feature/manufacturing | `ca9fc44` | feat(batch-view): add the batch list, the create batch dialog and the batch genealogy with PrimeVue | The batch list shows the status counts, the filters, the selected batch and the lookup; the dialog rejects duplicate batch numbers and products without an approved master formula; the detail shows the input lots, the production order, the operations and the status history. Adds the shared page header, the number and UTC date formats, the workspace table and chip styles, and the Manufacturing translations. The sidebar keeps a page selected on its detail pages. | 09/10/2026 |
 | IngesCompanyCC/doofplus-web-application | feature/manufacturing | `34ff6a7` | fix(manufacturing): restore the store and API built on the assemblers after the merge with develop | The merge of origin/develop kept a second store and API that call the endpoints without the assemblers or the env paths, and a production overview written in TypeScript with PrimeFlex 2 classes that do not exist in PrimeFlex 4. Restores the Pinia store and the ManufacturingApi of the Manufacturing rewrite; the production overview returns to a placeholder until IoT Monitoring is in place. | 09/10/2026 |
@@ -632,7 +632,7 @@ En este Sprint se completó el Website, publicada en GitHub Pages, y se implemen
 
 *Figura: Menú de navegación en mobile (US44).*
 
-**Web Application:** https://ingescompanycc-frontend.web.app (cuentas de prueba en el README del repositorio; contraseña `DoofPlus2026!` y código 2FA `482106`).
+**Web Application:** https://ingescompanycc-frontend.web.app (cuentas de prueba por rol, QA/QC, Producción y Administración, en la sección *Demo access* del README del repositorio).
 
 ![Elección de entorno (US06)](../assets/img/chapter5/sprint2/web-app/01-sign-in.png)
 
@@ -722,10 +722,11 @@ En este Sprint se completó el Website, publicada en GitHub Pages, y se implemen
 
 *Figura: Inicio de sesión en mobile.*
 
-Videos de navegación del producto (upc-pre-202620-1asi0730-8130-IngesCompanyCC-productnavigation-sprint-2):
+Video de navegación del producto: upc-pre-202620-1asi0730-8130-IngesCompanyCC-productnavigation-sprint-2 (duración: 11:30), ver en Microsoft Stream: https://shorturl.at/0Cnai. Muestra la navegación del Website y de la Web Application implementados en el Sprint 2.
 
-- **Website:** https://shorturl.at/Ba8hC
-- **Web Application:** https://shorturl.at/NVztq
+[![Video de navegación del producto del Sprint 2](../assets/img/chapter5/sprint2/product-navigation-sprint-2.jpg)](https://shorturl.at/0Cnai)
+
+*Figura: Cuadro del video de navegación del producto del Sprint 2 (Website).*
 
 #### 5.2.2.6. Services Documentation Evidence for Sprint Review
 
@@ -1391,15 +1392,19 @@ En este Sprint el Website lleva a cada segmento a su entorno con un call to acti
 - **Web Application:** https://ingescompanycc-frontend.web.app
 - **RESTful Web Services (Scalar):** https://doofplus-platform-aw.onrender.com/scalar
 
-Videos de navegación del Sprint 3 (Microsoft Stream), uno por producto:
+Video de navegación del producto: upc-pre-202620-1asi0730-8130-IngesCompanyCC-productnavigation-sprint-3 (duración: 14:58), ver en Microsoft Stream: https://shorturl.at/ct3fQ. Muestra la navegación de los tres productos en este orden:
 
-- **Website:** https://shorturl.at/7EdcN
-- **Web Application:** https://shorturl.at/MVuYL
-- **RESTful Web Services:** https://shorturl.at/8YRuB
+- **Website:** 0:00 - 5:00.
+- **Web Application:** 5:01 - 10:00.
+- **RESTful Web Services (Scalar):** 10:01 - 14:58.
+
+[![Video de navegación del producto del Sprint 3](../assets/img/chapter5/sprint3/product-navigation-sprint-3.jpg)](https://shorturl.at/ct3fQ)
+
+*Figura: Cuadro del video de navegación del producto del Sprint 3 (minuto 7:30, documentos de calidad en la Web Application conectada al API).*
 
 #### 5.2.3.6. Services Documentation Evidence for Sprint Review
 
-Los RESTful Web Services se documentan con OpenAPI (Microsoft.AspNetCore.OpenApi) y Scalar. La versión `v1.1.0`, desplegada en Render, expone 90 rutas y 134 operaciones bajo el prefijo `/api/v1`; la especificación se puede descargar en https://doofplus-platform-aw.onrender.com/openapi/v1.json. La URL base publicada es `https://doofplus-platform-aw.onrender.com/api/v1`. La siguiente tabla documenta cada operación, con su enlace a Scalar. El servicio usa el plan gratuito de Render, que lo suspende cuando no recibe peticiones, por lo que la primera petición puede tardar cerca de un minuto.
+Los RESTful Web Services se documentan con OpenAPI (Microsoft.AspNetCore.OpenApi) y Scalar. La API expone 88 rutas y 132 operaciones bajo el prefijo `/api/v1`, nombradas con sustantivos en plural: tras la observación del docente, las rutas que usaban verbos en la `v1.1.0` (por ejemplo `/approve`, `/reject` o `/renewal`) pasaron a ser subrecursos, como `/batch-releases/{batchReleaseId}/approvals` o `/subscriptions/{subscriptionId}/renewals`. La especificación se puede descargar en https://doofplus-platform-aw.onrender.com/openapi/v1.json y la URL base publicada es `https://doofplus-platform-aw.onrender.com/api/v1`. La siguiente tabla documenta cada operación, con su enlace a Scalar. El servicio usa el plan gratuito de Render, que lo suspende cuando no recibe peticiones, por lo que la primera petición puede tardar cerca de un minuto.
 
 | Endpoint | Verbo HTTP | Sintaxis | Parámetros | Response | URL documentación |
 |---|---|---|---|---|---|
@@ -1422,13 +1427,12 @@ Los RESTful Web Services se documentan con OpenAPI (Microsoft.AspNetCore.OpenApi
 | `/audits` | POST | `/api/v1/audits` | recurso en el body (JSON) | 201, 400, 409: Create a audit | https://doofplus-platform-aw.onrender.com/scalar/#tag/audits/POST/api/v1/audits |
 | `/audits` | GET | `/api/v1/audits/{auditId}` | `auditId` (path) | 200, 404: Get a audit by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/audits/GET/api/v1/audits/{auditId} |
 | `/authentication` | POST | `/api/v1/authentication/sign-in` | recurso en el body (JSON) | 200, 401: Sign in | https://doofplus-platform-aw.onrender.com/scalar/#tag/authentication/POST/api/v1/authentication/sign-in |
-| `/authentication` | POST | `/api/v1/authentication/sign-up` | recurso en el body (JSON) | 201, 400, 409: Sign up | https://doofplus-platform-aw.onrender.com/scalar/#tag/authentication/POST/api/v1/authentication/sign-up |
-| `/batch-releases` | GET | `/api/v1/batch-releases` | — | 200: Get the batch releases | https://doofplus-platform-aw.onrender.com/scalar/#tag/batch-releases/GET/api/v1/batch-releases |
+| `/authentication` | POST | `/api/v1/authentication/sign-up` | recurso en el body (JSON) | 201, 400, 403, 409: Sign up | https://doofplus-platform-aw.onrender.com/scalar/#tag/authentication/POST/api/v1/authentication/sign-up |
+| `/batch-releases` | GET | `/api/v1/batch-releases` | `batchId` (query) | 200: Get the batch releases | https://doofplus-platform-aw.onrender.com/scalar/#tag/batch-releases/GET/api/v1/batch-releases |
 | `/batch-releases` | POST | `/api/v1/batch-releases` | recurso en el body (JSON) | 201, 400, 404, 409: Create a batch release | https://doofplus-platform-aw.onrender.com/scalar/#tag/batch-releases/POST/api/v1/batch-releases |
-| `/batch-releases` | GET | `/api/v1/batch-releases/by-batch/{batchId}` | `batchId` (path) | 200: Get the batch releases of a batch | https://doofplus-platform-aw.onrender.com/scalar/#tag/batch-releases/GET/api/v1/batch-releases/by-batch/{batchId} |
 | `/batch-releases` | GET | `/api/v1/batch-releases/{batchReleaseId}` | `batchReleaseId` (path) | 200, 404: Get a batch release by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/batch-releases/GET/api/v1/batch-releases/{batchReleaseId} |
-| `/batch-releases` | PUT | `/api/v1/batch-releases/{batchReleaseId}/approve` | `batchReleaseId` (path), recurso en el body (JSON) | 200, 400, 404, 409: Approve a batch release | https://doofplus-platform-aw.onrender.com/scalar/#tag/batch-releases/PUT/api/v1/batch-releases/{batchReleaseId}/approve |
-| `/batch-releases` | PUT | `/api/v1/batch-releases/{batchReleaseId}/reject` | `batchReleaseId` (path), recurso en el body (JSON) | 200, 400, 404, 409: Reject a batch release | https://doofplus-platform-aw.onrender.com/scalar/#tag/batch-releases/PUT/api/v1/batch-releases/{batchReleaseId}/reject |
+| `/batch-releases` | POST | `/api/v1/batch-releases/{batchReleaseId}/approvals` | `batchReleaseId` (path), recurso en el body (JSON) | 200, 400, 404, 409: Approve a batch release | https://doofplus-platform-aw.onrender.com/scalar/#tag/batch-releases/POST/api/v1/batch-releases/{batchReleaseId}/approvals |
+| `/batch-releases` | POST | `/api/v1/batch-releases/{batchReleaseId}/rejections` | `batchReleaseId` (path), recurso en el body (JSON) | 200, 400, 404, 409: Reject a batch release | https://doofplus-platform-aw.onrender.com/scalar/#tag/batch-releases/POST/api/v1/batch-releases/{batchReleaseId}/rejections |
 | `/capa-actions` | GET | `/api/v1/capa-actions` | `capaCode` (query) | 200: Get the capa actions | https://doofplus-platform-aw.onrender.com/scalar/#tag/capa-actions/GET/api/v1/capa-actions |
 | `/capa-actions` | POST | `/api/v1/capa-actions` | recurso en el body (JSON) | 201, 400: Create a capa action | https://doofplus-platform-aw.onrender.com/scalar/#tag/capa-actions/POST/api/v1/capa-actions |
 | `/capa-actions` | GET | `/api/v1/capa-actions/{capaActionId}` | `capaActionId` (path) | 200, 404: Get a capa action by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/capa-actions/GET/api/v1/capa-actions/{capaActionId} |
@@ -1448,7 +1452,7 @@ Los RESTful Web Services se documentan con OpenAPI (Microsoft.AspNetCore.OpenApi
 | `/deviations` | POST | `/api/v1/deviations` | recurso en el body (JSON) | 201, 400, 409: Create a deviation | https://doofplus-platform-aw.onrender.com/scalar/#tag/deviations/POST/api/v1/deviations |
 | `/deviations` | GET | `/api/v1/deviations/{deviationId}` | `deviationId` (path) | 200, 404: Get a deviation by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/deviations/GET/api/v1/deviations/{deviationId} |
 | `/deviations` | PUT | `/api/v1/deviations/{deviationId}` | `deviationId` (path), recurso en el body (JSON) | 200, 400, 404: Update a deviation | https://doofplus-platform-aw.onrender.com/scalar/#tag/deviations/PUT/api/v1/deviations/{deviationId} |
-| `/equipment` | GET | `/api/v1/equipment` | `code` (query) | 200, 400, 404: Get the equipment | https://doofplus-platform-aw.onrender.com/scalar/#tag/equipment/GET/api/v1/equipment |
+| `/equipment` | GET | `/api/v1/equipment` | `code` (query) | 200, 400: Get the equipment | https://doofplus-platform-aw.onrender.com/scalar/#tag/equipment/GET/api/v1/equipment |
 | `/equipment` | POST | `/api/v1/equipment` | recurso en el body (JSON) | 201, 400, 409: Register a piece of equipment | https://doofplus-platform-aw.onrender.com/scalar/#tag/equipment/POST/api/v1/equipment |
 | `/equipment` | GET | `/api/v1/equipment/{equipmentId}` | `equipmentId` (path) | 200, 404: Get a piece of equipment by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/equipment/GET/api/v1/equipment/{equipmentId} |
 | `/equipment` | PUT | `/api/v1/equipment/{equipmentId}` | `equipmentId` (path), recurso en el body (JSON) | 200, 400, 404: Update a piece of equipment | https://doofplus-platform-aw.onrender.com/scalar/#tag/equipment/PUT/api/v1/equipment/{equipmentId} |
@@ -1459,37 +1463,36 @@ Los RESTful Web Services se documentan con OpenAPI (Microsoft.AspNetCore.OpenApi
 | `/evidence` | PUT | `/api/v1/evidence/{evidenceId}` | `evidenceId` (path), recurso en el body (JSON) | 200, 400, 404: Update a evidence | https://doofplus-platform-aw.onrender.com/scalar/#tag/evidence/PUT/api/v1/evidence/{evidenceId} |
 | `/evidence` | DELETE | `/api/v1/evidence/{evidenceId}` | `evidenceId` (path) | 204, 404, 409: Remove a evidence | https://doofplus-platform-aw.onrender.com/scalar/#tag/evidence/DELETE/api/v1/evidence/{evidenceId} |
 | `/facilities` | GET | `/api/v1/facilities` | `organizationId` (query) | 200: Get facilities | https://doofplus-platform-aw.onrender.com/scalar/#tag/facilities/GET/api/v1/facilities |
-| `/facilities` | POST | `/api/v1/facilities` | recurso en el body (JSON) | 201, 400, 404, 409: Add a facility | https://doofplus-platform-aw.onrender.com/scalar/#tag/facilities/POST/api/v1/facilities |
+| `/facilities` | POST | `/api/v1/facilities` | recurso en el body (JSON) | 201, 400, 401, 404, 409: Add a facility | https://doofplus-platform-aw.onrender.com/scalar/#tag/facilities/POST/api/v1/facilities |
 | `/invitations` | GET | `/api/v1/invitations` | `organizationId` (query) | 200, 401, 403: Get the invitations | https://doofplus-platform-aw.onrender.com/scalar/#tag/invitations/GET/api/v1/invitations |
 | `/invitations` | POST | `/api/v1/invitations` | recurso en el body (JSON) | 201, 400, 401, 403, 409: Send an invitation | https://doofplus-platform-aw.onrender.com/scalar/#tag/invitations/POST/api/v1/invitations |
 | `/invitations` | GET | `/api/v1/invitations/{invitationId}` | `invitationId` (path) | 200, 404: Get an invitation by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/invitations/GET/api/v1/invitations/{invitationId} |
 | `/master-formulas` | GET | `/api/v1/master-formulas` | `productCode` (query) | 200, 400: Get the master formulas | https://doofplus-platform-aw.onrender.com/scalar/#tag/master-formulas/GET/api/v1/master-formulas |
 | `/master-formulas` | POST | `/api/v1/master-formulas` | recurso en el body (JSON) | 201, 400, 404, 409: Write a master formula | https://doofplus-platform-aw.onrender.com/scalar/#tag/master-formulas/POST/api/v1/master-formulas |
 | `/master-formulas` | GET | `/api/v1/master-formulas/{masterFormulaId}` | `masterFormulaId` (path) | 200, 404: Get a master formula by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/master-formulas/GET/api/v1/master-formulas/{masterFormulaId} |
-| `/master-formulas` | POST | `/api/v1/master-formulas/{masterFormulaId}/approval` | `masterFormulaId` (path), recurso en el body (JSON) | 200, 400, 404, 409: Approve a master formula | https://doofplus-platform-aw.onrender.com/scalar/#tag/master-formulas/POST/api/v1/master-formulas/{masterFormulaId}/approval |
+| `/master-formulas` | POST | `/api/v1/master-formulas/{masterFormulaId}/approvals` | `masterFormulaId` (path), recurso en el body (JSON) | 200, 400, 404, 409: Approve a master formula | https://doofplus-platform-aw.onrender.com/scalar/#tag/master-formulas/POST/api/v1/master-formulas/{masterFormulaId}/approvals |
 | `/material-lots` | GET | `/api/v1/material-lots` | — | 200: Get all lots | https://doofplus-platform-aw.onrender.com/scalar/#tag/material-lots/GET/api/v1/material-lots |
 | `/material-lots` | POST | `/api/v1/material-lots` | recurso en el body (JSON) | 201, 400, 409: Receive a lot | https://doofplus-platform-aw.onrender.com/scalar/#tag/material-lots/POST/api/v1/material-lots |
 | `/material-lots` | GET | `/api/v1/material-lots/{rawMaterialLotId}` | `rawMaterialLotId` (path) | 200, 404: Get a lot by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/material-lots/GET/api/v1/material-lots/{rawMaterialLotId} |
-| `/material-lots` | POST | `/api/v1/material-lots/{rawMaterialLotId}/allocation` | `rawMaterialLotId` (path), recurso en el body (JSON) | 200, 404, 409: Allocate a lot to a batch | https://doofplus-platform-aw.onrender.com/scalar/#tag/material-lots/POST/api/v1/material-lots/{rawMaterialLotId}/allocation |
-| `/material-lots` | POST | `/api/v1/material-lots/{rawMaterialLotId}/approval` | `rawMaterialLotId` (path) | 200, 404, 409: Release a lot | https://doofplus-platform-aw.onrender.com/scalar/#tag/material-lots/POST/api/v1/material-lots/{rawMaterialLotId}/approval |
-| `/material-lots` | PUT | `/api/v1/material-lots/{rawMaterialLotId}/inspection` | `rawMaterialLotId` (path), recurso en el body (JSON) | 200, 400, 404, 409: Record the inspection of a lot | https://doofplus-platform-aw.onrender.com/scalar/#tag/material-lots/PUT/api/v1/material-lots/{rawMaterialLotId}/inspection |
-| `/material-lots` | POST | `/api/v1/material-lots/{rawMaterialLotId}/rejection` | `rawMaterialLotId` (path) | 200, 404, 409: Reject a lot | https://doofplus-platform-aw.onrender.com/scalar/#tag/material-lots/POST/api/v1/material-lots/{rawMaterialLotId}/rejection |
-| `/organizations` | GET | `/api/v1/organizations` | `ruc` (query) | 200: Get every organization, or the one registered with a RUC | https://doofplus-platform-aw.onrender.com/scalar/#tag/organizations/GET/api/v1/organizations |
+| `/material-lots` | POST | `/api/v1/material-lots/{rawMaterialLotId}/allocations` | `rawMaterialLotId` (path), recurso en el body (JSON) | 200, 404, 409: Allocate a lot to a batch | https://doofplus-platform-aw.onrender.com/scalar/#tag/material-lots/POST/api/v1/material-lots/{rawMaterialLotId}/allocations |
+| `/material-lots` | POST | `/api/v1/material-lots/{rawMaterialLotId}/approvals` | `rawMaterialLotId` (path) | 200, 404, 409: Release a lot | https://doofplus-platform-aw.onrender.com/scalar/#tag/material-lots/POST/api/v1/material-lots/{rawMaterialLotId}/approvals |
+| `/material-lots` | POST | `/api/v1/material-lots/{rawMaterialLotId}/inspections` | `rawMaterialLotId` (path), recurso en el body (JSON) | 200, 400, 404, 409: Record the inspection of a lot | https://doofplus-platform-aw.onrender.com/scalar/#tag/material-lots/POST/api/v1/material-lots/{rawMaterialLotId}/inspections |
+| `/material-lots` | POST | `/api/v1/material-lots/{rawMaterialLotId}/rejections` | `rawMaterialLotId` (path) | 200, 404, 409: Reject a lot | https://doofplus-platform-aw.onrender.com/scalar/#tag/material-lots/POST/api/v1/material-lots/{rawMaterialLotId}/rejections |
+| `/organizations` | GET | `/api/v1/organizations` | `ruc` (query) | 200, 401: Get every organization, or the one registered with a RUC | https://doofplus-platform-aw.onrender.com/scalar/#tag/organizations/GET/api/v1/organizations |
 | `/organizations` | POST | `/api/v1/organizations` | recurso en el body (JSON) | 201, 400, 409: Register organization | https://doofplus-platform-aw.onrender.com/scalar/#tag/organizations/POST/api/v1/organizations |
 | `/organizations` | GET | `/api/v1/organizations/{organizationId}` | `organizationId` (path) | 200, 404: Get organization by id | https://doofplus-platform-aw.onrender.com/scalar/#tag/organizations/GET/api/v1/organizations/{organizationId} |
 | `/plans` | GET | `/api/v1/plans` | — | 200: Get all plans | https://doofplus-platform-aw.onrender.com/scalar/#tag/plans/GET/api/v1/plans |
 | `/plans` | POST | `/api/v1/plans` | recurso en el body (JSON) | 201, 400, 409: Create a plan | https://doofplus-platform-aw.onrender.com/scalar/#tag/plans/POST/api/v1/plans |
 | `/plans` | GET | `/api/v1/plans/{planId}` | `planId` (path) | 200, 404: Get a plan by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/plans/GET/api/v1/plans/{planId} |
-| `/production-batches` | GET | `/api/v1/production-batches` | `batchNumber` (query) | 200, 404: Get all production batches or filter by batch number | https://doofplus-platform-aw.onrender.com/scalar/#tag/production-batches/GET/api/v1/production-batches |
+| `/production-batches` | GET | `/api/v1/production-batches` | `batchNumber` (query) | 200, 400: Get all production batches or filter by batch number | https://doofplus-platform-aw.onrender.com/scalar/#tag/production-batches/GET/api/v1/production-batches |
 | `/production-batches` | POST | `/api/v1/production-batches` | recurso en el body (JSON) | 201, 400, 409: Create a new production batch | https://doofplus-platform-aw.onrender.com/scalar/#tag/production-batches/POST/api/v1/production-batches |
-| `/production-batches` | GET | `/api/v1/production-batches/by-number/{batchNumber}` | `batchNumber` (path) | 200, 404: Get production batch by batch number | https://doofplus-platform-aw.onrender.com/scalar/#tag/production-batches/GET/api/v1/production-batches/by-number/{batchNumber} |
 | `/production-batches` | GET | `/api/v1/production-batches/{id}` | `id` (path) | 200, 404: Get production batch by ID | https://doofplus-platform-aw.onrender.com/scalar/#tag/production-batches/GET/api/v1/production-batches/{id} |
-| `/production-batches` | POST | `/api/v1/production-batches/{id}/close` | `id` (path), recurso en el body (JSON) | 200, 400, 404, 409: Close a production batch | https://doofplus-platform-aw.onrender.com/scalar/#tag/production-batches/POST/api/v1/production-batches/{id}/close |
+| `/production-batches` | POST | `/api/v1/production-batches/{id}/closures` | `id` (path), recurso en el body (JSON) | 200, 400, 404, 409: Close a production batch | https://doofplus-platform-aw.onrender.com/scalar/#tag/production-batches/POST/api/v1/production-batches/{id}/closures |
+| `/production-batches` | POST | `/api/v1/production-batches/{id}/distribution-releases` | `id` (path), recurso en el body (JSON) | 200, 404, 409: Release a production batch | https://doofplus-platform-aw.onrender.com/scalar/#tag/production-batches/POST/api/v1/production-batches/{id}/distribution-releases |
+| `/production-batches` | POST | `/api/v1/production-batches/{id}/executions` | `id` (path) | 200, 404, 409: Start a production batch | https://doofplus-platform-aw.onrender.com/scalar/#tag/production-batches/POST/api/v1/production-batches/{id}/executions |
 | `/production-batches` | POST | `/api/v1/production-batches/{id}/incidents` | `id` (path), recurso en el body (JSON) | 201, 400, 404: Register an incident in a production batch | https://doofplus-platform-aw.onrender.com/scalar/#tag/production-batches/POST/api/v1/production-batches/{id}/incidents |
 | `/production-batches` | PATCH | `/api/v1/production-batches/{id}/progress` | `id` (path), recurso en el body (JSON) | 200, 400, 404: Record the progress of a production batch | https://doofplus-platform-aw.onrender.com/scalar/#tag/production-batches/PATCH/api/v1/production-batches/{id}/progress |
-| `/production-batches` | POST | `/api/v1/production-batches/{id}/release` | `id` (path), recurso en el body (JSON) | 200, 404, 409: Release a production batch | https://doofplus-platform-aw.onrender.com/scalar/#tag/production-batches/POST/api/v1/production-batches/{id}/release |
-| `/production-batches` | POST | `/api/v1/production-batches/{id}/resume` | `id` (path) | 200, 404, 409: Resume a production batch | https://doofplus-platform-aw.onrender.com/scalar/#tag/production-batches/POST/api/v1/production-batches/{id}/resume |
-| `/production-batches` | POST | `/api/v1/production-batches/{id}/start` | `id` (path) | 200, 404, 409: Start a production batch | https://doofplus-platform-aw.onrender.com/scalar/#tag/production-batches/POST/api/v1/production-batches/{id}/start |
+| `/production-batches` | POST | `/api/v1/production-batches/{id}/resumptions` | `id` (path) | 200, 404, 409: Resume a production batch | https://doofplus-platform-aw.onrender.com/scalar/#tag/production-batches/POST/api/v1/production-batches/{id}/resumptions |
 | `/production-orders` | GET | `/api/v1/production-orders` | — | 200: Get all production orders | https://doofplus-platform-aw.onrender.com/scalar/#tag/production-orders/GET/api/v1/production-orders |
 | `/production-orders` | POST | `/api/v1/production-orders` | recurso en el body (JSON) | 201, 400, 404, 409: Plan a production order | https://doofplus-platform-aw.onrender.com/scalar/#tag/production-orders/POST/api/v1/production-orders |
 | `/production-orders` | GET | `/api/v1/production-orders/{productionOrderId}` | `productionOrderId` (path) | 200, 404: Get a production order by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/production-orders/GET/api/v1/production-orders/{productionOrderId} |
@@ -1517,11 +1520,11 @@ Los RESTful Web Services se documentan con OpenAPI (Microsoft.AspNetCore.OpenApi
 | `/subscriptions` | GET | `/api/v1/subscriptions` | `organizationId` (query) | 200, 400: Get the subscriptions of an organization | https://doofplus-platform-aw.onrender.com/scalar/#tag/subscriptions/GET/api/v1/subscriptions |
 | `/subscriptions` | POST | `/api/v1/subscriptions` | recurso en el body (JSON) | 201, 400, 404, 409: Create a subscription | https://doofplus-platform-aw.onrender.com/scalar/#tag/subscriptions/POST/api/v1/subscriptions |
 | `/subscriptions` | GET | `/api/v1/subscriptions/{subscriptionId}` | `subscriptionId` (path) | 200, 404: Get a subscription by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/subscriptions/GET/api/v1/subscriptions/{subscriptionId} |
-| `/subscriptions` | POST | `/api/v1/subscriptions/{subscriptionId}/activation` | `subscriptionId` (path) | 200, 404, 409: Activate a subscription | https://doofplus-platform-aw.onrender.com/scalar/#tag/subscriptions/POST/api/v1/subscriptions/{subscriptionId}/activation |
-| `/subscriptions` | POST | `/api/v1/subscriptions/{subscriptionId}/cancellation` | `subscriptionId` (path) | 200, 404, 409: Cancel a subscription | https://doofplus-platform-aw.onrender.com/scalar/#tag/subscriptions/POST/api/v1/subscriptions/{subscriptionId}/cancellation |
+| `/subscriptions` | POST | `/api/v1/subscriptions/{subscriptionId}/activations` | `subscriptionId` (path) | 200, 404, 409: Activate a subscription | https://doofplus-platform-aw.onrender.com/scalar/#tag/subscriptions/POST/api/v1/subscriptions/{subscriptionId}/activations |
+| `/subscriptions` | POST | `/api/v1/subscriptions/{subscriptionId}/cancellations` | `subscriptionId` (path) | 200, 404, 409: Cancel a subscription | https://doofplus-platform-aw.onrender.com/scalar/#tag/subscriptions/POST/api/v1/subscriptions/{subscriptionId}/cancellations |
 | `/subscriptions` | POST | `/api/v1/subscriptions/{subscriptionId}/payments` | `subscriptionId` (path), recurso en el body (JSON) | 200, 400, 404, 409, 422, 503: Pay a subscription | https://doofplus-platform-aw.onrender.com/scalar/#tag/subscriptions/POST/api/v1/subscriptions/{subscriptionId}/payments |
 | `/subscriptions` | PUT | `/api/v1/subscriptions/{subscriptionId}/plan` | `subscriptionId` (path), recurso en el body (JSON) | 200, 400, 404, 409: Change the plan of a subscription | https://doofplus-platform-aw.onrender.com/scalar/#tag/subscriptions/PUT/api/v1/subscriptions/{subscriptionId}/plan |
-| `/subscriptions` | POST | `/api/v1/subscriptions/{subscriptionId}/renewal` | `subscriptionId` (path) | 200, 404, 409: Renew a subscription | https://doofplus-platform-aw.onrender.com/scalar/#tag/subscriptions/POST/api/v1/subscriptions/{subscriptionId}/renewal |
+| `/subscriptions` | POST | `/api/v1/subscriptions/{subscriptionId}/renewals` | `subscriptionId` (path) | 200, 404, 409: Renew a subscription | https://doofplus-platform-aw.onrender.com/scalar/#tag/subscriptions/POST/api/v1/subscriptions/{subscriptionId}/renewals |
 | `/task-comments` | GET | `/api/v1/task-comments` | `recordCode` (query) | 200: Get the task comments | https://doofplus-platform-aw.onrender.com/scalar/#tag/task-comments/GET/api/v1/task-comments |
 | `/task-comments` | POST | `/api/v1/task-comments` | recurso en el body (JSON) | 201, 400: Create a task comment | https://doofplus-platform-aw.onrender.com/scalar/#tag/task-comments/POST/api/v1/task-comments |
 | `/task-comments` | GET | `/api/v1/task-comments/{taskCommentId}` | `taskCommentId` (path) | 200, 404: Get a task comment by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/task-comments/GET/api/v1/task-comments/{taskCommentId} |
@@ -1535,7 +1538,7 @@ Los RESTful Web Services se documentan con OpenAPI (Microsoft.AspNetCore.OpenApi
 | `/user-profiles` | GET | `/api/v1/user-profiles/{profileId}` | `profileId` (path) | 200, 404: Get user profile by id | https://doofplus-platform-aw.onrender.com/scalar/#tag/user-profiles/GET/api/v1/user-profiles/{profileId} |
 | `/user-profiles` | PUT | `/api/v1/user-profiles/{profileId}` | `profileId` (path), recurso en el body (JSON) | 200, 404: Update the notification preferences and the language of a user profile | https://doofplus-platform-aw.onrender.com/scalar/#tag/user-profiles/PUT/api/v1/user-profiles/{profileId} |
 | `/users` | GET | `/api/v1/users` | — | 200, 401, 403: Get all users | https://doofplus-platform-aw.onrender.com/scalar/#tag/users/GET/api/v1/users |
-| `/users` | POST | `/api/v1/users` | recurso en el body (JSON) | 201, 400, 409: Create user (sign-up) | https://doofplus-platform-aw.onrender.com/scalar/#tag/users/POST/api/v1/users |
+| `/users` | POST | `/api/v1/users` | recurso en el body (JSON) | 201, 400, 403, 409: Create user (sign-up) | https://doofplus-platform-aw.onrender.com/scalar/#tag/users/POST/api/v1/users |
 | `/users` | GET | `/api/v1/users/{userId}` | `userId` (path) | 200, 401, 404: Get user by id | https://doofplus-platform-aw.onrender.com/scalar/#tag/users/GET/api/v1/users/{userId} |
 
 #### 5.2.3.7. Software Deployment Evidence for Sprint Review
@@ -1562,6 +1565,370 @@ Los cinco integrantes participaron en el Sprint. La siguiente tabla resume los c
 - **Web Application:** https://github.com/IngesCompanyCC/doofplus-web-application/graphs/contributors y https://github.com/IngesCompanyCC/doofplus-web-application/network
 - **RESTful Web Services:** https://github.com/IngesCompanyCC/doofplus-platform/graphs/contributors y https://github.com/IngesCompanyCC/doofplus-platform/network
 
+### 5.2.4. Sprint 4
+
+En esta sección se registra y explica el avance en términos de producto y trabajo colaborativo para el **Sprint 4** (del 15/11/2026 al 29/11/2026), cuyo enfoque fue completar, asegurar y probar los RESTful Web Services, conectarlos con la versión final de la Web Application y del Website, y validar el producto con usuarios de los dos segmentos objetivo.
+
+#### 5.2.4.1. Sprint Planning 4
+
+El Sprint Planning Meeting sirvió para revisar lo que quedó pendiente del Sprint 3, atender las observaciones de la revisión del AV2 y repartir las tareas de cierre de los RESTful Web Services, la Web Application y el Website. A continuación, se presenta el resumen de la reunión de planificación:
+
+| Sprint # | Sprint 4 |
+|----------|----------|
+| **Sprint Planning Background** | |
+| **Date** | 2026-11-15 |
+| **Time** | 10:00 AM |
+| **Location** | Reunión virtual vía Discord |
+| **Prepared By** | Zavaleta Gutierrez, Rodolfo Martin |
+| **Attendees (to planning meeting)** | Angulo Ramírez, Marcelo Martín / Cobades Zamora, Yhoshua Hebert / Rojas Ambicho, Nestor Daniel / Yarleque Ruiz, Cristina Marcela / Zavaleta Gutierrez, Rodolfo Martin |
+| **Sprint 3 Review Summary** | Se publicó la primera versión de los RESTful Web Services (`v1.0.0`) en Render, con su base de datos MySQL en Railway y su documentación en Scalar, y el Website y la Web Application llegaron a `v1.1.0`. La Web Application `v1.2.0` ya usa el API en lugar de la Fake API. Quedaron pendientes las fachadas ACL de Organizations y Manufacturing, el evento que lleva una incidencia de Producción a Calidad y las calibraciones y mantenimientos de los equipos. En la revisión del AV2 se observó que algunos endpoints usaban verbos, que no todas las tareas estaban estimadas entre 4 y 8 horas y que faltaba validar el producto con usuarios de los dos segmentos. |
+| **Sprint 3 Retrospective Summary** | Como acierto, el API quedó publicado y la Web Application pasó a usarlo en sus módulos. Como oportunidades de mejora, se acordó estimar cada tarea entre 4 y 8 horas, cerrar primero lo que quedó del Sprint 3, acompañar cada cambio del API con pruebas y coordinar las entrevistas de validación desde el inicio del Sprint. |
+| **Sprint Goal & User Stories** | |
+| **Sprint 4 Goal** | **Our focus is on** completing, securing and testing the DoofPlus RESTful Web Services, connecting them to the final Web Application and Website, and validating the product with users of both segments.<br>**We believe it delivers** a deployed, documented and tested platform that QA/QC specialists and production supervisors can use end to end.<br>**This will be confirmed when** users of both segments complete their core user flows on the deployed product during the validation interviews. |
+| **Sprint 4 Velocity** | 36 Story Points |
+| **Sum of Story Points** | 36 Story Points (TS12: 3, TS03: 5, TS07: 5, TS11: 5, TS04: 5, TS05: 3, TS06: 5, TS08: 5) |
+
+#### 5.2.4.2. Aspect Leaders and Collaborators
+
+En el Sprint 4 se consideraron el Website y la Web Application y, en los RESTful Web Services, los bounded contexts (Shared & IAM, Organizations, Subscriptions, Manufacturing, IoT Monitoring y Quality & Compliance), las releases y el despliegue, y la documentación. El líder (L) de cada aspecto es el integrante con más tareas y commits en él durante el Sprint, según el Sprint Backlog 4 y el historial de los repositorios de la organización IngesCompanyCC.
+
+| Team Member (Last Name, First Name) | GitHub Username | Website | Web Application | Shared & IAM | Organizations | Subscriptions | Manufacturing | IoT Monitoring | Quality & Compliance | Releases & Deployment | Documentation |
+|-------------------------------------|-----------------|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| Angulo Ramírez, Marcelo Martín | Zock2005 | | | | | | | L | | | C |
+| Cobades Zamora, Yhoshua Hebert | YhoshuaCZ | | | | | | C | | L | | C |
+| Rojas Ambicho, Nestor Daniel | danRO-20 | L | L | C | | | | C | | L | C |
+| Yarleque Ruiz, Cristina Marcela | Cris06luna | | C | C | L | L | C | C | | | |
+| Zavaleta Gutierrez, Rodolfo Martin | gutierrezrodolfo360-bit | | | L | | | L | | | C | L |
+
+#### 5.2.4.3. Sprint Backlog 4
+
+El objetivo del Sprint es completar, asegurar y probar los RESTful Web Services y conectarlos con la versión final de los productos. El Sprint Backlog 4 junta tres bloques: lo que quedó pendiente del Sprint 3 (T140, T149, T155, T156 y T163), las Technical Stories TS04, TS05, TS06 y TS08, que entran en este Sprint (T214 a T217), y las tareas técnicas de seguridad, rutas, pruebas, documentación y release (T202 a T213, T218 y T219). Las tareas de TS12, TS03, TS07 y TS11 terminadas en el Sprint 3 están en 5.2.3.3. Todas las tareas se estimaron entre 4 y 8 horas, y una tarea está en *Done* solo cuando su rama se unió a `develop`. Hay 23 tareas, con 109 horas estimadas en total: 16 en *Done*, 1 en *In-Process* y 6 en *To-do*.
+
+**Enlace al board en Jira:** https://inges-company-cc.atlassian.net/jira/software/projects/UPC/boards/1
+
+| Sprint # | Sprint 4 | | | | | | |
+|----------|----------|---|---|---|---|---|---|
+| **User Story** | | **Work-Item / Task** | | | | | |
+| **Id** | **Title** | **Id** | **Title** | **Description** | **Estimation (Hours)** | **Assigned To** | **Status (To-do / In-Process / To-Review / Done)** |
+| TS12 | API de organizaciones y consultas de contacto | T140 | Organizations: fachada ACL y consulta desde Subscriptions | Exponer la fachada `IOrganizationsContextFacade` y usarla desde Subscriptions, mediante un servicio externo, para comprobar que la organización existe antes de crear su suscripción (404 si no existe), con pruebas. | 4 | Yarleque Ruiz, Cristina Marcela | Done |
+| TS07 | API de operaciones de laboratorio | T149 | IoT Monitoring: calibraciones y mantenimientos | Registrar y consultar las calibraciones y los mantenimientos de cada equipo en /api/v1/equipment/{equipmentId}/calibrations y /maintenances (US38, US39). | 5 | Angulo Ramírez, Marcelo Martín | Done |
+| TS03 | API de trazabilidad de lotes | T155 | Manufacturing: incidencias y escalamiento a Calidad | Publicar un domain event cuando se registra una incidencia en un lote de producción (US56). | 4 | Cobades Zamora, Yhoshua Hebert | Done |
+| TS03 | API de trazabilidad de lotes | T156 | Manufacturing: fachada ACL y consulta desde Quality | Exponer la fachada `IManufacturingContextFacade` para que Quality consulte el lote sin acceder al modelo de Manufacturing. | 4 | Cobades Zamora, Yhoshua Hebert | Done |
+| TS11 | API de desviaciones y CAPA | T163 | Quality: desviación desde incidencia de Producción | Abrir una desviación ligada al lote cuando Manufacturing publica el evento de una incidencia (US56). | 4 | Cobades Zamora, Yhoshua Hebert | Done |
+| TS04 | API de ingesta IoT | T214 | IoT Monitoring: telemetría desde ThingsBoard con API key | Recibir las lecturas de ThingsBoard en POST /api/v1/telemetry con la cabecera X-Api-Key y abrir una alerta cuando una lectura sale de rango. | 6 | Rojas Ambicho, Nestor Daniel | Done |
+| TS05 | API de auditoría | T215 | Quality: eventos de auditoría | Registrar y consultar los eventos del audit trail en /api/v1/audit-events, filtrados por registro. | 5 | Cobades Zamora, Yhoshua Hebert | Done |
+| TS06 | API de KPIs | T216 | Quality: tendencias de desviaciones y brechas de trazabilidad | Exponer los indicadores /api/v1/deviation-trends y /api/v1/traceability-gaps para el dashboard. | 6 | Cobades Zamora, Yhoshua Hebert | Done |
+| TS08 | Servicio de notificaciones en tiempo real | T217 | IoT Monitoring: alertas con severidad y reconocimiento | Consultar las alertas por lote y por sensor, con su severidad, y registrar su reconocimiento en /api/v1/alerts. | 5 | Rojas Ambicho, Nestor Daniel | Done |
+| — | Tareas técnicas | T202 | Platform: hotfix del sign-up sin el rol del cliente | El sign-up deja de tomar el rol y la organización del cliente: el primer usuario de una organización es su administrador y el invitado toma el rol de su invitación. Release `v1.1.1`. | 4 | Zavaleta Gutierrez, Rodolfo Martin | Done |
+| — | Tareas técnicas | T203 | Platform: token JWT en todos los endpoints salvo los públicos | Exigir el token en todos los controllers y dejar sin token solo los endpoints públicos (registro, inicio de sesión, planes, consultas de contacto y telemetría), con una prueba que recorre los controllers. | 6 | Zavaleta Gutierrez, Rodolfo Martin | Done |
+| — | Tareas técnicas | T204 | Platform: README de la plataforma | Documentar cómo ejecutar, configurar, probar y desplegar los RESTful Web Services. | 4 | Zavaleta Gutierrez, Rodolfo Martin | Done |
+| — | Tareas técnicas | T205 | Platform: rutas con sustantivos en plural, sin verbos | Pasar las acciones con verbos a sub-recursos en plural (por ejemplo, /approvals, /rejections y /renewals) y los filtros a query params. | 8 | Rojas Ambicho, Nestor Daniel | Done |
+| — | Tareas técnicas | T206 | Platform: CORS restringido, secreto JWT obligatorio y equipos por código | Aceptar solo los orígenes del Website y de la Web Application, exigir el secreto del JWT al arrancar y consultar un equipo por su código. | 4 | Rojas Ambicho, Nestor Daniel | Done |
+| — | Tareas técnicas | T207 | Platform: OpenAPI con la versión del proyecto y https | Mostrar en la documentación OpenAPI la versión del proyecto y publicar su servidor con `https` detrás del proxy de Render. | 4 | Rojas Ambicho, Nestor Daniel | Done |
+| — | Tareas técnicas | T208 | Web App: rutas en plural del API y limpieza de endpoints sin uso | Llamar a los sub-recursos en plural al liberar un lote e inspeccionar un lote de materia prima, y quitar los endpoints que ya no se usan. | 4 | Rojas Ambicho, Nestor Daniel | Done |
+| — | Tareas técnicas | T209 | Platform: pruebas de integración del API | Pruebas con `WebApplicationFactory` del flujo de autenticación y de los endpoints principales contra una base de datos de prueba. | 6 | Yarleque Ruiz, Cristina Marcela | Done |
+| — | Tareas técnicas | T210 | Platform: pruebas de Manufacturing, IoT Monitoring y Organizations | Pruebas unitarias con xUnit de los value objects y aggregates de esos bounded contexts. | 4 | Yarleque Ruiz, Cristina Marcela | Done |
+| — | Tareas técnicas | T211 | Web App: quitar la Fake API y actualizar el README | Quitar json-server, su base de datos de ejemplo y sus scripts, y documentar la conexión con los RESTful Web Services. | 4 | Yarleque Ruiz, Cristina Marcela | Done |
+| — | Tareas técnicas | T212 | Platform y Web App: release y despliegue final | Publicar las versiones finales de los RESTful Web Services en Render y de la Web Application en Firebase Hosting. | 4 | Rojas Ambicho, Nestor Daniel | Done |
+| — | Tareas técnicas | T213 | Website: videos finales y release | Incrustar los videos finales About-the-Product y About-the-Team en el Website y publicar su versión final en GitHub Pages. | 4 | Rojas Ambicho, Nestor Daniel | Done |
+| — | Tareas técnicas | T218 | Platform: rechazo de una orden de producción con su motivo | Rechazar una orden de producción planificada con su motivo en el sub-recurso /rejections. | 4 | Zavaleta Gutierrez, Rodolfo Martin | Done |
+| — | Tareas técnicas | T219 | Platform: pruebas unitarias y de integración de Manufacturing | Pruebas de los value objects y del ciclo de vida de lotes y órdenes, y pruebas por HTTP de los endpoints de lotes, órdenes y materias primas; un comando sobre un registro inexistente responde 404. | 6 | Zavaleta Gutierrez, Rodolfo Martin | Done |
+| — | Tareas técnicas | T220 | Web App: rechazo de una orden de producción con su motivo | Rechazar desde la lista y el detalle de órdenes una orden planificada, con su motivo, mediante POST /api/v1/production-orders/{productionOrderId}/rejections, y mostrar el estado Rechazada con el motivo. | 4 | Cobades Zamora, Yhoshua Hebert | Done |
+
+#### 5.2.4.4. Development Evidence for Sprint Review
+
+En el Sprint 4 se trabajó siguiendo GitFlow: una feature branch por cambio, integrada en `develop` con merges `--no-ff`; un hotfix sobre `main` (`hotfix/v1.1.1`, 25/11/2026) y, al cierre del Sprint, un release por producto: los RESTful Web Services llegaron a `v2.0.0` y la Web Application a `v3.0.0` el 29/11/2026. Las tablas siguientes presentan los commits de `main` del Sprint (desde el 16/11/2026, después de las versiones publicadas al cierre del Sprint 3); la columna *Branch* indica la rama en la que se hizo cada commit.
+
+**Web Application** (12 commits)
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|------------|--------|-----------|----------------|---------------------|---------------------|
+| IngesCompanyCC/doofplus-web-application | feature/plural-sub-resources | `0ad0a0c` | refactor(manufacturing): call the plural sub-resources of the api | — | 26/11/2026 |
+| IngesCompanyCC/doofplus-web-application | develop | `ed4acc4` | Merge branch 'feature/plural-sub-resources' into develop | — | 26/11/2026 |
+| IngesCompanyCC/doofplus-web-application | feature/remove-unused-endpoints | `936e080` | refactor(organizations): remove the unused activity and invoice endpoints | — | 26/11/2026 |
+| IngesCompanyCC/doofplus-web-application | develop | `33307bf` | Merge branch 'feature/remove-unused-endpoints' into develop | — | 26/11/2026 |
+| IngesCompanyCC/doofplus-web-application | feature/remove-fake-api | `c12822b` | chore(api): remove the fake api and json-server | — | 29/11/2026 |
+| IngesCompanyCC/doofplus-web-application | feature/remove-fake-api | `26ff6af` | docs(readme): describe the app against the doofplus platform | — | 29/11/2026 |
+| IngesCompanyCC/doofplus-web-application | feature/remove-fake-api | `903fc20` | docs(changelog): note the removal of the fake api | — | 29/11/2026 |
+| IngesCompanyCC/doofplus-web-application | develop | `dfb21d4` | Merge branch 'feature/remove-fake-api' into develop | — | 29/11/2026 |
+| IngesCompanyCC/doofplus-web-application | feature/reject-production-order | `51fdef0` | feat(manufacturing): reject a planned production order with its reason | — | 29/11/2026 |
+| IngesCompanyCC/doofplus-web-application | develop | `8620cd8` | Merge branch 'feature/reject-production-order' into develop | — | 29/11/2026 |
+| IngesCompanyCC/doofplus-website | feature/final-about-videos | `2faea0a` | feat(videos): embed the final about-the-product and about-the-team videos | — | 29/11/2026 |
+| IngesCompanyCC/doofplus-website | develop | `10da847` | Merge branch 'feature/final-about-videos' into develop | — | 29/11/2026 |
+| IngesCompanyCC/doofplus-website | release/v4.0.0 | `349c6df` | chore(release): prepare version 4.0.0 | — | 29/11/2026 |
+| IngesCompanyCC/doofplus-website | main | `580757c` | Merge branch 'release/v4.0.0' into main | — | 29/11/2026 |
+| IngesCompanyCC/doofplus-web-application | release/v3.0.0 | `c163647` | chore(release): prepare version 3.0.0 | — | 29/11/2026 |
+| IngesCompanyCC/doofplus-web-application | main | `6f77789` | Merge branch 'release/v3.0.0' into main | — | 29/11/2026 |
+
+**RESTful Web Services** (69 commits)
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|------------|--------|-----------|----------------|---------------------|---------------------|
+| IngesCompanyCC/doofplus-platform | hotfix/v1.1.1 | `88c6f6b` | fix(iam): stop taking the role and organization of a sign-up from the client | The first user of an organization becomes its administrator, an invited user takes the role, organization and facility of the pending invitation, and any other sign-up for an organization that already has users answers 403. | 25/11/2026 |
+| IngesCompanyCC/doofplus-platform | hotfix/v1.1.1 | `b57beec` | chore(release): prepare version 1.1.1 | — | 25/11/2026 |
+| IngesCompanyCC/doofplus-platform | develop | `9838a50` | Merge branch 'hotfix/v1.1.1' into develop | — | 25/11/2026 |
+| IngesCompanyCC/doofplus-platform | main | `ef234b3` | Merge branch 'hotfix/v1.1.1' into main | — | 25/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/authorize-endpoints | `7fcade7` | fix(api): require the token on every endpoint except the public ones | Every controller has [Authorize]; only the sign-in and sign-up, the Contact us form, the ThingsBoard telemetry (API key), the plans and the calls of the registration of a new organization are [AllowAnonymous]. Without a token, GET /organizations only searches by RUC and POST /facilities only adds the first plant of an organization. | 25/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/authorize-endpoints | `baa4e27` | docs(changelog): note that every endpoint requires the token | — | 25/11/2026 |
+| IngesCompanyCC/doofplus-platform | develop | `2550955` | Merge branch 'feature/authorize-endpoints' into develop | — | 25/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/readme | `fa1aa3a` | docs(readme): describe the platform, how to run, configure, test and deploy it | — | 25/11/2026 |
+| IngesCompanyCC/doofplus-platform | develop | `7492319` | Merge branch 'feature/readme' into develop | — | 25/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/plural-sub-resources | `3711ae8` | refactor(api): use plural nouns for event sub-resources | — | 26/11/2026 |
+| IngesCompanyCC/doofplus-platform | develop | `21a5817` | Merge branch 'feature/plural-sub-resources' into develop | — | 26/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/security-parity | `5e6b2a6` | fix(api): restrict cors, require the jwt secret and list equipment by code | — | 26/11/2026 |
+| IngesCompanyCC/doofplus-platform | develop | `85b2269` | Merge branch 'feature/security-parity' into develop | — | 26/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/openapi-version-https | `a9658a7` | feat(shared): show the project version in the openapi document | — | 27/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/openapi-version-https | `065175b` | feat(shared): register the version transformer in the openapi document | — | 27/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/openapi-version-https | `325ae61` | fix(shared): honor the forwarded headers so openapi uses https behind render | — | 27/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/openapi-version-https | `577a0ea` | docs(changelog): note the openapi version and https fixes | — | 27/11/2026 |
+| IngesCompanyCC/doofplus-platform | develop | `16feb8d` | Merge branch 'feature/openapi-version-https' into develop | — | 27/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/manufacturing-facade | `1669720` | feat(manufacturing): add the manufacturing context facade | — | 27/11/2026 |
+| IngesCompanyCC/doofplus-platform | develop | `889d3ab` | Merge branch 'feature/manufacturing-facade' into develop | — | 27/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/incident-opens-deviation | `2672205` | fix(shared): publish each domain event with its own type so its handlers run | — | 27/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/incident-opens-deviation | `369904c` | feat(manufacturing): publish an event when an incident is registered on a batch | — | 27/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/incident-opens-deviation | `e334afb` | feat(quality): read the batch through the manufacturing facade | — | 27/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/incident-opens-deviation | `894d5cc` | feat(quality): open a deviation when an incident is registered on a batch | — | 27/11/2026 |
+| IngesCompanyCC/doofplus-platform | develop | `b193b24` | Merge branch 'feature/incident-opens-deviation' into develop | — | 27/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/production-order-rejection | `73bada8` | feat(manufacturing): reject a planned production order with its reason | — | 27/11/2026 |
+| IngesCompanyCC/doofplus-platform | develop | `e0fd9b4` | Merge branch 'feature/production-order-rejection' into develop | — | 27/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/manufacturing-tests | `4e6b4db` | test(manufacturing): cover the value objects, the batch and order life cycles and the batch command service | — | 27/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/manufacturing-tests | `c1337a1` | fix(manufacturing): answer 404 instead of 500 when a command targets an unknown record | — | 27/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/manufacturing-tests | `dcc649d` | test(manufacturing): add integration tests of the batch, order and lot endpoints through HTTP | — | 27/11/2026 |
+| IngesCompanyCC/doofplus-platform | develop | `3246c7b` | Merge branch 'feature/manufacturing-tests' into develop | — | 27/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/organizations-facade | `4d8dbe9` | feat(organizations): add files from organization context facade in application and interfaces | — | 27/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/organizations-facade | `c249b3f` | feat(subscriptions): add external organization service from application | — | 27/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/organizations-facade | `159b81f` | feat: add news using and builder services from IAM and Subscriptions | — | 27/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/organizations-facade | `57dcdb2` | feat(subscriptions): reject a subscription of an organization that does not exist | — | 27/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/organizations-facade | `33554a8` | test(subscriptions): cover the subscription of a missing organization | — | 27/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/organizations-facade | `a4e8714` | test(organizations): Add context facade unit tests | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/organizations-facade | `72a5913` | docs(changelog): note the organizations facade | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | develop | `eab252d` | Merge branch 'feature/organizations-facade' into develop | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/monitoring-tests | `c60d223` | test(api): expose the entry point to the integration tests | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/monitoring-tests | `fbfa02b` | test(monitoring): add value object and query service tests | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | develop | `5bc2417` | Merge branch 'feature/monitoring-tests' into develop | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/monitoring-additions | `cb90fd9` | feat(monitoring): add equipment calibration and maintenance tracking | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/monitoring-additions | `926ca2b` | feat(monitoring): add equipment calibration and maintenance history tracking | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/monitoring-additions | `a752a88` | feat(monitoring): implement equipment calibration and maintenance recording and querying | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/monitoring-additions | `4a082fe` | feat(monitoring): add MaintenanceOverdue flag to equipment resource | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/monitoring-additions | `55c61f2` | feat(monitoring): add endpoints for recording and retrieving equipment calibrations and maintenance history | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/monitoring-additions | `9ce0769` | feat(monitoring): enhance equipment resource with maintenance overdue status and add command assemblers for calibration and maintenance | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/monitoring-additions | `3f4aa9b` | feat(monitoring): add EquipmentCalibration and EquipmentMaintenance entities with properties for tracking calibration and maintenance details | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/monitoring-additions | `76d7569` | feat(monitoring): add repositories for EquipmentCalibration and EquipmentMaintenance | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/monitoring-additions | `d36e129` | feat(monitoring): update CHANGELOG with calibration and maintenance API details | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/monitoring-additions | `896fb8f` | Merge branch 'develop' into feature/monitoring-additions | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/monitoring-additions | `64e59e7` | feat(monitoring): add migration for EquipmentCalibrations and EquipmentMaintenances tables | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/monitoring-additions | `54f0dd4` | feat(monitoring): add commands and queries for recording calibrations and maintenances | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/monitoring-additions | `d4b2227` | feat(monitoring): implement EquipmentCalibrationRepository for managing calibrations | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/monitoring-additions | `daeb618` | feat(monitoring): add EquipmentMaintenanceRepository for managing equipment maintenance records | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/monitoring-additions | `4cd72e3` | feat(monitoring): add resource models for calibrations and maintenances | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/monitoring-additions | `aad640e` | feat(monitoring): add unit tests for equipment calibration and maintenance functionalities | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/monitoring-additions | `f65bf63` | refactor(monitoring): remove unused command and entity references in service interfaces | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/monitoring-additions | `0e3381a` | feat(monitoring): enhance EquipmentQueryService with calibration and maintenance repositories | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/monitoring-additions | `37a7195` | feat(monitoring): add entity references to EquipmentCommandService for improved functionality | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | develop | `759b720` | Merge branch 'feature/monitoring-additions' into develop | — | 28/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/integration-tests | `5c4c5d2` | test(subscriptions): add integration test for missing organization | — | 29/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/integration-tests | `87abcb7` | test(organizations): add endpoint integration tests | — | 29/11/2026 |
+| IngesCompanyCC/doofplus-platform | feature/iot-monitoring-tests | `85a93c4` | test(monitoring): document IoT monitoring test coverage | — | 29/11/2026 |
+| IngesCompanyCC/doofplus-platform | develop | `dbe8f7a` | Merge branch 'feature/iot-monitoring-tests' into develop | — | 29/11/2026 |
+| IngesCompanyCC/doofplus-platform | develop | `c325e76` | Merge remote-tracking branch 'origin/feature/integration-tests' into develop | # Conflicts: # CHANGELOG.md | 29/11/2026 |
+| IngesCompanyCC/doofplus-platform | release/v2.0.0 | `9d6c655` | chore(release): prepare version 2.0.0 | — | 29/11/2026 |
+| IngesCompanyCC/doofplus-platform | main | `e674343` | Merge branch 'release/v2.0.0' into main | — | 29/11/2026 |
+
+#### 5.2.4.5. Execution Evidence for Sprint Review
+
+En este Sprint la Web Application trabaja solo con los RESTful Web Services: se quitó la Fake API y cada petición lleva el token JWT del usuario. El jefe de producción puede rechazar una orden planificada con su motivo desde la lista o el detalle de la orden, y la orden queda en estado Rechazada con el motivo a la vista. En los RESTful Web Services se agregaron el historial de calibraciones y de mantenimientos de cada equipo, con el equipo marcado como no apto cuando su calibración vence, y la fachada de Organizations, con la que Subscriptions rechaza la suscripción de una organización que no existe.
+
+- **Website:** https://ingescompanycc.github.io/doofplus-website/
+- **Web Application:** https://ingescompanycc-frontend.web.app
+- **RESTful Web Services (Scalar):** https://doofplus-platform-aw.onrender.com/scalar
+
+Las siguientes capturas muestran las vistas principales que se implementaron en este Sprint:
+
+![Rechazo de una orden de producción planificada con su motivo](../assets/img/chapter5/sprint4/production-order-rejection.png)
+
+*Figura: Rechazo de una orden de producción planificada en la Web Application: el jefe de producción escribe el motivo antes de confirmar (US57).*
+
+![Inventario de equipos con el estado de su calibración](../assets/img/chapter5/sprint4/equipment-calibration-not-fit.png)
+
+*Figura: Inventario de equipos en la Web Application: los equipos con la calibración vencida quedan como no aptos y no pueden asociarse a un lote.*
+
+Video de navegación del producto: upc-pre-202620-1asi0730-8130-IngesCompanyCC-productnavigation-sprint-4 (duración: 26:30), ver en Microsoft Stream: https://shorturl.at/L4ttL. Muestra la navegación de los tres productos en este orden:
+
+- **Website:** 0:00 - 4:42.
+- **Web Application:** 4:43 - 22:10.
+- **RESTful Web Services (Scalar):** 22:11 - 26:30.
+
+[![Video de navegación del producto del Sprint 4](../assets/img/chapter5/sprint4/product-navigation-sprint-4.jpg)](https://shorturl.at/L4ttL)
+
+*Figura: Cuadro del video de navegación del producto del Sprint 4 (minuto 18:50, creación de un lote de demostración en la Web Application).*
+
+#### 5.2.4.6. Services Documentation Evidence for Sprint Review
+
+Los RESTful Web Services se documentan con OpenAPI (Microsoft.AspNetCore.OpenApi) y Scalar. La versión `v2.0.0` expone 91 rutas y 137 operaciones bajo el prefijo `/api/v1`, nombradas con sustantivos en plural. Las operaciones nuevas de este Sprint son el historial de calibraciones (`GET` y `POST /equipment/{equipmentId}/calibrations`), el de mantenimientos (`GET` y `POST /equipment/{equipmentId}/maintenances`) y el rechazo de una orden de producción (`POST /production-orders/{productionOrderId}/rejections`). Todas las operaciones exigen el token JWT, salvo las públicas: el sign-in, el sign-up, las consultas de contacto y la telemetría de ThingsBoard, que usa su propia API key. El documento publicado muestra la versión del proyecto y el servidor con `https://`. La especificación se puede descargar en https://doofplus-platform-aw.onrender.com/openapi/v1.json y la URL base publicada es `https://doofplus-platform-aw.onrender.com/api/v1`. La siguiente tabla documenta cada operación, con su enlace a Scalar. El servicio usa el plan gratuito de Render, que lo suspende cuando no recibe peticiones, por lo que la primera petición puede tardar cerca de un minuto.
+
+| Endpoint | Verbo HTTP | Sintaxis | Parámetros | Response | URL documentación |
+|---|---|---|---|---|---|
+| `/administrative-activities` | GET | `/api/v1/administrative-activities` | `organizationId` (query) | 200: Get the administrative activities | https://doofplus-platform-aw.onrender.com/scalar/#tag/administrative-activities/GET/api/v1/administrative-activities |
+| `/alerts` | GET | `/api/v1/alerts` | `sensorCode` (query), `batchCode` (query) | 200, 400: Get the alerts | https://doofplus-platform-aw.onrender.com/scalar/#tag/alerts/GET/api/v1/alerts |
+| `/alerts` | POST | `/api/v1/alerts` | recurso en el body (JSON) | 201, 400, 409: Raise an alert | https://doofplus-platform-aw.onrender.com/scalar/#tag/alerts/POST/api/v1/alerts |
+| `/alerts` | GET | `/api/v1/alerts/{alertId}` | `alertId` (path) | 200, 404: Get an alert by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/alerts/GET/api/v1/alerts/{alertId} |
+| `/alerts` | PUT | `/api/v1/alerts/{alertId}` | `alertId` (path), recurso en el body (JSON) | 200, 400, 404: Update the handling of an alert | https://doofplus-platform-aw.onrender.com/scalar/#tag/alerts/PUT/api/v1/alerts/{alertId} |
+| `/analytical-results` | GET | `/api/v1/analytical-results` | `batchCode` (query) | 200: Get the analytical results | https://doofplus-platform-aw.onrender.com/scalar/#tag/analytical-results/GET/api/v1/analytical-results |
+| `/analytical-results` | POST | `/api/v1/analytical-results` | recurso en el body (JSON) | 201, 400: Create a analytical result | https://doofplus-platform-aw.onrender.com/scalar/#tag/analytical-results/POST/api/v1/analytical-results |
+| `/analytical-results` | GET | `/api/v1/analytical-results/{analyticalResultId}` | `analyticalResultId` (path) | 200, 404: Get a analytical result by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/analytical-results/GET/api/v1/analytical-results/{analyticalResultId} |
+| `/analytical-results` | PUT | `/api/v1/analytical-results/{analyticalResultId}` | `analyticalResultId` (path), recurso en el body (JSON) | 200, 400, 404: Update a analytical result | https://doofplus-platform-aw.onrender.com/scalar/#tag/analytical-results/PUT/api/v1/analytical-results/{analyticalResultId} |
+| `/audit-events` | GET | `/api/v1/audit-events` | `record` (query) | 200: Get the audit events | https://doofplus-platform-aw.onrender.com/scalar/#tag/audit-events/GET/api/v1/audit-events |
+| `/audit-events` | POST | `/api/v1/audit-events` | recurso en el body (JSON) | 201, 400: Create a audit event | https://doofplus-platform-aw.onrender.com/scalar/#tag/audit-events/POST/api/v1/audit-events |
+| `/audit-events` | GET | `/api/v1/audit-events/{auditEventId}` | `auditEventId` (path) | 200, 404: Get a audit event by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/audit-events/GET/api/v1/audit-events/{auditEventId} |
+| `/audit-findings` | GET | `/api/v1/audit-findings` | `auditCode` (query) | 200: Get the audit findings | https://doofplus-platform-aw.onrender.com/scalar/#tag/audit-findings/GET/api/v1/audit-findings |
+| `/audit-findings` | POST | `/api/v1/audit-findings` | recurso en el body (JSON) | 201, 400: Create a audit finding | https://doofplus-platform-aw.onrender.com/scalar/#tag/audit-findings/POST/api/v1/audit-findings |
+| `/audit-findings` | GET | `/api/v1/audit-findings/{auditFindingId}` | `auditFindingId` (path) | 200, 404: Get a audit finding by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/audit-findings/GET/api/v1/audit-findings/{auditFindingId} |
+| `/audits` | GET | `/api/v1/audits` | — | 200: Get the audits | https://doofplus-platform-aw.onrender.com/scalar/#tag/audits/GET/api/v1/audits |
+| `/audits` | POST | `/api/v1/audits` | recurso en el body (JSON) | 201, 400, 409: Create a audit | https://doofplus-platform-aw.onrender.com/scalar/#tag/audits/POST/api/v1/audits |
+| `/audits` | GET | `/api/v1/audits/{auditId}` | `auditId` (path) | 200, 404: Get a audit by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/audits/GET/api/v1/audits/{auditId} |
+| `/authentication` | POST | `/api/v1/authentication/sign-in` | recurso en el body (JSON) | 200, 401: Sign in | https://doofplus-platform-aw.onrender.com/scalar/#tag/authentication/POST/api/v1/authentication/sign-in |
+| `/authentication` | POST | `/api/v1/authentication/sign-up` | recurso en el body (JSON) | 201, 400, 403, 409: Sign up | https://doofplus-platform-aw.onrender.com/scalar/#tag/authentication/POST/api/v1/authentication/sign-up |
+| `/batch-releases` | GET | `/api/v1/batch-releases` | `batchId` (query) | 200: Get the batch releases | https://doofplus-platform-aw.onrender.com/scalar/#tag/batch-releases/GET/api/v1/batch-releases |
+| `/batch-releases` | POST | `/api/v1/batch-releases` | recurso en el body (JSON) | 201, 400, 404, 409: Create a batch release | https://doofplus-platform-aw.onrender.com/scalar/#tag/batch-releases/POST/api/v1/batch-releases |
+| `/batch-releases` | GET | `/api/v1/batch-releases/{batchReleaseId}` | `batchReleaseId` (path) | 200, 404: Get a batch release by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/batch-releases/GET/api/v1/batch-releases/{batchReleaseId} |
+| `/batch-releases` | POST | `/api/v1/batch-releases/{batchReleaseId}/approvals` | `batchReleaseId` (path), recurso en el body (JSON) | 200, 400, 404, 409: Approve a batch release | https://doofplus-platform-aw.onrender.com/scalar/#tag/batch-releases/POST/api/v1/batch-releases/{batchReleaseId}/approvals |
+| `/batch-releases` | POST | `/api/v1/batch-releases/{batchReleaseId}/rejections` | `batchReleaseId` (path), recurso en el body (JSON) | 200, 400, 404, 409: Reject a batch release | https://doofplus-platform-aw.onrender.com/scalar/#tag/batch-releases/POST/api/v1/batch-releases/{batchReleaseId}/rejections |
+| `/capa-actions` | GET | `/api/v1/capa-actions` | `capaCode` (query) | 200: Get the capa actions | https://doofplus-platform-aw.onrender.com/scalar/#tag/capa-actions/GET/api/v1/capa-actions |
+| `/capa-actions` | POST | `/api/v1/capa-actions` | recurso en el body (JSON) | 201, 400: Create a capa action | https://doofplus-platform-aw.onrender.com/scalar/#tag/capa-actions/POST/api/v1/capa-actions |
+| `/capa-actions` | GET | `/api/v1/capa-actions/{capaActionId}` | `capaActionId` (path) | 200, 404: Get a capa action by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/capa-actions/GET/api/v1/capa-actions/{capaActionId} |
+| `/capa-actions` | PUT | `/api/v1/capa-actions/{capaActionId}` | `capaActionId` (path), recurso en el body (JSON) | 200, 400, 404: Update a capa action | https://doofplus-platform-aw.onrender.com/scalar/#tag/capa-actions/PUT/api/v1/capa-actions/{capaActionId} |
+| `/capa-plans` | GET | `/api/v1/capa-plans` | `sourceDeviation` (query) | 200: Get the capa plans | https://doofplus-platform-aw.onrender.com/scalar/#tag/capa-plans/GET/api/v1/capa-plans |
+| `/capa-plans` | POST | `/api/v1/capa-plans` | recurso en el body (JSON) | 201, 400, 409: Create a capa plan | https://doofplus-platform-aw.onrender.com/scalar/#tag/capa-plans/POST/api/v1/capa-plans |
+| `/capa-plans` | GET | `/api/v1/capa-plans/{capaPlanId}` | `capaPlanId` (path) | 200, 404: Get a capa plan by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/capa-plans/GET/api/v1/capa-plans/{capaPlanId} |
+| `/capa-plans` | PUT | `/api/v1/capa-plans/{capaPlanId}` | `capaPlanId` (path), recurso en el body (JSON) | 200, 400, 404: Update a capa plan | https://doofplus-platform-aw.onrender.com/scalar/#tag/capa-plans/PUT/api/v1/capa-plans/{capaPlanId} |
+| `/collaboration-tasks` | GET | `/api/v1/collaboration-tasks` | `recordCode` (query) | 200: Get the collaboration tasks | https://doofplus-platform-aw.onrender.com/scalar/#tag/collaboration-tasks/GET/api/v1/collaboration-tasks |
+| `/collaboration-tasks` | POST | `/api/v1/collaboration-tasks` | recurso en el body (JSON) | 201, 400: Create a collaboration task | https://doofplus-platform-aw.onrender.com/scalar/#tag/collaboration-tasks/POST/api/v1/collaboration-tasks |
+| `/collaboration-tasks` | GET | `/api/v1/collaboration-tasks/{collaborationTaskId}` | `collaborationTaskId` (path) | 200, 404: Get a collaboration task by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/collaboration-tasks/GET/api/v1/collaboration-tasks/{collaborationTaskId} |
+| `/contact-inquiries` | GET | `/api/v1/contact-inquiries` | — | 401, 403, 200: Get all contact inquiries | https://doofplus-platform-aw.onrender.com/scalar/#tag/contact-inquiries/GET/api/v1/contact-inquiries |
+| `/contact-inquiries` | POST | `/api/v1/contact-inquiries` | recurso en el body (JSON) | 201, 400: Send contact inquiry | https://doofplus-platform-aw.onrender.com/scalar/#tag/contact-inquiries/POST/api/v1/contact-inquiries |
+| `/contact-inquiries` | GET | `/api/v1/contact-inquiries/{inquiryId}` | `inquiryId` (path) | 401, 403, 200, 404: Get contact inquiry by id | https://doofplus-platform-aw.onrender.com/scalar/#tag/contact-inquiries/GET/api/v1/contact-inquiries/{inquiryId} |
+| `/deviation-trends` | GET | `/api/v1/deviation-trends` | — | 200: Get the deviation trend | https://doofplus-platform-aw.onrender.com/scalar/#tag/deviation-trends/GET/api/v1/deviation-trends |
+| `/deviations` | GET | `/api/v1/deviations` | `batchCode` (query) | 200: Get the deviations | https://doofplus-platform-aw.onrender.com/scalar/#tag/deviations/GET/api/v1/deviations |
+| `/deviations` | POST | `/api/v1/deviations` | recurso en el body (JSON) | 201, 400, 409: Create a deviation | https://doofplus-platform-aw.onrender.com/scalar/#tag/deviations/POST/api/v1/deviations |
+| `/deviations` | GET | `/api/v1/deviations/{deviationId}` | `deviationId` (path) | 200, 404: Get a deviation by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/deviations/GET/api/v1/deviations/{deviationId} |
+| `/deviations` | PUT | `/api/v1/deviations/{deviationId}` | `deviationId` (path), recurso en el body (JSON) | 200, 400, 404: Update a deviation | https://doofplus-platform-aw.onrender.com/scalar/#tag/deviations/PUT/api/v1/deviations/{deviationId} |
+| `/equipment` | GET | `/api/v1/equipment` | `code` (query) | 200, 400: Get the equipment | https://doofplus-platform-aw.onrender.com/scalar/#tag/equipment/GET/api/v1/equipment |
+| `/equipment` | POST | `/api/v1/equipment` | recurso en el body (JSON) | 201, 400, 409: Register a piece of equipment | https://doofplus-platform-aw.onrender.com/scalar/#tag/equipment/POST/api/v1/equipment |
+| `/equipment` | GET | `/api/v1/equipment/{equipmentId}` | `equipmentId` (path) | 200, 404: Get a piece of equipment by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/equipment/GET/api/v1/equipment/{equipmentId} |
+| `/equipment` | PUT | `/api/v1/equipment/{equipmentId}` | `equipmentId` (path), recurso en el body (JSON) | 200, 400, 404: Update a piece of equipment | https://doofplus-platform-aw.onrender.com/scalar/#tag/equipment/PUT/api/v1/equipment/{equipmentId} |
+| `/equipment` | DELETE | `/api/v1/equipment/{equipmentId}` | `equipmentId` (path) | 204, 404, 409: Remove a piece of equipment | https://doofplus-platform-aw.onrender.com/scalar/#tag/equipment/DELETE/api/v1/equipment/{equipmentId} |
+| `/equipment` | GET | `/api/v1/equipment/{equipmentId}/calibrations` | `equipmentId` (path) | 200, 404: Get an equipment calibration history | https://doofplus-platform-aw.onrender.com/scalar/#tag/equipment/GET/api/v1/equipment/{equipmentId}/calibrations |
+| `/equipment` | POST | `/api/v1/equipment/{equipmentId}/calibrations` | `equipmentId` (path), recurso en el body (JSON) | 201, 400, 404: Record an equipment calibration | https://doofplus-platform-aw.onrender.com/scalar/#tag/equipment/POST/api/v1/equipment/{equipmentId}/calibrations |
+| `/equipment` | GET | `/api/v1/equipment/{equipmentId}/maintenances` | `equipmentId` (path) | 200, 404: Get an equipment maintenance history | https://doofplus-platform-aw.onrender.com/scalar/#tag/equipment/GET/api/v1/equipment/{equipmentId}/maintenances |
+| `/equipment` | POST | `/api/v1/equipment/{equipmentId}/maintenances` | `equipmentId` (path), recurso en el body (JSON) | 201, 400, 404: Record an equipment maintenance | https://doofplus-platform-aw.onrender.com/scalar/#tag/equipment/POST/api/v1/equipment/{equipmentId}/maintenances |
+| `/evidence` | GET | `/api/v1/evidence` | `recordCode` (query) | 200: Get the evidence | https://doofplus-platform-aw.onrender.com/scalar/#tag/evidence/GET/api/v1/evidence |
+| `/evidence` | POST | `/api/v1/evidence` | recurso en el body (JSON) | 201, 400: Create a evidence | https://doofplus-platform-aw.onrender.com/scalar/#tag/evidence/POST/api/v1/evidence |
+| `/evidence` | GET | `/api/v1/evidence/{evidenceId}` | `evidenceId` (path) | 200, 404: Get a evidence by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/evidence/GET/api/v1/evidence/{evidenceId} |
+| `/evidence` | PUT | `/api/v1/evidence/{evidenceId}` | `evidenceId` (path), recurso en el body (JSON) | 200, 400, 404: Update a evidence | https://doofplus-platform-aw.onrender.com/scalar/#tag/evidence/PUT/api/v1/evidence/{evidenceId} |
+| `/evidence` | DELETE | `/api/v1/evidence/{evidenceId}` | `evidenceId` (path) | 204, 404, 409: Remove a evidence | https://doofplus-platform-aw.onrender.com/scalar/#tag/evidence/DELETE/api/v1/evidence/{evidenceId} |
+| `/facilities` | GET | `/api/v1/facilities` | `organizationId` (query) | 200: Get facilities | https://doofplus-platform-aw.onrender.com/scalar/#tag/facilities/GET/api/v1/facilities |
+| `/facilities` | POST | `/api/v1/facilities` | recurso en el body (JSON) | 201, 400, 401, 404, 409: Add a facility | https://doofplus-platform-aw.onrender.com/scalar/#tag/facilities/POST/api/v1/facilities |
+| `/invitations` | GET | `/api/v1/invitations` | `organizationId` (query) | 200, 401, 403: Get the invitations | https://doofplus-platform-aw.onrender.com/scalar/#tag/invitations/GET/api/v1/invitations |
+| `/invitations` | POST | `/api/v1/invitations` | recurso en el body (JSON) | 201, 400, 401, 403, 409: Send an invitation | https://doofplus-platform-aw.onrender.com/scalar/#tag/invitations/POST/api/v1/invitations |
+| `/invitations` | GET | `/api/v1/invitations/{invitationId}` | `invitationId` (path) | 200, 404: Get an invitation by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/invitations/GET/api/v1/invitations/{invitationId} |
+| `/master-formulas` | GET | `/api/v1/master-formulas` | `productCode` (query) | 200, 400: Get the master formulas | https://doofplus-platform-aw.onrender.com/scalar/#tag/master-formulas/GET/api/v1/master-formulas |
+| `/master-formulas` | POST | `/api/v1/master-formulas` | recurso en el body (JSON) | 201, 400, 404, 409: Write a master formula | https://doofplus-platform-aw.onrender.com/scalar/#tag/master-formulas/POST/api/v1/master-formulas |
+| `/master-formulas` | GET | `/api/v1/master-formulas/{masterFormulaId}` | `masterFormulaId` (path) | 200, 404: Get a master formula by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/master-formulas/GET/api/v1/master-formulas/{masterFormulaId} |
+| `/master-formulas` | POST | `/api/v1/master-formulas/{masterFormulaId}/approvals` | `masterFormulaId` (path), recurso en el body (JSON) | 200, 400, 404, 409: Approve a master formula | https://doofplus-platform-aw.onrender.com/scalar/#tag/master-formulas/POST/api/v1/master-formulas/{masterFormulaId}/approvals |
+| `/material-lots` | GET | `/api/v1/material-lots` | — | 200: Get all lots | https://doofplus-platform-aw.onrender.com/scalar/#tag/material-lots/GET/api/v1/material-lots |
+| `/material-lots` | POST | `/api/v1/material-lots` | recurso en el body (JSON) | 201, 400, 409: Receive a lot | https://doofplus-platform-aw.onrender.com/scalar/#tag/material-lots/POST/api/v1/material-lots |
+| `/material-lots` | GET | `/api/v1/material-lots/{rawMaterialLotId}` | `rawMaterialLotId` (path) | 200, 404: Get a lot by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/material-lots/GET/api/v1/material-lots/{rawMaterialLotId} |
+| `/material-lots` | POST | `/api/v1/material-lots/{rawMaterialLotId}/allocations` | `rawMaterialLotId` (path), recurso en el body (JSON) | 200, 404, 409: Allocate a lot to a batch | https://doofplus-platform-aw.onrender.com/scalar/#tag/material-lots/POST/api/v1/material-lots/{rawMaterialLotId}/allocations |
+| `/material-lots` | POST | `/api/v1/material-lots/{rawMaterialLotId}/approvals` | `rawMaterialLotId` (path) | 200, 404, 409: Release a lot | https://doofplus-platform-aw.onrender.com/scalar/#tag/material-lots/POST/api/v1/material-lots/{rawMaterialLotId}/approvals |
+| `/material-lots` | POST | `/api/v1/material-lots/{rawMaterialLotId}/inspections` | `rawMaterialLotId` (path), recurso en el body (JSON) | 200, 400, 404, 409: Record the inspection of a lot | https://doofplus-platform-aw.onrender.com/scalar/#tag/material-lots/POST/api/v1/material-lots/{rawMaterialLotId}/inspections |
+| `/material-lots` | POST | `/api/v1/material-lots/{rawMaterialLotId}/rejections` | `rawMaterialLotId` (path) | 200, 404, 409: Reject a lot | https://doofplus-platform-aw.onrender.com/scalar/#tag/material-lots/POST/api/v1/material-lots/{rawMaterialLotId}/rejections |
+| `/organizations` | GET | `/api/v1/organizations` | `ruc` (query) | 200, 401: Get every organization, or the one registered with a RUC | https://doofplus-platform-aw.onrender.com/scalar/#tag/organizations/GET/api/v1/organizations |
+| `/organizations` | POST | `/api/v1/organizations` | recurso en el body (JSON) | 201, 400, 409: Register organization | https://doofplus-platform-aw.onrender.com/scalar/#tag/organizations/POST/api/v1/organizations |
+| `/organizations` | GET | `/api/v1/organizations/{organizationId}` | `organizationId` (path) | 200, 404: Get organization by id | https://doofplus-platform-aw.onrender.com/scalar/#tag/organizations/GET/api/v1/organizations/{organizationId} |
+| `/plans` | GET | `/api/v1/plans` | — | 200: Get all plans | https://doofplus-platform-aw.onrender.com/scalar/#tag/plans/GET/api/v1/plans |
+| `/plans` | POST | `/api/v1/plans` | recurso en el body (JSON) | 201, 400, 409: Create a plan | https://doofplus-platform-aw.onrender.com/scalar/#tag/plans/POST/api/v1/plans |
+| `/plans` | GET | `/api/v1/plans/{planId}` | `planId` (path) | 200, 404: Get a plan by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/plans/GET/api/v1/plans/{planId} |
+| `/production-batches` | GET | `/api/v1/production-batches` | `batchNumber` (query) | 200, 400: Get all production batches or filter by batch number | https://doofplus-platform-aw.onrender.com/scalar/#tag/production-batches/GET/api/v1/production-batches |
+| `/production-batches` | POST | `/api/v1/production-batches` | recurso en el body (JSON) | 201, 400, 409: Create a new production batch | https://doofplus-platform-aw.onrender.com/scalar/#tag/production-batches/POST/api/v1/production-batches |
+| `/production-batches` | GET | `/api/v1/production-batches/{id}` | `id` (path) | 200, 404: Get production batch by ID | https://doofplus-platform-aw.onrender.com/scalar/#tag/production-batches/GET/api/v1/production-batches/{id} |
+| `/production-batches` | POST | `/api/v1/production-batches/{id}/closures` | `id` (path), recurso en el body (JSON) | 200, 400, 404, 409: Close a production batch | https://doofplus-platform-aw.onrender.com/scalar/#tag/production-batches/POST/api/v1/production-batches/{id}/closures |
+| `/production-batches` | POST | `/api/v1/production-batches/{id}/distribution-releases` | `id` (path), recurso en el body (JSON) | 200, 404, 409: Release a production batch | https://doofplus-platform-aw.onrender.com/scalar/#tag/production-batches/POST/api/v1/production-batches/{id}/distribution-releases |
+| `/production-batches` | POST | `/api/v1/production-batches/{id}/executions` | `id` (path) | 200, 404, 409: Start a production batch | https://doofplus-platform-aw.onrender.com/scalar/#tag/production-batches/POST/api/v1/production-batches/{id}/executions |
+| `/production-batches` | POST | `/api/v1/production-batches/{id}/incidents` | `id` (path), recurso en el body (JSON) | 201, 400, 404: Register an incident in a production batch | https://doofplus-platform-aw.onrender.com/scalar/#tag/production-batches/POST/api/v1/production-batches/{id}/incidents |
+| `/production-batches` | PATCH | `/api/v1/production-batches/{id}/progress` | `id` (path), recurso en el body (JSON) | 200, 400, 404: Record the progress of a production batch | https://doofplus-platform-aw.onrender.com/scalar/#tag/production-batches/PATCH/api/v1/production-batches/{id}/progress |
+| `/production-batches` | POST | `/api/v1/production-batches/{id}/resumptions` | `id` (path) | 200, 404, 409: Resume a production batch | https://doofplus-platform-aw.onrender.com/scalar/#tag/production-batches/POST/api/v1/production-batches/{id}/resumptions |
+| `/production-orders` | GET | `/api/v1/production-orders` | — | 200: Get all production orders | https://doofplus-platform-aw.onrender.com/scalar/#tag/production-orders/GET/api/v1/production-orders |
+| `/production-orders` | POST | `/api/v1/production-orders` | recurso en el body (JSON) | 201, 400, 404, 409: Plan a production order | https://doofplus-platform-aw.onrender.com/scalar/#tag/production-orders/POST/api/v1/production-orders |
+| `/production-orders` | GET | `/api/v1/production-orders/{productionOrderId}` | `productionOrderId` (path) | 200, 404: Get a production order by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/production-orders/GET/api/v1/production-orders/{productionOrderId} |
+| `/production-orders` | PUT | `/api/v1/production-orders/{productionOrderId}/operations/{sequence}` | `productionOrderId` (path), `sequence` (path), recurso en el body (JSON) | 200, 400, 404: Record the progress of an operation | https://doofplus-platform-aw.onrender.com/scalar/#tag/production-orders/PUT/api/v1/production-orders/{productionOrderId}/operations/{sequence} |
+| `/production-orders` | POST | `/api/v1/production-orders/{productionOrderId}/rejections` | `productionOrderId` (path), recurso en el body (JSON) | 200, 400, 404, 409: Reject a production order | https://doofplus-platform-aw.onrender.com/scalar/#tag/production-orders/POST/api/v1/production-orders/{productionOrderId}/rejections |
+| `/production-orders` | PUT | `/api/v1/production-orders/{productionOrderId}/status` | `productionOrderId` (path), recurso en el body (JSON) | 200, 400, 404, 409: Change the status of a production order | https://doofplus-platform-aw.onrender.com/scalar/#tag/production-orders/PUT/api/v1/production-orders/{productionOrderId}/status |
+| `/products` | GET | `/api/v1/products` | — | 200: Get all products | https://doofplus-platform-aw.onrender.com/scalar/#tag/products/GET/api/v1/products |
+| `/products` | POST | `/api/v1/products` | recurso en el body (JSON) | 201, 400, 409: Register a product | https://doofplus-platform-aw.onrender.com/scalar/#tag/products/POST/api/v1/products |
+| `/products` | GET | `/api/v1/products/{productId}` | `productId` (path) | 200, 404: Get a product by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/products/GET/api/v1/products/{productId} |
+| `/products` | PUT | `/api/v1/products/{productId}` | `productId` (path), recurso en el body (JSON) | 200, 400, 404: Update a product | https://doofplus-platform-aw.onrender.com/scalar/#tag/products/PUT/api/v1/products/{productId} |
+| `/quality-documents` | GET | `/api/v1/quality-documents` | `code` (query) | 200: Get the quality documents | https://doofplus-platform-aw.onrender.com/scalar/#tag/quality-documents/GET/api/v1/quality-documents |
+| `/quality-documents` | POST | `/api/v1/quality-documents` | recurso en el body (JSON) | 201, 400: Create a quality document | https://doofplus-platform-aw.onrender.com/scalar/#tag/quality-documents/POST/api/v1/quality-documents |
+| `/quality-documents` | GET | `/api/v1/quality-documents/{qualityDocumentId}` | `qualityDocumentId` (path) | 200, 404: Get a quality document by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/quality-documents/GET/api/v1/quality-documents/{qualityDocumentId} |
+| `/quality-documents` | PUT | `/api/v1/quality-documents/{qualityDocumentId}` | `qualityDocumentId` (path), recurso en el body (JSON) | 200, 400, 404: Update a quality document | https://doofplus-platform-aw.onrender.com/scalar/#tag/quality-documents/PUT/api/v1/quality-documents/{qualityDocumentId} |
+| `/readings` | GET | `/api/v1/readings` | `sensorCode` (query), `batchCode` (query) | 200, 400: Get the readings | https://doofplus-platform-aw.onrender.com/scalar/#tag/readings/GET/api/v1/readings |
+| `/readings` | POST | `/api/v1/readings` | recurso en el body (JSON) | 201, 400, 404: Record a reading | https://doofplus-platform-aw.onrender.com/scalar/#tag/readings/POST/api/v1/readings |
+| `/readings` | GET | `/api/v1/readings/{readingId}` | `readingId` (path) | 200, 404: Get a reading by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/readings/GET/api/v1/readings/{readingId} |
+| `/regulatory-reports` | GET | `/api/v1/regulatory-reports` | — | 200: Get the regulatory reports | https://doofplus-platform-aw.onrender.com/scalar/#tag/regulatory-reports/GET/api/v1/regulatory-reports |
+| `/regulatory-reports` | POST | `/api/v1/regulatory-reports` | recurso en el body (JSON) | 201, 400, 409: Create a regulatory report | https://doofplus-platform-aw.onrender.com/scalar/#tag/regulatory-reports/POST/api/v1/regulatory-reports |
+| `/regulatory-reports` | GET | `/api/v1/regulatory-reports/{regulatoryReportId}` | `regulatoryReportId` (path) | 200, 404: Get a regulatory report by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/regulatory-reports/GET/api/v1/regulatory-reports/{regulatoryReportId} |
+| `/roles` | GET | `/api/v1/roles` | — | 200, 401: Get all roles | https://doofplus-platform-aw.onrender.com/scalar/#tag/roles/GET/api/v1/roles |
+| `/sensors` | GET | `/api/v1/sensors` | `equipmentCode` (query) | 200, 400: Get the sensors | https://doofplus-platform-aw.onrender.com/scalar/#tag/sensors/GET/api/v1/sensors |
+| `/sensors` | POST | `/api/v1/sensors` | recurso en el body (JSON) | 201, 400, 404, 409: Register a sensor | https://doofplus-platform-aw.onrender.com/scalar/#tag/sensors/POST/api/v1/sensors |
+| `/sensors` | GET | `/api/v1/sensors/{sensorId}` | `sensorId` (path) | 200, 404: Get a sensor by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/sensors/GET/api/v1/sensors/{sensorId} |
+| `/sensors` | PUT | `/api/v1/sensors/{sensorId}` | `sensorId` (path), recurso en el body (JSON) | 200, 400, 404: Update a sensor | https://doofplus-platform-aw.onrender.com/scalar/#tag/sensors/PUT/api/v1/sensors/{sensorId} |
+| `/subscriptions` | GET | `/api/v1/subscriptions` | `organizationId` (query) | 200, 400: Get the subscriptions of an organization | https://doofplus-platform-aw.onrender.com/scalar/#tag/subscriptions/GET/api/v1/subscriptions |
+| `/subscriptions` | POST | `/api/v1/subscriptions` | recurso en el body (JSON) | 201, 400, 404, 409: Create a subscription | https://doofplus-platform-aw.onrender.com/scalar/#tag/subscriptions/POST/api/v1/subscriptions |
+| `/subscriptions` | GET | `/api/v1/subscriptions/{subscriptionId}` | `subscriptionId` (path) | 200, 404: Get a subscription by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/subscriptions/GET/api/v1/subscriptions/{subscriptionId} |
+| `/subscriptions` | POST | `/api/v1/subscriptions/{subscriptionId}/activations` | `subscriptionId` (path) | 200, 404, 409: Activate a subscription | https://doofplus-platform-aw.onrender.com/scalar/#tag/subscriptions/POST/api/v1/subscriptions/{subscriptionId}/activations |
+| `/subscriptions` | POST | `/api/v1/subscriptions/{subscriptionId}/cancellations` | `subscriptionId` (path) | 200, 404, 409: Cancel a subscription | https://doofplus-platform-aw.onrender.com/scalar/#tag/subscriptions/POST/api/v1/subscriptions/{subscriptionId}/cancellations |
+| `/subscriptions` | POST | `/api/v1/subscriptions/{subscriptionId}/payments` | `subscriptionId` (path), recurso en el body (JSON) | 200, 400, 404, 409, 422, 503: Pay a subscription | https://doofplus-platform-aw.onrender.com/scalar/#tag/subscriptions/POST/api/v1/subscriptions/{subscriptionId}/payments |
+| `/subscriptions` | PUT | `/api/v1/subscriptions/{subscriptionId}/plan` | `subscriptionId` (path), recurso en el body (JSON) | 200, 400, 404, 409: Change the plan of a subscription | https://doofplus-platform-aw.onrender.com/scalar/#tag/subscriptions/PUT/api/v1/subscriptions/{subscriptionId}/plan |
+| `/subscriptions` | POST | `/api/v1/subscriptions/{subscriptionId}/renewals` | `subscriptionId` (path) | 200, 404, 409: Renew a subscription | https://doofplus-platform-aw.onrender.com/scalar/#tag/subscriptions/POST/api/v1/subscriptions/{subscriptionId}/renewals |
+| `/task-comments` | GET | `/api/v1/task-comments` | `recordCode` (query) | 200: Get the task comments | https://doofplus-platform-aw.onrender.com/scalar/#tag/task-comments/GET/api/v1/task-comments |
+| `/task-comments` | POST | `/api/v1/task-comments` | recurso en el body (JSON) | 201, 400: Create a task comment | https://doofplus-platform-aw.onrender.com/scalar/#tag/task-comments/POST/api/v1/task-comments |
+| `/task-comments` | GET | `/api/v1/task-comments/{taskCommentId}` | `taskCommentId` (path) | 200, 404: Get a task comment by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/task-comments/GET/api/v1/task-comments/{taskCommentId} |
+| `/telemetry` | POST | `/api/v1/telemetry` | `X-Api-Key` (header), recurso en el body (JSON) | 202, 400, 401, 404: Receive a reading from ThingsBoard | https://doofplus-platform-aw.onrender.com/scalar/#tag/telemetry/POST/api/v1/telemetry |
+| `/tokens` | POST | `/api/v1/tokens` | recurso en el body (JSON) | 200, 401: Create authentication token (sign-in) | https://doofplus-platform-aw.onrender.com/scalar/#tag/tokens/POST/api/v1/tokens |
+| `/traceability-gaps` | GET | `/api/v1/traceability-gaps` | `batchCode` (query) | 200: Get the traceability gaps | https://doofplus-platform-aw.onrender.com/scalar/#tag/traceability-gaps/GET/api/v1/traceability-gaps |
+| `/traceability-gaps` | POST | `/api/v1/traceability-gaps` | recurso en el body (JSON) | 201, 400: Create a traceability gap | https://doofplus-platform-aw.onrender.com/scalar/#tag/traceability-gaps/POST/api/v1/traceability-gaps |
+| `/traceability-gaps` | GET | `/api/v1/traceability-gaps/{traceabilityGapId}` | `traceabilityGapId` (path) | 200, 404: Get a traceability gap by its id | https://doofplus-platform-aw.onrender.com/scalar/#tag/traceability-gaps/GET/api/v1/traceability-gaps/{traceabilityGapId} |
+| `/user-profiles` | GET | `/api/v1/user-profiles` | `organizationId` (query) | 200: Get every user profile, or the ones of an organization | https://doofplus-platform-aw.onrender.com/scalar/#tag/user-profiles/GET/api/v1/user-profiles |
+| `/user-profiles` | POST | `/api/v1/user-profiles` | recurso en el body (JSON) | 201, 400, 404, 409: Create user profile | https://doofplus-platform-aw.onrender.com/scalar/#tag/user-profiles/POST/api/v1/user-profiles |
+| `/user-profiles` | GET | `/api/v1/user-profiles/{profileId}` | `profileId` (path) | 200, 404: Get user profile by id | https://doofplus-platform-aw.onrender.com/scalar/#tag/user-profiles/GET/api/v1/user-profiles/{profileId} |
+| `/user-profiles` | PUT | `/api/v1/user-profiles/{profileId}` | `profileId` (path), recurso en el body (JSON) | 200, 404: Update the notification preferences and the language of a user profile | https://doofplus-platform-aw.onrender.com/scalar/#tag/user-profiles/PUT/api/v1/user-profiles/{profileId} |
+| `/users` | GET | `/api/v1/users` | — | 200, 401, 403: Get all users | https://doofplus-platform-aw.onrender.com/scalar/#tag/users/GET/api/v1/users |
+| `/users` | POST | `/api/v1/users` | recurso en el body (JSON) | 201, 400, 403, 409: Create user (sign-up) | https://doofplus-platform-aw.onrender.com/scalar/#tag/users/POST/api/v1/users |
+| `/users` | GET | `/api/v1/users/{userId}` | `userId` (path) | 200, 401, 404: Get user by id | https://doofplus-platform-aw.onrender.com/scalar/#tag/users/GET/api/v1/users/{userId} |
+
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review
+
+En este Sprint se publicaron las siguientes versiones, siguiendo GitFlow:
+
+- **RESTful Web Services:** `hotfix/v1.1.1` (25/11/2026) se fusionó en `main` y en `develop`, con el tag `v1.1.1`: el sign-up deja de tomar el rol y la organización que envía el cliente. Al cierre del Sprint se publicó `release/v2.0.0` (29/11/2026), con el tag `v2.0.0`: rutas sin verbos, token JWT en todos los endpoints salvo los públicos, CORS restringido a los productos de la solución, secreto JWT obligatorio, OpenAPI con la versión del proyecto y `https`, fachada de Organizations, historial de calibraciones y mantenimientos, rechazo de órdenes de producción y 233 pruebas automatizadas. El API se publica como contenedor Docker en Render desde `main`, con la base de datos MySQL en Railway. URL: https://doofplus-platform-aw.onrender.com/scalar
+- **Web Application:** `release/v3.0.0` (29/11/2026) se fusionó en `main` y en `develop`, con el tag `v3.0.0`: usa las rutas en plural de los RESTful Web Services `v2.0.0`, ya no incluye la Fake API y permite rechazar una orden de producción. Después se publicó `hotfix/v3.0.1` (29/11/2026), con las cuentas de prueba de cada entorno en el README. Se publica en Firebase Hosting. URL: https://ingescompanycc-frontend.web.app
+- **Website:** `release/v4.0.0` (29/11/2026) se fusionó en `main` y en `develop`, con el tag `v4.0.0`: los reproductores About-the-Product y About-the-Team muestran los videos finales de la TB2. Se publica en GitHub Pages desde `main`. URL: https://ingescompanycc.github.io/doofplus-website/.
+
+#### 5.2.4.8. Team Collaboration Insights during Sprint
+
+Los cinco integrantes participaron en el Sprint. La siguiente tabla resume los commits de cada integrante en el Sprint (desde el 16/11/2026, sin contar los commits de merge) en `main` de la Web Application y de los RESTful Web Services.
+
+| Team Member | GitHub Username | Web Application | RESTful Web Services | Total |
+|---|---|:---:|:---:|:---:|
+| Angulo Ramírez, Marcelo Martín | Zock2005 | 0 | 18 | 18 |
+| Yarleque Ruiz, Cristina Marcela | Cris06luna | 3 | 12 | 15 |
+| Rojas Ambicho, Nestor Daniel | danRO-20 | 3 | 7 | 10 |
+| Zavaleta Gutierrez, Rodolfo Martin | gutierrezrodolfo360-bit | 0 | 9 | 9 |
+| Cobades Zamora, Yhoshua Hebert | YhoshuaCZ | 1 | 5 | 6 |
+
+- **Web Application:** https://github.com/IngesCompanyCC/doofplus-web-application/graphs/contributors y https://github.com/IngesCompanyCC/doofplus-web-application/network
+- **RESTful Web Services:** https://github.com/IngesCompanyCC/doofplus-platform/graphs/contributors y https://github.com/IngesCompanyCC/doofplus-platform/network
+
 ## 5.3. Validation Interviews
 
 ### 5.3.1. Diseño de Entrevistas
@@ -1578,7 +1945,7 @@ Las preguntas se organizaron de acuerdo con las responsabilidades y necesidades 
 
 1. ¿Cuál es su cargo actual, qué edad tiene y cuántos años de experiencia posee en el área de aseguramiento o control de calidad farmacéutica?
 2. ¿En qué distrito reside y cuáles son las principales responsabilidades que desempeña dentro de su organización?
-3. ¿Qué herramientas, dispositivos y sistemas digitales utiliza habitualmente para gestionar documentación, registros y procesos de calidad?
+3. ¿Qué dispositivo usa principalmente en el trabajo (laptop, PC, celular, tablet) y con qué sistema operativo? ¿Qué navegador usa? ¿Qué software usa para su trabajo (por ejemplo LIMS, SAP, Excel, un QMS) y por qué canales se comunica con su equipo (correo, Teams, WhatsApp)?
 4. ¿Qué tan familiarizado se encuentra con el uso de plataformas digitales para la gestión de calidad farmacéutica?
 
 **Expectativas del producto**
@@ -1599,6 +1966,7 @@ Las preguntas se organizaron de acuerdo con las responsabilidades y necesidades 
 
 13. En una escala del 1 al 10, ¿qué tan probable sería que recomendara DoofPlus a otros profesionales del área de aseguramiento y control de calidad? ¿Por qué?
 14. ¿Qué funcionalidades o mejoras considera necesarias antes de utilizar la plataforma en su organización?
+15. De acuerdo con lo que vio hoy, ¿con los valores de qué compañía o marca le gustaría identificarse? ¿Por qué?
 
 ### Preguntas para el Segmento: Jefe o Supervisor de Producción Farmacéutica
 
@@ -1606,7 +1974,7 @@ Las preguntas se organizaron de acuerdo con las responsabilidades y necesidades 
 
 1. ¿Cuál es su cargo actual, qué edad tiene y cuántos años de experiencia posee supervisando procesos de producción farmacéutica?
 2. ¿En qué distrito reside y cuáles son las principales responsabilidades que desempeña dentro de los procesos de fabricación?
-3. ¿Qué herramientas, dispositivos y sistemas digitales utiliza habitualmente para supervisar la fabricación y consultar información de los lotes?
+3. ¿Qué dispositivo usa principalmente en el trabajo (laptop, PC, celular, tablet) y con qué sistema operativo? ¿Qué navegador usa? ¿Qué software usa para su trabajo (por ejemplo LIMS, SAP, Excel, un QMS) y por qué canales se comunica con su equipo (correo, Teams, WhatsApp)?
 4. ¿Qué tan familiarizado se encuentra con el uso de plataformas digitales para el seguimiento y control de procesos productivos?
 
 **Expectativas del producto**
@@ -1627,51 +1995,142 @@ Las preguntas se organizaron de acuerdo con las responsabilidades y necesidades 
 
 13. En una escala del 1 al 10, ¿qué tan probable sería que recomendara DoofPlus a otros responsables de producción farmacéutica? ¿Por qué?
 14. ¿Qué funcionalidades o mejoras considera necesarias antes de utilizar la plataforma en su organización?
+15. De acuerdo con lo que vio hoy, ¿con los valores de qué compañía o marca le gustaría identificarse? ¿Por qué?
 
-### Actividades de evaluación del prototipo
+### Perfil de los entrevistados
 
-Además de las preguntas planteadas, se propone realizar una evaluación práctica para observar cómo los participantes interactúan con las funcionalidades de DoofPlus. Para ello, se combinará una demostración guiada de las principales características de la plataforma con un periodo de exploración libre, durante el cual cada entrevistado podrá navegar por las funcionalidades relacionadas con sus responsabilidades.
+Para que la validación represente a las User Personas de la sección 2.3.1, se entrevista de 3 a 5 personas por segmento que cumplan este perfil:
 
-Las actividades se diferenciarán según el segmento objetivo:
+| Segmento | User Persona | Perfil que debe cumplir el entrevistado |
+|---|---|---|
+| Especialista de Aseguramiento y Control de Calidad (QA/QC) | María México | Químico farmacéutico o profesional afín que trabaja (o trabajó) en aseguramiento o control de calidad de un laboratorio farmacéutico, y revisa documentación, desviaciones, CAPA o liberación de lotes. |
+| Jefe o Supervisor de Producción Farmacéutica | Alberto Valle Vega | Jefe, supervisor o coordinador de producción de un laboratorio farmacéutico (o de una planta con procesos regulados), con experiencia supervisando lotes, equipos y personal de planta. |
 
-**Especialista de Aseguramiento y Control de Calidad (QA/QC)**
+### Estructura de la sesión
 
-- Consultar el historial y los estados de un lote farmacéutico.
-- Localizar un procedimiento operativo estándar (SOP) y revisar su versión vigente.
-- Consultar el registro de una desviación y revisar el seguimiento de las acciones CAPA.
-- Revisar las evidencias y registros asociados a la trazabilidad de un lote.
+Cada sesión dura entre 20 y 30 minutos, se graba y sigue este orden:
 
-**Jefe o Supervisor de Producción Farmacéutica**
+1. **Propósito (2 min):** el entrevistador explica que se está validando DoofPlus, que se evalúa el producto y no a la persona, y pide permiso para grabar y para usar un fragmento como testimonio.
+2. **Perfil y contexto (3 a 5 min):** preguntas 1 a 4.
+3. **Expectativas (3 min):** preguntas 5 a 7.
+4. **Tareas en el Website y en la Web Application (10 a 15 min):** el entrevistador lee cada tarea y el usuario la realiza solo, pensando en voz alta. No se le indica dónde hacer clic; solo se le ayuda si queda bloqueado más de un minuto, y eso se anota como hallazgo.
+5. **Evaluación y cierre (5 min):** preguntas 8 a 15.
 
-- Consultar las órdenes de producción y la información de las fórmulas maestras.
-- Revisar el estado y el historial de un lote de producción.
-- Consultar la información relacionada con la recepción y asignación de materias primas.
-- Revisar los datos de monitoreo IoT y las incidencias asociadas a los equipos y procesos productivos.
+### Elementos que se validan
 
-Durante estas actividades se observará la facilidad con la que los participantes localizan la información, comprenden las opciones disponibles y completan las tareas propuestas. En la exploración libre también se registrarán las funcionalidades que generan mayor interés, las dificultades encontradas y las acciones que los usuarios realizan de manera espontánea.
+**Website (los dos segmentos):** https://ingescompanycc.github.io/doofplus-website/
+
+| Tarea | Qué se observa |
+|---|---|
+| W1. Entender qué es DoofPlus y para quién es, desde la página de inicio | Si la propuesta de valor se entiende en menos de un minuto |
+| W2. Encontrar la sección de su segmento y entrar a la Web Application desde su botón | Si el llamado a la acción por segmento es claro |
+| W3. Revisar los planes y las preguntas frecuentes | Si la información de planes responde sus dudas |
+
+**Web Application:** https://ingescompanycc-frontend.web.app. Los user flows son los de la sección 4.4.4.
+
+| Segmento | User flow (4.4.4) | Tarea que se le da al usuario |
+|---|---|---|
+| QA/QC | QA-1 · Ingresar a DoofPlus y acceder al entorno QA/QC | «Ingrese a DoofPlus con la cuenta de prueba y entre al entorno de Calidad.» |
+| QA/QC | QA-2 · Gestionar la documentación de calidad | «Busque el procedimiento (SOP) de un producto y revise su versión vigente.» |
+| QA/QC | QA-3 · Registrar una desviación y gestionar su CAPA | «Registre una desviación de un lote y revise las acciones CAPA de otra.» |
+| QA/QC | QA-6 · Revisar la trazabilidad de un lote y liberarlo | «Revise la trazabilidad completa de un lote y decida si lo libera.» |
+| Producción | PR-1 · Ingresar a DoofPlus y acceder al entorno de Producción | «Ingrese a DoofPlus con la cuenta de prueba y entre al entorno de Producción.» |
+| Producción | PR-2 · Gestionar la ejecución de un lote y consultar su historial | «Revise el estado y el historial de un lote en fabricación.» |
+| Producción | PR-3 · Monitorear equipos y condiciones ambientales | «Revise los equipos y las lecturas de los sensores de un lote, y si algún equipo tiene la calibración vencida.» |
+| Producción | PR-4 · Reportar una incidencia de producción | «Reporte una incidencia en un lote en curso.» |
+| Visitante | VI-1 · Enviar una consulta al equipo de DoofPlus | «Envíe una consulta desde el formulario Contact us.» (al final, con cualquier segmento) |
+
+Durante las tareas se anota, para cada una: si la completó, cuánto tardó, dónde dudó y qué comentó. Esos datos alimentan el registro (5.3.2) y la evaluación según heurísticas (5.3.3).
 
 ### 5.3.2. Registro de Entrevistas
 
-Primera sesión de validación del Sprint 3, con un usuario del segmento de producción. Las demás entrevistas de los dos segmentos se registran en la TB2.
+En el marco de la TB2 se realizaron seis sesiones de validación de las funcionalidades implementadas hasta el Sprint 4, con representantes de los dos segmentos objetivo, con la Web Application publicada en pantalla compartida.
+
+**Segmento: Especialista de Aseguramiento y Control de Calidad (QA/QC)**
+
+| Número | 1 |
+|---------|--------|
+| **Campo** | **Información** |
+| Nombre | Julia    |
+| Apellido | Collasos Zotelo |
+| Edad | 64  |
+| Distrito | San Miguel  |
+| Evidencia | ![Entrevista 1 - Segmento 1](../assets/img/chapter5/validation/entrevista-julia-zotelo.jpg) |
+| Link | https://shorturl.at/FKU1x|
+| Inicio | 00:00 min |
+| Duración | 04:59 min |
+| Resumen | Julia Collasos es química farmacéutica en el área de Aseguramiento de la Calidad. La entrevista la realizó Angulo Ramírez, Marcelo Martín el 26/11/2026 por videollamada, con la Web Application en pantalla compartida. Julia completó las tareas asignadas: en el flujo QA-2 navegó por el repositorio de documentos de calidad, revisó versiones y el flujo de aprobación con firma electrónica; en el flujo QA-3 revisó una desviación, realizó su evaluación de riesgo y revisó el seguimiento de las acciones CAPA asociadas. Julia consideró que la plataforma puede ser una buena opción para su área, pero señaló que debe mejorar en la presentación de información al momento de reportar o generar documentos —indicando con mayor claridad los límites y campos requeridos— y que los proveedores deberían quedar mejor diferenciados visualmente una vez registrados. |
+
+| Número | 2|
+|---------|--------|
+| **Campo** | **Información** |
+| Nombre | Mariana    |
+| Apellido | Morocho Pinedo |
+| Edad | 27  |
+| Distrito | Chorrillos  |
+| Evidencia | ![Entrevista 2 - Segmento 1](../assets/img/chapter5/validation/entrevista-mariana-pinedo.jpg) |
+| Link | https://shorturl.at/FKU1x|
+| Inicio | 05:00 min |
+| Duración | 04:59 min |
+| Resumen | Mariana Morocho, profesional del área de Calidad, participó en una entrevista realizada por Cobades Zamora, Yhoshua Hebert el 28/11/2026 por videollamada, con la aplicación DoofPlus compartida en pantalla. Mariana completó las tareas asignadas: en el flujo QA-1 ingresó a DoofPlus y accedió al entorno de QA/QC; en el flujo QA-2 buscó procedimientos y revisó versiones vigentes de documentación de calidad; en el flujo QA-3 revisó una desviación y el seguimiento de las acciones CAPA asociadas; y en el flujo QA-6 revisó la trazabilidad de un lote y realizó su liberación. Mariana consideró que la plataforma puede ser una buena opción para la gestión de calidad, pero señaló que algunos procesos podrían ser más intuitivos para usuarios nuevos. Indicó que la diferenciación entre ciertos elementos del resumen de calidad debería ser más clara y recomendó contar con tutoriales o guías paso a paso para facilitar la comprensión de funcionalidades complejas. |
+
+| Número | 3 |
+|---------|--------|
+| **Campo** | **Información** |
+| Nombre | Domingo Guillermo |
+| Apellido | Aguirre Rodríguez |
+| Edad | 29 |
+| Distrito | Chorrillos|
+| Evidencia | ![Entrevista 3 - Segmento 1](../assets/img/chapter5/validation/entrevista-guillermo-rodiguez.jpg) |
+| Link | https://shorturl.at/FKU1x|
+| Inicio | 10:00 min |
+| Duración | 04:58 min |
+| Resumen | Domingo Guillermo Aguirre Rodríguez, químico farmacéutico y analista de control de calidad en un laboratorio farmacéutico, participó en una entrevista realizada por Zavaleta Gutierrez, Rodolfo Martin el 28/11/2026 por videollamada, con la Web Application de DoofPlus compartida en pantalla. Domingo completó las tareas asignadas: en el flujo QA-1 ingresó a DoofPlus y accedió al entorno de QA/QC; en el flujo QA-2 gestionó la documentación de calidad revisando procedimientos y versiones vigentes; en el flujo QA-3 revisó una desviación y las acciones CAPA asociadas; y en el flujo QA-6 revisó la trazabilidad completa de un lote y el proceso de liberación mediante firma electrónica. Domingo consideró que la plataforma puede ser una buena opción para laboratorios farmacéuticos, destacando la centralización de la información de calidad, la mejora de la trazabilidad y la reducción de procesos manuales. Asimismo, sugirió incorporar notificaciones automáticas por correo para firmas urgentes y una funcionalidad para exportar el historial completo de un lote en un único archivo PDF. |
 
 **Segmento: Jefe o Supervisor de Producción Farmacéutica**
 
-| Numero | 1 |
+| Número | 1 |
+|---------|--------|
+| **Campo** | **Información** |
+| Nombre | Alberto  |
+| Apellido | Valle Vega |
+| Edad | 68 |
+| Distrito | Cercado de Arequipa  |
+| Evidencia | ![Entrevista 1 - Segmento 2](../assets/img/chapter5/validation/entrevista-alberto-vega.jpg) |
+| Link | https://shorturl.at/FKU1x|
+| Inicio | 14:58 min |
+| Duración | 04:59 min |
+| Resumen | Alberto Valle es químico farmacéutico con cerca de cuarenta años de experiencia en producción farmacéutica. La entrevista la realizó Angulo Ramírez, Marcelo Martín el 25/11/2026 por videollamada. Alberto visitó primero el Website de DoofPlus, donde exploró la propuesta de valor del producto, e inició sesión en el entorno de Producción de la Web Application (PR-1). A continuación ejecutó el flujo PR-2: consultó las órdenes de producción activas, revisó el catálogo de productos con sus fórmulas maestras y el historial de los lotes. Alberto destacó como punto positivo el chat integrado entre equipos, que facilita la comunicación sin salir de la plataforma; sin embargo, indicó que la sección de lotes carece de información clave para el seguimiento real del proceso productivo y que ese apartado debería ampliarse. |
+
+| Número | 2|
+|---------|--------|
+| **Campo** | **Información** |
+| Nombre | Mariela  |
+| Apellido | Alanya Mercado |
+| Edad | 35  |
+| Distrito | Cercado de Lima  |
+| Evidencia | ![Entrevista 2 - Segmento 2](../assets/img/chapter5/validation/entrevista-mariela-mercado.jpg) |
+| Link | https://shorturl.at/FKU1x|
+| Inicio | 19:58 min |
+| Duración | 04:59 min |
+| Resumen | Mariela Alanya es química farmacéutica y responsable del laboratorio de Control de Calidad del Centro Nacional de Productos Biológicos del Instituto Nacional de Salud. La entrevista la realizó Angulo Ramírez, Marcelo Martín el 26/11/2026 por videollamada, con la Web Application en pantalla compartida. Mariela ejecutó los flujos PR-2 y PR-3: en PR-2 consultó el inventario de materias primas y verificó su asignación a lotes de producción; en PR-3 revisó el resumen de monitoreo IoT e inspeccionó el estado de los equipos y sensores. Mariela valoró positivamente el chat integrado en la misma página y el formato general de presentación de datos; no obstante, señaló que la información necesita estar mejor agrupada cuando se ejecutan comandos dentro de la plataforma, para facilitar la lectura e interpretación de los resultados. |
+
+| Número | 3|
 |---------|--------|
 | **Campo** | **Información** |
 | Nombre | Jorge |
 | Apellido | Cruz |
 | Edad | 23 |
 | Distrito | Chorrillos |
-| Evidencia | ![Entrevista 1 - Segmento 2](../assets/img/chapter5/validation/entrevista-jorge-cruz.jpg) |
-| Link | Microsoft Stream: https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231h117_upc_edu_pe/IQDJAfIdWoNbSriTZiPR585zAY1BmbEPbGyUv3jFS-vgPYU<br>YouTube: https://youtu.be/inIPauYigW0 |
-| Inicio | 00:00 min |
-| Duración | 09:31 min |
-| Resumen | Jorge Cruz es supervisor de producción. La entrevista la realizó Zavaleta Gutierrez, Rodolfo Martin el 15/11/2026 por videollamada, con la Web Application publicada en pantalla compartida; las cámaras solo se ven al inicio del video. Se recorrió el entorno de Producción, entre otras pantallas la recepción de materias primas y el monitoreo IoT. Jorge consideró que DoofPlus es muy útil para su trabajo y que lo empezará a utilizar, pero sintió la interfaz saturada: cada pantalla muestra mucha información a la vez. |
+| Evidencia | ![Entrevista 3 - Segmento 2](../assets/img/chapter5/validation/entrevista-jorge-cruz.jpg) |
+| Link | https://shorturl.at/FKU1x|
+| Inicio | 24:58 min |
+| Duración | 04:59 min |
+| Resumen | Jorge Cruz es supervisor de producción. La entrevista la realizó Zavaleta Gutierrez, Rodolfo Martin el 15/11/2026 por videollamada, con la Web Application en pantalla compartida; las cámaras de los participantes solo son visibles al inicio del video. Jorge ejecutó los flujos PR-2 y PR-4: en PR-2 consultó las órdenes de producción, revisó el estado de los lotes activos y la recepción de materias primas; en PR-4 revisó las incidencias registradas en los equipos de producción. Jorge consideró que DoofPlus es muy útil para su trabajo diario y manifestó intención de adoptarlo; sin embargo, señaló que la interfaz le resultó saturada, ya que cada pantalla concentra demasiada información simultánea, lo que dificulta identificar rápidamente los datos relevantes. |
 
 ### 5.3.3. Evaluaciones según heurísticas
 
-Para el AV2 el equipo hizo una primera evaluación heurística sobre los productos publicados, con el formato del curso (Anexo D): una revisión interna del equipo y la primera entrevista de validación registrada en 5.3.2. Las demás sesiones de validación con usuarios de los dos segmentos se hacen en la TB2, y esta evaluación se actualizará con ellas.
+Para el AV2 el equipo hizo una primera evaluación heurística sobre los productos publicados, con el formato del curso (Anexo D): una revisión interna del equipo y la primera entrevista de validación. En la TB2 la evaluación se actualizó con todas las sesiones de validación de los dos segmentos registradas en 5.3.2: los problemas 5 a 14 salen de lo que los usuarios señalaron en ellas.
 
 **UX Heuristics & Principles Evaluation**
 **Usability – Inclusive Design – Information Architecture**
@@ -1683,7 +2142,7 @@ Para el AV2 el equipo hizo una primera evaluación heurística sobre los product
 | **SECCIÓN** | 8130 |
 | **PROFESORES** | Todos |
 | **AUDITOR** | IngesCompanyCC |
-| **CLIENTE(S)** | Evaluación interna del equipo y entrevista de validación con Jorge Cruz, supervisor de producción (15/11/2026) |
+| **CLIENTE(S)** | Evaluación interna del equipo y entrevistas de validación (5.3.2) con Julia Collasos Zotelo, especialista de Aseguramiento de la Calidad (26/11/2026); Mariana Morocho Pinedo, especialista de Aseguramiento de la Calidad (28/11/2026); Domingo Guillermo Aguirre Rodríguez, especialista de Aseguramiento de la Calidad (28/11/2026); Alberto Valle Vega, químico farmacéutico de producción (25/11/2026); Mariela Alanya Mercado, responsable del laboratorio de Control de Calidad (26/11/2026), y Jorge Cruz, supervisor de producción (15/11/2026) |
 
 **SITE o APP A EVALUAR:** DoofPlus: Website (https://ingescompanycc.github.io/doofplus-website/) y Web Application (https://ingescompanycc-frontend.web.app).
 
@@ -1695,13 +2154,15 @@ El alcance de esta evaluación incluye la revisión de la usabilidad de las sigu
 2. Pasar del Website a la Web Application.
 3. Elegir el entorno de trabajo (QA/QC, Producción o Administración).
 4. Iniciar sesión y corregir los datos del formulario.
+5. Consultar los documentos de calidad, las desviaciones y los planes CAPA (QA/QC).
+6. Consultar las órdenes de producción, los productos, las fórmulas maestras y los lotes (Producción).
+7. Revisar las materias primas, el resumen IoT y los equipos y sensores (QA/QC y Producción).
+8. Recibir materias primas y monitorear los equipos de la planta (Producción).
+9. Liberar un lote con firma electrónica.
 
-No están incluidas en esta versión de la evaluación las siguientes tareas, porque requieren una sesión con usuarios reales de cada rol:
+No están incluidas en esta versión de la evaluación las siguientes tareas, porque ninguna sesión de validación llegó a ejecutarlas:
 
-1. Liberar un lote con firma electrónica.
-2. Registrar una desviación y su plan CAPA.
-3. Registrar una orden y un lote de producción.
-4. Invitar a un usuario y gestionar la suscripción.
+1. Invitar a un usuario y gestionar la suscripción.
 
 **ESCALA DE SEVERIDAD:**
 
@@ -1720,6 +2181,16 @@ No están incluidas en esta versión de la evaluación las siguientes tareas, po
 | 2 | El Website y la Web Application se abren en inglés aunque el navegador esté en español | 2 | Inclusive Design: Considera la situación |
 | 3 | La documentación en Scalar indica el servidor con `http://` y la versión 1.0.0 | 2 | Usability: Consistencia y estándares |
 | 4 | Las pantallas del entorno de Producción se perciben saturadas de información | 2 | Usability: Estética y diseño minimalista |
+| 5 | El detalle del lote no muestra la información clave de su avance en producción | 2 | Information Architecture: Is it findable? |
+| 6 | Los datos que resultan de cada acción no están bien agrupados | 2 | Information Architecture: Is it usable? |
+| 7 | Al reportar o generar documentos no se especifican sus límites | 2 | Usability: Prevención de errores |
+| 8 | Los proveedores no quedan bien marcados después de registrarse | 2 | Usability: Visibilidad del estado del sistema |
+| 9 | La cola de prioridades y las decisiones no se diferencian claramente | 2 | Usability: Reconocimiento antes que recuerdo |
+| 10 | El proceso para registrar acciones preventivas no es intuitivo | 2 | Usability: Correspondencia entre el sistema y el mundo real |
+| 11 | El proceso de liberación de lotes requiere mayor orientación para usuarios nuevos | 2 | Usability: Ayuda y documentación |
+| 12 | No existe una guía rápida para comprender los flujos de calidad más complejos | 2 | Usability: Ayuda y documentación |
+| 13 | No existe un mecanismo de notificación para aprobaciones o firmas urgentes | 2 | Usability: Visibilidad del estado del sistema |
+| 14 | No es posible exportar fácilmente el historial completo de un lote | 2 | Usability: Flexibilidad y eficiencia de uso |
 
 **DESCRIPCIÓN DE PROBLEMAS:**
 
@@ -1750,27 +2221,119 @@ Problema: la especificación OpenAPI publicada (https://doofplus-platform-aw.onr
 
 Recomendación: declarar el servidor con `https://` (o tomar el esquema de la petición detrás del proxy de Render) y leer la versión del documento OpenAPI desde la versión del proyecto.
 
+Estado en la TB2: corregido en los RESTful Web Services. El documento OpenAPI toma la versión del proyecto y respeta las cabeceras del proxy de Render, así que declara el servidor con `https://`; se publica con el release del Sprint 4.
+
 **PROBLEMA #4: Las pantallas del entorno de Producción se perciben saturadas de información**
 
 Severidad: 2
 Heurística violada: Usability - Estética y diseño minimalista
 
-Problema: en la entrevista de validación (5.3.2), el supervisor de producción consideró útil la Web Application, pero sintió la interfaz saturada, con mucha información a la vez en cada pantalla.
+Problema: en la entrevista de validación (5.3.2), el supervisor de producción consideró útil la Web Application, pero sintió la interfaz saturada, con mucha información a la vez en cada pantalla. En la TB2, la especialista de Aseguramiento de la Calidad también pidió mejorar la forma en que se muestra la información.
 
-Recomendación: dejar en cada pantalla solo lo que el rol necesita para su tarea principal, agrupar el resto en secciones plegables o pestañas y validar el cambio con más usuarios del segmento en la TB2.
+Recomendación: dejar en cada pantalla solo lo que el rol necesita para su tarea principal y agrupar el resto en secciones plegables o pestañas.
 
-**Aspectos que cumplen las heurísticas:** cada entorno de la pantalla de inicio de sesión explica qué módulos tiene antes de elegirlo; el formulario marca cada campo obligatorio vacío con un mensaje claro («Enter a valid work email.», «Enter your password.»), permite mostrar la contraseña, explica antes de empezar que se pedirá un código de dos pasos y desactiva «Verify» hasta que el código tiene 6 dígitos; las dos aplicaciones tienen enlaces a los términos y la privacidad en el pie de página.
+**PROBLEMA #5: El detalle del lote no muestra la información clave de su avance en producción**
+
+Severidad: 2
+Heurística violada: Information Architecture - Is it findable?
+
+Problema: en su sesión (5.3.2), el químico farmacéutico de producción recorrió las órdenes, los productos y las fórmulas, y al ver los lotes señaló que falta información clave del desarrollo de cada lote.
+
+Recomendación: mostrar en el detalle del lote, en un solo lugar, la orden y la fórmula de origen, la operación en curso, el avance, los materiales consumidos y las incidencias, con la línea de tiempo de sus eventos.
+
+**PROBLEMA #6: Los datos que resultan de cada acción no están bien agrupados**
+
+Severidad: 2
+Heurística violada: Information Architecture - Is it usable?
+
+Problema: la responsable del laboratorio de Control de Calidad revisó las materias primas, el resumen IoT y los equipos y sensores (5.3.2). Valoró el formato de la información, pero indicó que, al ejecutar las acciones de la plataforma, los datos que resultan deberían estar mejor agrupados.
+
+Recomendación: mostrar los resultados de cada acción dentro del registro al que pertenecen (por ejemplo, las lecturas y alertas dentro del equipo y su sensor, o la inspección dentro del lote de materia prima) y agrupar las listas por ese registro.
+
+**PROBLEMA #7: Al reportar o generar documentos no se especifican sus límites**
+
+Severidad: 2
+Heurística violada: Usability - Prevención de errores
+
+Problema: la especialista de Aseguramiento de la Calidad recorrió los documentos, las desviaciones y los planes CAPA (5.3.2) y señaló que, al reportar o generar documentos, la aplicación no especifica sus límites.
+
+Recomendación: indicar en cada formulario de Quality, antes de enviarlo, qué campos son obligatorios, sus rangos o formatos permitidos y su largo máximo, y validar cada campo al completarlo.
+
+**PROBLEMA #8: Los proveedores no quedan bien marcados después de registrarse**
+
+Severidad: 2
+Heurística violada: Usability - Visibilidad del estado del sistema
+
+Problema: en la misma sesión, la especialista de Aseguramiento de la Calidad indicó que los proveedores deberían quedar mejor marcados después de registrarse.
+
+Recomendación: confirmar el registro con un mensaje y resaltar el proveedor nuevo en la lista (o abrir su detalle) justo después de guardarlo.
+
+**PROBLEMA #9: La cola de prioridades y las decisiones no se diferencian claramente**
+
+Severidad: 2
+Heurística violada: Usability - Reconocimiento antes que recuerdo
+
+Problema: durante la validación del entorno QA/QC, la especialista identificó dificultades para distinguir visualmente la cola de prioridades de las decisiones pendientes dentro del resumen de calidad. Ambos elementos presentan una apariencia similar, lo que obliga al usuario a revisar el contenido detalladamente para entender su propósito.
+
+Recomendación: diferenciar ambos elementos mediante etiquetas, iconografía, colores o encabezados específicos que permitan reconocer rápidamente si se trata de una prioridad operativa o de una decisión pendiente.
+
+**PROBLEMA #10: El proceso para registrar acciones preventivas no es intuitivo**
+
+Severidad: 2
+Heurística violada: Usability - Correspondencia entre el sistema y el mundo real
+
+Problema: al intentar registrar una acción preventiva dentro del flujo CAPA, la entrevistada esperaba encontrar un formulario estructurado. Sin embargo, el sistema presenta inicialmente un campo de entrada directa, generando incertidumbre sobre el procedimiento correcto para registrar la acción.
+
+Recomendación: mostrar un formulario guiado para la creación de acciones preventivas o incorporar indicaciones visuales que expliquen claramente los pasos necesarios para completar el registro.
+
+**PROBLEMA #11: El proceso de liberación de lotes requiere mayor orientación para usuarios nuevos**
+
+Severidad: 2
+Heurística violada: Usability - Ayuda y documentación
+
+Problema: durante la ejecución de la tarea de liberación de lotes (QA-6), los usuarios comprendieron el flujo, pero indicaron que el proceso incorpora múltiples validaciones, revisiones y pasos previos que pueden resultar complejos para personas que utilizan el sistema por primera vez.
+
+Recomendación: incorporar ayudas contextuales, mensajes explicativos y guías paso a paso durante el proceso de revisión y liberación de lotes para facilitar su ejecución y reducir la curva de aprendizaje.
+
+**PROBLEMA #12: No existe una guía rápida para comprender los flujos de calidad más complejos**
+
+Severidad: 2
+Heurística violada: Usability - Ayuda y documentación
+
+Problema: los entrevistados del segmento QA/QC valoraron las funcionalidades del sistema, pero señalaron que algunos procesos, especialmente los relacionados con desviaciones, CAPA y liberación de lotes, requieren un nivel de conocimiento previo que podría dificultar la adopción inicial de la plataforma.
+
+Recomendación: incorporar tutoriales interactivos, recorridos guiados o documentación contextual dentro de la aplicación que expliquen los principales flujos operativos y regulatorios del sistema.
+
+**PROBLEMA #13: No existe un mecanismo de notificación para aprobaciones o firmas urgentes**
+
+Severidad: 2
+Heurística violada: Usability - Visibilidad del estado del sistema
+
+Problema: durante la validación se identificó la necesidad de alertar oportunamente a los responsables cuando existen aprobaciones, firmas electrónicas o revisiones pendientes. Actualmente el sistema no comunica de forma proactiva estas actividades críticas.
+
+Recomendación: implementar notificaciones automáticas por correo electrónico y dentro de la aplicación para recordar tareas pendientes relacionadas con aprobaciones, firmas y procesos de calidad.
+
+**PROBLEMA #14: No es posible exportar fácilmente el historial completo de un lote**
+
+Severidad: 2
+Heurística violada: Usability - Flexibilidad y eficiencia de uso
+
+Problema: durante la revisión de la trazabilidad y liberación de lotes, el entrevistado indicó que sería útil disponer de un único documento consolidado con toda la información histórica del lote para auditorías, revisiones regulatorias y consultas posteriores.
+
+Recomendación: incorporar una función de exportación que permita generar un PDF único con la trazabilidad completa del lote, incluyendo registros de producción, desviaciones, CAPA, aprobaciones y firmas electrónicas correspondientes.
+
+**Aspectos que cumplen las heurísticas:** los usuarios de los dos segmentos valoraron el chat entre equipos en la misma página y el formato con que se presenta la información; cada entorno de la pantalla de inicio de sesión explica qué módulos tiene antes de elegirlo; el formulario marca cada campo obligatorio vacío con un mensaje claro («Enter a valid work email.», «Enter your password.»), permite mostrar la contraseña, explica antes de empezar que se pedirá un código de dos pasos y desactiva «Verify» hasta que el código tiene 6 dígitos; las dos aplicaciones tienen enlaces a los términos y la privacidad en el pie de página.
 
 ## 5.4. Video About-the-Product
 
-El video About-the-Product está dirigido a los visitantes del Website que quieren conocer el modelo de negocio de DoofPlus y a los usuarios de la Web Application de los laboratorios farmacéuticos. Resume el modelo de negocio de DoofPlus y las características principales del producto para los especialistas QA/QC y los supervisores de producción, y se reproduce en la sección del producto del Website.
+El video About-the-Product está dirigido a los visitantes del Website que quieren conocer el modelo de negocio de DoofPlus y a los usuarios de la Web Application de los laboratorios farmacéuticos. Resume el modelo de negocio de DoofPlus y las características principales del producto para los especialistas QA/QC y los supervisores de producción, y se reproduce en la sección del producto del Website. La versión final (`upc-pre-202620-1asi0730-8130-IngesCompanyCC-about-the-product-sprint-4`) incluye una opinión de cada segmento objetivo, de usuarios entrevistados en la validación (5.3.2): Julia Collasos Zotelo, especialista de QA/QC, y Alberto Valle Vega, supervisor de producción.
 
-**Duración:** 00:02:41
+**Duración:** 00:02:03
 
-![Video About-the-Product](../assets/img/chapter5/screenshots/about-the-product.png)
+[![Video About-the-Product](../assets/img/chapter5/screenshots/about-the-product-sprint-4.jpg)](https://youtu.be/pIhZN9ZCKF0)
 
-- **Microsoft Stream:** https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231h117_upc_edu_pe/IQD67i89t5nPQbnN8YPxIrulAX0VVWMwZsYa9bOdPo2Yu3o?e=3U79az
-- **YouTube:** https://youtu.be/m5nkEdCl6PY
+- **Microsoft Stream:** https://shorturl.at/uu8b6
+- **YouTube:** https://youtu.be/pIhZN9ZCKF0
 
 # Conclusiones
 
@@ -1778,14 +2341,25 @@ El video About-the-Product está dirigido a los visitantes del Website que quier
 
 ### Conclusiones
 
-1. **Sobre los Problem Statements:** En relación a los *Problem Statements* especificados, se concluye que la falta de digitalización y la trazabilidad manual generan un riesgo regulatorio crítico y pérdidas invisibles en los laboratorios farmacéuticos. DoofPlus aborda directamente este problema centralizando la documentación de calidad y los datos de producción en una única plataforma alineada a las normativas BPM/GMP.
-2. **Assumptions vs. Comportamiento Real:** Durante el proceso, el equipo estableció como *Assumption* que los especialistas de QA/QC y Supervisores de Producción tendrían una alta resistencia al cambio tecnológico. Sin embargo, en contraste con el comportamiento real observado durante las entrevistas y validaciones, los segmentos mostraron una alta disposición a adoptar la herramienta, siempre y cuando la experiencia de usuario (UX) reduzca los clics necesarios para liberar un lote.
-3. **Hypotheses Statements y Criterios de Éxito (Lean UX):** Respecto a nuestros *Hypotheses Statements*, se confirmó la hipótesis de que implementar firmas electrónicas y un *Audit Trail* automatizado reduce drásticamente el tiempo de revisión de lotes. Los resultados obtenidos de las validaciones de nuestros prototipos y *wireframes* superaron los criterios de éxito especificados en el proceso de Lean UX (logrando una aceptación del flujo de trabajo superior a la métrica esperada).
+1. **Sobre el Problem Statement:** El needfinding (2.2.3) respalda el problema planteado: los entrevistados gestionan su información con Excel (100% en Producción y 67% en QA/QC), Word, papel y WhatsApp (100% en ambos segmentos). En la validación (5.3.2), los seis entrevistados ejecutaron los flujos que se les asignaron —consulta de documentos, desviaciones, CAPA y liberación de lotes en QA/QC; órdenes, lotes, materias primas e IoT en Producción—, lo que respalda que la plataforma reúne en un solo lugar lo que hoy está disperso. El criterio de éxito del 80% de consultas resueltas en la plataforma solo puede medirse en los seis meses posteriores al lanzamiento, por lo que aún no se comprueba.
+2. **Assumptions frente al comportamiento real:** De usuario, se confirmó que QA/QC es usuario principal (Julia, Mariana y Domingo ejecutaron los flujos QA-2 y QA-3, y los tres consideraron que la plataforma puede ser una buena opción para su área) y que Producción valora la comunicación rápida con el área de calidad (Alberto y Mariela destacaron el chat integrado). Se confirmó parcialmente que Producción necesita una vista consolidada del lote: el entrevistado la usó, pero indicó que el detalle del lote carece de información clave. De negocio (precio de US$ 199 a 599, urgencia por DIGEMID, decisión de compra del jefe de QA, ThingsBoard), las sesiones no incluyeron preguntas para contrastarlos; solo Jorge manifestó intención de adoptar la plataforma.
+3. **Hypothesis Statements:** Ninguna hipótesis puede darse por confirmada con seis sesiones sin medición de tiempos ni de uso real.
+    - H1 (−50% de búsqueda): parcial. Julia, Mariana y Domingo recorrieron el repositorio de documentos y sus versiones vigentes, y Julia, el flujo de aprobación; no se midió el tiempo.
+    - H2 (−40% de liberación y trazabilidad): parcial. Los tres entrevistados de Producción consultaron lotes; uno señaló que su detalle es insuficiente (problema #5). En QA/QC, Mariana y Domingo revisaron la trazabilidad de un lote y su liberación con firma electrónica (QA-6), y pidieron más orientación para ese proceso (#11) y un PDF con el historial completo del lote (#14); no se midió el tiempo.
+    - H3 (90% de desviaciones cerradas con causa raíz y CAPA): parcial. Julia, Mariana y Domingo revisaron una desviación y el seguimiento de sus acciones CAPA; se pidió un formulario guiado para registrar acciones preventivas (#10); el cierre a tiempo no es medible aún.
+    - H4 (−80% del tiempo de auditoría): no comprobada; ninguna sesión generó paquetes de evidencia. Solo hay indicios: se pidió especificar los límites al reportar o generar documentos (#7) y exportar en un solo PDF el historial de un lote para las auditorías (#14).
+    - H5 (uso diario ≥ 70%): no medible aún; Jorge la consideró muy útil para su trabajo diario.
+    - H6 (cero errores de transcripción con IoT): no medible aún; Mariela y Jorge revisaron el resumen IoT, los equipos y las incidencias.
+    - H7 (−40% de espera en aprobaciones): no comprobada; el chat valorado mejora la comunicación, pero las solicitudes de aprobación no se probaron, y Domingo pidió avisos por correo para las firmas urgentes (#13).
+    - H8 (100% de auditorías sin observaciones críticas): no comprobable hasta contar con auditorías reales; solo se observó el flujo de aprobación con firma en QA-2.
+4. **Criterios de éxito (Lean UX) y heurísticas:** Los seis entrevistados ejecutaron los flujos asignados. En 5.3.3 se registraron catorce problemas: uno de severidad 3 (la primera petición al API puede tardar cerca de un minuto por el plan gratuito de Render), trece de severidad 2 y ninguno de severidad 4. El problema #3 (Scalar con `http://` y versión 1.0.0) ya se corrigió en la TB2. Los criterios numéricos del Problem Statement (80%, 50%, 80% y 10 laboratorios) corresponden a los seis meses posteriores al lanzamiento y no se midieron. La muestra de seis sesiones es pequeña, así que estos resultados son formativos.
+5. **Producto final:** Se entregó el Website (GitHub Pages) y la Web Application (Firebase Hosting), conectada a los RESTful Web Services desplegados en Render, con seis bounded contexts.
 
 ### Recomendaciones
 
-1. **Roadmap - Desarrollo Backend y Seguridad:** En relación al *Roadmap* de los productos digitales, se recomienda priorizar para el siguiente sprint o hito (AV2) la construcción de la arquitectura Backend y la base de datos relacional. Es imperativo consolidar el *Bounded Context* de IAM (Identity and Access Management) antes de avanzar, ya que el valor del sistema depende de las firmas electrónicas y la seguridad de los roles.
-2. **Roadmap - Integración de Telemetría (IoT):** Como siguiente paso en el alcance del modelo de negocio digital, se sugiere que el equipo investigue e integre simuladores de *WebSockets* o APIs en tiempo real. Esto permitirá validar técnicamente el módulo de monitoreo IoT (temperatura y humedad) establecido en el *Roadmap* sin necesidad de depender de hardware físico inmediato.
+1. **Roadmap · corto plazo:** Corregir el problema de severidad 3 (mostrar Conectando con DoofPlus y usar un plan que no suspenda el servicio) y los de severidad 2 (idioma según el navegador, saturación en Producción, detalle del lote, agrupación de resultados, límites en formularios, proveedores registrados, guías para usuarios nuevos, avisos de firmas urgentes y exportación del historial del lote).
+2. **Roadmap · mediano plazo:** Validar con usuarios las tareas que ninguna sesión ejecutó (invitar usuarios y gestionar la suscripción) y ampliar las sesiones QA/QC. Medir tiempos en esas pruebas para poder contrastar H1, H2, H4 y H7. Dado que WhatsApp es el canal de comunicación del 100% de los entrevistados, evaluar el envío de avisos por ese canal además del correo.
+3. **Modelo de negocio:** Contrastar con laboratorios reales el rango de precios (US$ 199 a 599) y quién decide la compra, y hacer pilotos con 2 o 3 laboratorios para medir los criterios de éxito de seis meses.
 
 ## Video About-The-Team
 
@@ -1795,11 +2369,11 @@ El video About-The-Team presenta una síntesis del proceso de trabajo desarrolla
 
 Además, el video incluye el testimonio ante cámara de cada participante, quien describe las actividades que realizó, el logro de los outcomes planteados y las competencias que desarrolló durante la experiencia. Estos testimonios aportan una mirada personal y complementan la visión global del trabajo en equipo, y muestran el aprendizaje alcanzado de forma individual y colectiva.
 
-**Duración total:** [00:10:04]
+**Duración total:** 00:11:36
 
 ### Cuadro de video representativo
 
-[![About-The-Team](https://img.youtube.com/vi/pE0AvoDX4XY/maxresdefault.jpg)](https://www.youtube.com/watch?v=pE0AvoDX4XY)
+[![About-The-Team](../assets/img/chapter5/screenshots/about-the-team-sprint-4.jpg)](https://youtu.be/HmIA9O-sa2c)
 
 *Cuadro representativo del video About-The-Team.*
 
@@ -1807,30 +2381,55 @@ Además, el video incluye el testimonio ante cámara de cada participante, quien
 
 | N.º | Sección / Secuencia                        | Tiempo de inicio (hh:mm:ss) | Descripción breve                                                                                                                                                                                                      |
 |:---:|--------------------------------------------|:---------------------------:|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1 | Introducción / Presentación del equipo     |          00:00:00           | Startup IngesCompanyCC, desarrolladora de Doofplus, empezamos escuchando a los usuarios, haciendo entrevistas, oyendo sus problemas, gracias a esto se pudo hacer el needfinding, para luego pasar a DDD               |
-| 2 | Proceso de trabajo del equipo (voz en off) |          00:00:21           | Una explicación del trabajo realizado a lo largo del curso, se menciona lo desarrollado en el sprint 1, sprint 2 y el sprint 3. Además, de mencionar brevemente de lo que desarrollará en el sprint 4                  |
-| 3 | Testimonio de Marcelo Angulo               |          00:05:13           | Trabajó en las entrevistas con los segmentos objetivos. Además, se encargó de la programación del bounded context Monitoring. <br> Para el outcome: trabajó comunicandose de forma clara tanto en oral como en escrito |
-| 4 | Testimonio de Yhoshua Cobades              |          00:06:11           | Trabajó en los aspectos de Domain Driven Design (Lenguaje Ubicuo), se encargó de los bounded context Quality y Manufacturing. <br> Para el outcome: expuso en el diseño del dominio                                    |
-| 5 | Testimonio de Daniel Rojas                    |          00:07:24           | Diseñó la arquitectura C4, diagramas c4, se encargó del bounded context Subscriptions. <br> Para el outcome: se encargó de explicar a sus compañeros sobre el código que implementaba.                                 |
-| 6 | Testimonio de Cristina Yarleque            |          00:07:14           | Lideró las especializaciones de los requisitos, se encargó del bounded context Organizations. <br> Para el outcome: contribuyó las metas y tareas de cada sprint.                                                      |
-| 7 | Testimonio de Rodolfo Zavaleta             |          00:09:11           | Presentó al equipo, trabajó en la arquitectura del código de la Web Application, se encargó del bounded context Manufacturing y Shared. <br> Para el outcome: expuso el proyecto a un público de negocio.              |
+| 1 | Introducción / Presentación del equipo     | 00:00:00 | Startup IngesCompanyCC, desarrolladora de Doofplus, empezamos escuchando a los usuarios, haciendo entrevistas, oyendo sus problemas, gracias a esto se pudo hacer el needfinding, para luego pasar a DDD               |
+| 2 | Proceso de trabajo del equipo (voz en off) | 00:00:20 | Narración del trabajo del equipo a lo largo del curso, centrada en lo desarrollado en el Sprint 4 y en las correcciones aplicadas después de la revisión del AV2. |
+| 3 | Testimonio de Marcelo Angulo               | 00:06:21 | Trabajó en las entrevistas con los segmentos objetivos. Además, se encargó de la programación del bounded context Monitoring. <br> Para el outcome: trabajó comunicandose de forma clara tanto en oral como en escrito |
+| 4 | Testimonio de Yhoshua Cobades              | 00:07:15 | Trabajó en los aspectos de Domain Driven Design (Lenguaje Ubicuo), se encargó de los bounded context Quality y Manufacturing. <br> Para el outcome: expuso en el diseño del dominio                                    |
+| 5 | Testimonio de Daniel Rojas                    | 00:08:00 | Diseñó la arquitectura C4, diagramas c4, se encargó del bounded context Subscriptions. <br> Para el outcome: se encargó de explicar a sus compañeros sobre el código que implementaba.                                 |
+| 6 | Testimonio de Cristina Yarleque            | 00:08:52 | Lideró las especializaciones de los requisitos, se encargó del bounded context Organizations. <br> Para el outcome: contribuyó las metas y tareas de cada sprint.                                                      |
+| 7 | Testimonio de Rodolfo Zavaleta             | 00:09:52 | Presentó al equipo, trabajó en la arquitectura del código de la Web Application, se encargó del bounded context Manufacturing y Shared. <br> Para el outcome: expuso el proyecto a un público de negocio.              |
+| 8 | Cierre | 00:11:24 | Imagen de despedida con el logo de DoofPlus y la URL del Website (ingescompanycc.github.io/doofplus-website). |
 
 ### Enlaces del video
 
 | Plataforma | URL                                                                                                                                                                                                                                                                                                                      | Uso |
 |------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----|
-| Microsoft Stream | https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f733_upc_edu_pe/IQBeNDq299hNSpRA02HN5jW1AbcEics4_MkcHq4V26kerIA?e=cSbY1Q&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D  | Versión publicada |
-| YouTube | https://www.youtube.com/watch?v=pE0AvoDX4XY                                                                                                                                                                                                                                                                              | Versión incrustada en el Landing Page |
+| Microsoft Stream | https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f397_upc_edu_pe/IQB_1iXV6UTVTosKrQUDUKAtATgXyXE7ipCN4pO-MqNxP8A?e=c1qzNF  | Versión publicada |
+| YouTube | https://youtu.be/HmIA9O-sa2c |
 
 
 # Bibliografía
+
+<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
+Adzic, G. (2012). <em>Impact mapping: Making a big impact with software products and projects</em>. Provoking Thoughts.
+</div>
+
+<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
+Agencia Andina. (2024, 8 de diciembre). <em>Sector farmacéutico proyecta un crecimiento de 4% para el 2025</em>. https://andina.pe/agencia/noticia-sector-farmaceutico-proyecta-un-crecimiento-4-para-2025-1010718.aspx
+</div>
+
+<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
+Brandolini, A. (2021). <em>Introducing EventStorming: An act of deliberate collective learning</em>. Leanpub. https://leanpub.com/introducing_eventstorming
+</div>
 
 <div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
 Brown, S. (2018). <em>Software Architecture for Developers: Visualise, document and explore your software architecture</em>. Leanpub.
 </div>
 
 <div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
+Brown, S. (s. f.). <em>The C4 model for visualising software architecture</em>. https://c4model.com/
+</div>
+
+<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
 Brown, T. (2009). <em>Change by design: How design thinking transforms organizations and inspires innovation</em>. HarperBusiness.
+</div>
+
+<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
+Conventional Commits. (s. f.). <em>Conventional Commits 1.0.0</em>. https://www.conventionalcommits.org/en/v1.0.0/
+</div>
+
+<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
+Driessen, V. (2010, 5 de enero). <em>A successful Git branching model</em>. https://nvie.com/posts/a-successful-git-branching-model/
 </div>
 
 <div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
@@ -1842,7 +2441,27 @@ Evans, E. (2004). <em>Domain-driven design: Tackling complexity in the heart of 
 </div>
 
 <div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
+Fielding, R. T. (2000). <em>Architectural styles and the design of network-based software architectures</em> [Tesis doctoral, University of California, Irvine]. https://ics.uci.edu/~fielding/pubs/dissertation/top.htm
+</div>
+
+<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
+Gestión. (2026, 29 de septiembre). <em>Buenas prácticas: solo 4 de cada 10 laboratorios inspeccionados lograron certificación</em>. https://gestion.pe/peru/buenas-practicas-de-manufactura-solo-4-de-cada-10-laboratorios-inspeccionados-lograron-certificacion-noticia/
+</div>
+
+<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
+Google. (s. f.). <em>Firebase Hosting documentation</em>. https://firebase.google.com/docs/hosting
+</div>
+
+<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
+Google. (s. f.). <em>Material Design 3</em>. https://m3.material.io/
+</div>
+
+<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
 Gothelf, J., & Seiden, J. (2021). <em>Lean UX: Designing great products with agile teams</em> (3rd ed.). O'Reilly Media.
+</div>
+
+<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
+Jones, M., Bradley, J., & Sakimura, N. (2015). <em>JSON Web Token (JWT)</em> (RFC 7519). Internet Engineering Task Force. https://doi.org/10.17487/RFC7519
 </div>
 
 <div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
@@ -1858,6 +2477,34 @@ MasterControl. (2024). <em>Quality Management System (QMS) Software for Life Sci
 </div>
 
 <div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
+Microsoft. (s. f.). <em>ASP.NET Core documentation</em>. https://learn.microsoft.com/en-us/aspnet/core/
+</div>
+
+<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
+Microsoft. (s. f.). <em>Entity Framework Core documentation</em>. https://learn.microsoft.com/en-us/ef/core/
+</div>
+
+<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
+Minero, T., & Kuger, L. (2024). The 7th ISPE Pharma 4.0™ survey: Digital transformation. <em>Pharmaceutical Engineering</em>. https://ispe.org/pharmaceutical-engineering/september-october-2024/7th-ispe-pharma-40tm-survey-digital
+</div>
+
+<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
+Nielsen, J. (2024, 30 de enero). <em>10 usability heuristics for user interface design</em>. Nielsen Norman Group. https://www.nngroup.com/articles/ten-usability-heuristics/
+</div>
+
+<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
+Niubiz. (s. f.). <em>Niubiz: soluciones de pago</em>. https://www.niubiz.com.pe/
+</div>
+
+<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
+OpenAPI Initiative. (2021). <em>OpenAPI Specification v3.1.0</em>. https://spec.openapis.org/oas/v3.1.0
+</div>
+
+<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
+Oracle. (s. f.). <em>MySQL 8.0 reference manual</em>. https://dev.mysql.com/doc/refman/8.0/en/
+</div>
+
+<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
 Organización Mundial de la Salud. (2014). Annex 2: WHO good manufacturing practices for pharmaceutical products: Main principles. En <em>WHO Expert Committee on Specifications for Pharmaceutical Preparations: Forty-eighth report</em> (WHO Technical Report Series, n.º 986). https://www.who.int/publications/m/item/trs986-annex2
 </div>
 
@@ -1870,11 +2517,39 @@ Patton, J. (2014). <em>User story mapping: Discover the whole story, build the r
 </div>
 
 <div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
+Pinia. (s. f.). <em>Pinia: The intuitive store for Vue.js</em>. https://pinia.vuejs.org/
+</div>
+
+<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
+Preston-Werner, T. (s. f.). <em>Semantic Versioning 2.0.0</em>. https://semver.org/
+</div>
+
+<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
+PrimeTek. (s. f.). <em>PrimeVue: The next-generation Vue UI component library</em>. https://primevue.org/
+</div>
+
+<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
+Railway. (s. f.). <em>Railway documentation</em>. https://docs.railway.com/
+</div>
+
+<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
+Render. (s. f.). <em>Render documentation</em>. https://render.com/docs
+</div>
+
+<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
 Ries, E. (2011). <em>The lean startup: How today's entrepreneurs use continuous innovation to create radically successful businesses</em>. Crown Business.
 </div>
 
 <div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
+Scalar. (s. f.). <em>Scalar API Reference for ASP.NET Core</em>. https://scalar.com/
+</div>
+
+<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
 Schwaber, K., & Sutherland, J. (2020). <em>The Scrum Guide</em>. Scrum.org.
+</div>
+
+<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
+ThingsBoard. (s. f.). <em>ThingsBoard documentation</em>. https://thingsboard.io/docs/
 </div>
 
 <div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
@@ -1894,12 +2569,25 @@ Veeva Systems. (2024). <em>Veeva Vault Quality: Modernizing Quality Management</
 </div>
 
 <div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
+Vernon, V. (2013). <em>Implementing Domain-Driven Design</em>. Addison-Wesley Professional.
+</div>
+
+<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
+Vue I18n. (s. f.). <em>Vue I18n: Internationalization plugin for Vue.js</em>. https://vue-i18n.intlify.dev/
+</div>
+
+<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
+Vue Router. (s. f.). <em>Vue Router: The official router for Vue.js</em>. https://router.vuejs.org/
+</div>
+
+<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
 Vue.js. (2024). <em>Vue.js: The Progressive JavaScript Framework</em>. https://vuejs.org/
 </div>
 
 <div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
-Vernon, V. (2013). <em>Implementing Domain-Driven Design</em>. Addison-Wesley Professional.
+World Wide Web Consortium. (2023). <em>Accessible Rich Internet Applications (WAI-ARIA) 1.2</em>. https://www.w3.org/TR/wai-aria-1.2/
 </div>
+
 # Anexos
 
 ## Anexo A. Videos de Exposiciones
@@ -1908,5 +2596,38 @@ En este anexo se incluyen los hipervínculos a los videos de exposición de cada
 
 | Entrega | Título del video | Enlace |
 |---|---|---|
-| TB1 (Sprints 1 y 2) | upc-pre-202620-1asi0730-8130-IngesCompanyCC-exposition-tb1 | https://youtu.be/IZhr9hEQGEw |
-| AV2 (Sprint 3) | upc-pre-202620-1asi0730-8130-IngesCompanyCC-exposition-av2 | https://upcedupe-my.sharepoint.com/:f:/g/personal/u20231h117_upc_edu_pe/IgAw6R_u3wAiQZk52crHELbWAeW4M-xmwp9n2g19W_2QKFs |
+| AV1 (Sprint 1) | upc-pre-202620-1asi0730-8130-IngesCompanyCC-expo-av1 | https://shorturl.at/03BUc (16:30) |
+| TB1 (Sprints 1 y 2) | upc-pre-202620-1asi0730-8130-IngesCompanyCC-expo-tb1 | https://shorturl.at/BltNr (21:11) |
+| AV2 (Sprint 3) | upc-pre-202620-1asi0730-8130-IngesCompanyCC-expo-av2 | https://shorturl.at/orqYI (17:32) |
+| TB2 (Sprint 4) | upc-pre-202620-1asi0730-8130-IngesCompanyCC-expo-tb2 |  () |
+
+---
+
+## Anexo B. Videos de evidencia
+
+En este anexo se reúnen los enlaces a los videos de evidencia que se presentan en las secciones del informe, con la nomenclatura del Anexo C del enunciado del trabajo final.
+
+| Video | Nombre según el enunciado | Sección | Enlace |
+|---|---|---|---|
+| Entrevistas de needfinding | upc-pre-202620-1asi0730-8130-IngesCompanyCC-needfinding-sprint-1 | [2.2.2. Registro de entrevistas](chapter2.md#222-registro-de-entrevistas) | https://shorturl.at/c0pBO |
+| Navegación del prototipo | upc-pre-202620-1asi0730-8130-IngesCompanyCC-prototypenavigation-sprint-3 | [4.5. Web Applications Prototyping](chapter4.md#45-web-applications-prototyping) | Microsoft Stream: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202321425_upc_edu_pe/IQB6KXl0Q3rpS73VQX4ZXL-IAdP6slQTYltOl3rXLg04FwE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=BPBEqj · YouTube: https://youtu.be/uWBS95rbGdk |
+| Navegación del producto (Sprint 2) | upc-pre-202620-1asi0730-8130-IngesCompanyCC-productnavigation-sprint-2 | [5.2.2.5. Execution Evidence for Sprint Review](#5225-execution-evidence-for-sprint-review) | https://shorturl.at/0Cnai |
+| Navegación del producto (Sprint 3) | upc-pre-202620-1asi0730-8130-IngesCompanyCC-productnavigation-sprint-3 | [5.2.3.5. Execution Evidence for Sprint Review](#5235-execution-evidence-for-sprint-review) | https://shorturl.at/ct3fQ (Website 0:00 - 5:00, Web Application 5:01 - 10:00, RESTful Web Services 10:01 - 14:58) |
+| Navegación del producto (Sprint 4) | upc-pre-202620-1asi0730-8130-IngesCompanyCC-productnavigation-sprint-4 | [5.2.4.5. Execution Evidence for Sprint Review](#5245-execution-evidence-for-sprint-review) | https://shorturl.at/L4ttL (Website 0:00 - 4:42, Web Application 4:43 - 22:10, RESTful Web Services 22:11 - 26:30) |
+| Entrevistas de validación (Sprint 3) | upc-pre-202620-1asi0730-8130-IngesCompanyCC-validation-sprint-3 | [5.3.2. Registro de Entrevistas](#532-registro-de-entrevistas) | Microsoft Stream: https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231h117_upc_edu_pe/IQDJAfIdWoNbSriTZiPR585zAY1BmbEPbGyUv3jFS-vgPYU · YouTube: https://youtu.be/inIPauYigW0 |
+| Entrevistas de validación (Sprint 4) | upc-pre-202620-1asi0730-8130-IngesCompanyCC-validation-sprint-4 | [5.3.2. Registro de Entrevistas](#532-registro-de-entrevistas) | https://shorturl.at/FKU1x|
+| About-the-Product | upc-pre-202620-1asi0730-8130-IngesCompanyCC-about-the-product-sprint-4 | [5.4. Video About-the-Product](#54-video-about-the-product) | Microsoft Stream: https://shorturl.at/uu8b6 · YouTube: https://youtu.be/pIhZN9ZCKF0 |
+| About-the-Team | upc-pre-202620-1asi0730-8130-IngesCompanyCC-about-the-team-sprint-4 | [Video About-The-Team](#video-about-the-team) | Microsoft Stream: https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f397_upc_edu_pe/IQB_1iXV6UTVTosKrQUDUKAtATgXyXE7ipCN4pO-MqNxP8A?e=c1qzNF · YouTube: https://youtu.be/HmIA9O-sa2c |
+
+---
+
+## Anexo C. Repositorios y productos desplegados
+
+En este anexo se reúnen los repositorios de la organización IngesCompanyCC en GitHub y las URL públicas de los productos de la solución.
+
+| Producto | Repositorio | URL pública |
+|---|---|---|
+| Project Report | https://github.com/IngesCompanyCC/doofplus-report | – |
+| Website (Landing Page) | https://github.com/IngesCompanyCC/doofplus-website | https://ingescompanycc.github.io/doofplus-website/ |
+| Web Application | https://github.com/IngesCompanyCC/doofplus-web-application | https://ingescompanycc-frontend.web.app |
+| RESTful Web Services | https://github.com/IngesCompanyCC/doofplus-platform | https://doofplus-platform-aw.onrender.com/scalar |
