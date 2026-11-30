@@ -17,6 +17,7 @@ input-files:
   - report/13-requirements-specification.md
   - report/14-product-design.md
   - report/15-product-implementation-validation-and-deployment.md
+  - report/16-conclusions.md
 
 output-file: build/upc-pre-202620-1asi0730-8130-IngesCompanyCC-report.pdf
 
