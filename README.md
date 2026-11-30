@@ -253,6 +253,7 @@ u20241f733 &nbsp; &nbsp; Zavaleta Gutierrez, Rodolfo Martin
 | 4.8.72  | 29/11/2026 | Zavaleta Gutierrez, Rodolfo Martin | Capítulo V: 5.4 y Anexo B con la versión final del video About-the-Product (`about-the-product-sprint-4`, 02:03), su captura y su enlace de YouTube. |
 | 4.8.73  | 29/11/2026 | Zavaleta Gutierrez, Rodolfo Martin | Capítulo V: 5.4 con el enlace de Microsoft Stream de la versión final del video About-the-Product y los testimonios de un usuario de cada segmento (Julia Collasos Zotelo y Alberto Valle Vega). |
 | 4.8.74  | 29/11/2026 | Zavaleta Gutierrez, Rodolfo Martin | Capítulo V y Anexo B: versión final del video About-the-Team (`about-the-team-sprint-4`, 00:11:36), con su cuadro representativo y su enlace de YouTube. |
+| 4.8.75  | 29/11/2026 | Zavaleta Gutierrez, Rodolfo Martin | Capítulo V: pauta de secuencias del video About-the-Team final con el tiempo de inicio de cada sección y el cierre con el logo y la URL del Website. |
 
 
 ---
