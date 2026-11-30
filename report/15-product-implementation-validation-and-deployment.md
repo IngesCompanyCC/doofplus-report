@@ -163,7 +163,7 @@ En el Sprint 1 se consideraron cuatro aspectos: la base del Website, la configur
 
 El objetivo de este Sprint fue construir la base del Website y dejar configurado el proyecto de la Web Application. Las tareas se registraron en el board del Sprint 1 en Jira Software.
 
-![Sprint 1 en Jira Software: actividades finalizadas y responsables](../assets/img/chapter5/evidencia/jira-sprint1.png)
+![Sprint 1 en Jira Software: actividades finalizadas y responsables](assets/img/chapter5/evidencia/jira-sprint1.png)
 
 **Enlace al board en Jira:** https://inges-company-cc.atlassian.net/jira/software/projects/UPC/boards/1
 
@@ -215,7 +215,7 @@ Durante el Sprint 1 se creó el repositorio del Website con su navegación, el h
 
 En este Sprint se logró la base del Website, bilingüe (inglés y español), con la barra de navegación, el hero con la propuesta de valor y la tarjeta de estado de lote. La siguiente captura muestra el Website al cierre del Sprint (commit `185d2c0`):
 
-![Website al cierre del Sprint 1](../assets/img/chapter5/screenshots/s1-full.png)
+![Website al cierre del Sprint 1](assets/img/chapter5/screenshots/s1-full.png)
 
 *Figura: Website al cierre del Sprint 1: navegación, hero y selector de idioma.*
 
@@ -278,7 +278,7 @@ En el Sprint 2 se consideraron ocho aspectos: el Website y, en la Web Applicatio
 
 El objetivo del Sprint fue completar el Website y entregar la primera versión de la Web Application. Las tareas se organizaron por User Story; las del Website incluyen la reimplementación de las secciones del Sprint 1 sobre el diseño del capítulo 4. Las tareas se registraron en el board del Sprint 2 en Jira Software.
 
-![Sprint 2 en Jira Software: 64 actividades finalizadas y responsables](../assets/img/chapter5/evidencia/jira-sprint2.png)
+![Sprint 2 en Jira Software: 64 actividades finalizadas y responsables](assets/img/chapter5/evidencia/jira-sprint2.png)
 
 **Enlace al board en Jira:** https://inges-company-cc.atlassian.net/jira/software/projects/UPC/boards/1
 
@@ -568,163 +568,163 @@ En este Sprint se completó el Website, publicada en GitHub Pages, y se implemen
 
 **Website:** https://ingescompanycc.github.io/doofplus-website/
 
-![Hero con la propuesta de valor (US01)](../assets/img/chapter5/sprint2/landing/01-home.png)
+![Hero con la propuesta de valor (US01)](assets/img/chapter5/sprint2/landing/01-home.png)
 
 *Figura: Hero con la propuesta de valor (US01).*
 
-![Acceso por segmento: Choose your workspace (US48)](../assets/img/chapter5/sprint2/landing/02-workspace.png)
+![Acceso por segmento: Choose your workspace (US48)](assets/img/chapter5/sprint2/landing/02-workspace.png)
 
 *Figura: Acceso por segmento: Choose your workspace (US48).*
 
-![Servicios (US02)](../assets/img/chapter5/sprint2/landing/03-services.png)
+![Servicios (US02)](assets/img/chapter5/sprint2/landing/03-services.png)
 
 *Figura: Servicios (US02).*
 
-![Características con acordeón y vista previa (US02)](../assets/img/chapter5/sprint2/landing/04-features.png)
+![Características con acordeón y vista previa (US02)](assets/img/chapter5/sprint2/landing/04-features.png)
 
 *Figura: Características con acordeón y vista previa (US02).*
 
-![Video About the Product (US49)](../assets/img/chapter5/sprint2/landing/05-product.png)
+![Video About the Product (US49)](assets/img/chapter5/sprint2/landing/05-product.png)
 
 *Figura: Video About the Product (US49).*
 
-![Beneficios](../assets/img/chapter5/sprint2/landing/06-benefits.png)
+![Beneficios](assets/img/chapter5/sprint2/landing/06-benefits.png)
 
 *Figura: Beneficios.*
 
-![Planes con toggle mensual/anual (US03)](../assets/img/chapter5/sprint2/landing/07-plans.png)
+![Planes con toggle mensual/anual (US03)](assets/img/chapter5/sprint2/landing/07-plans.png)
 
 *Figura: Planes con toggle mensual/anual (US03).*
 
-![About us: misión y visión (US45)](../assets/img/chapter5/sprint2/landing/08-about.png)
+![About us: misión y visión (US45)](assets/img/chapter5/sprint2/landing/08-about.png)
 
 *Figura: About us: misión y visión (US45).*
 
-![Our Team y video About the Team (US45, US49)](../assets/img/chapter5/sprint2/landing/09-team.png)
+![Our Team y video About the Team (US45, US49)](assets/img/chapter5/sprint2/landing/09-team.png)
 
 *Figura: Our Team y video About the Team (US45, US49).*
 
-![Testimonios](../assets/img/chapter5/sprint2/landing/10-testimonials.png)
+![Testimonios](assets/img/chapter5/sprint2/landing/10-testimonials.png)
 
 *Figura: Testimonios.*
 
-![Preguntas frecuentes (US05)](../assets/img/chapter5/sprint2/landing/11-faq.png)
+![Preguntas frecuentes (US05)](assets/img/chapter5/sprint2/landing/11-faq.png)
 
 *Figura: Preguntas frecuentes (US05).*
 
-![Llamada a la acción final y footer con datos de contacto y redes sociales](../assets/img/chapter5/sprint2/landing/12-contact.png)
+![Llamada a la acción final y footer con datos de contacto y redes sociales](assets/img/chapter5/sprint2/landing/12-contact.png)
 
 *Figura: Llamada a la acción final y footer con datos de contacto y redes sociales.*
 
-![Website en español (US46)](../assets/img/chapter5/sprint2/landing/13-home-es.png)
+![Website en español (US46)](assets/img/chapter5/sprint2/landing/13-home-es.png)
 
 *Figura: Website en español (US46).*
 
-![Términos de Servicio (US47)](../assets/img/chapter5/sprint2/landing/14-terms.png)
+![Términos de Servicio (US47)](assets/img/chapter5/sprint2/landing/14-terms.png)
 
 *Figura: Términos de Servicio (US47).*
 
-![Vista mobile](../assets/img/chapter5/sprint2/landing/15-mobile-home.png)
+![Vista mobile](assets/img/chapter5/sprint2/landing/15-mobile-home.png)
 
 *Figura: Vista mobile.*
 
-![Menú de navegación en mobile (US44)](../assets/img/chapter5/sprint2/landing/16-mobile-menu.png)
+![Menú de navegación en mobile (US44)](assets/img/chapter5/sprint2/landing/16-mobile-menu.png)
 
 *Figura: Menú de navegación en mobile (US44).*
 
 **Web Application:** https://ingescompanycc-frontend.web.app (cuentas de prueba por rol, QA/QC, Producción y Administración, en la sección *Demo access* del README del repositorio).
 
-![Elección de entorno (US06)](../assets/img/chapter5/sprint2/web-app/01-sign-in.png)
+![Elección de entorno (US06)](assets/img/chapter5/sprint2/web-app/01-sign-in.png)
 
 *Figura: Elección de entorno (US06).*
 
-![Verificación con código 2FA (US06)](../assets/img/chapter5/sprint2/web-app/02-two-factor.png)
+![Verificación con código 2FA (US06)](assets/img/chapter5/sprint2/web-app/02-two-factor.png)
 
 *Figura: Verificación con código 2FA (US06).*
 
-![QA/QC · Quality overview (US31)](../assets/img/chapter5/sprint2/web-app/03-qa-overview.png)
+![QA/QC · Quality overview (US31)](assets/img/chapter5/sprint2/web-app/03-qa-overview.png)
 
 *Figura: QA/QC · Quality overview (US31).*
 
-![QA/QC · Quality documents con versiones y aprobación (US09, US12, US13)](../assets/img/chapter5/sprint2/web-app/04-qa-documents.png)
+![QA/QC · Quality documents con versiones y aprobación (US09, US12, US13)](assets/img/chapter5/sprint2/web-app/04-qa-documents.png)
 
 *Figura: QA/QC · Quality documents con versiones y aprobación (US09, US12, US13).*
 
-![QA/QC · Deviation report y evaluación de riesgo (US18)](../assets/img/chapter5/sprint2/web-app/05-qa-deviations.png)
+![QA/QC · Deviation report y evaluación de riesgo (US18)](assets/img/chapter5/sprint2/web-app/05-qa-deviations.png)
 
 *Figura: QA/QC · Deviation report y evaluación de riesgo (US18).*
 
-![QA/QC · Plan CAPA (US19, US20, US21)](../assets/img/chapter5/sprint2/web-app/06-qa-capa.png)
+![QA/QC · Plan CAPA (US19, US20, US21)](assets/img/chapter5/sprint2/web-app/06-qa-capa.png)
 
 *Figura: QA/QC · Plan CAPA (US19, US20, US21).*
 
-![QA/QC · Liberación de lotes con firma electrónica (US54, US08)](../assets/img/chapter5/sprint2/web-app/07-qa-batch-release.png)
+![QA/QC · Liberación de lotes con firma electrónica (US54, US08)](assets/img/chapter5/sprint2/web-app/07-qa-batch-release.png)
 
 *Figura: QA/QC · Liberación de lotes con firma electrónica (US54, US08).*
 
-![QA/QC · Audit trail (US27)](../assets/img/chapter5/sprint2/web-app/08-qa-audit-trail.png)
+![QA/QC · Audit trail (US27)](assets/img/chapter5/sprint2/web-app/08-qa-audit-trail.png)
 
 *Figura: QA/QC · Audit trail (US27).*
 
-![Production · Production overview (US32)](../assets/img/chapter5/sprint2/web-app/09-production-overview.png)
+![Production · Production overview (US32)](assets/img/chapter5/sprint2/web-app/09-production-overview.png)
 
 *Figura: Production · Production overview (US32).*
 
-![Production · Órdenes de producción (US57)](../assets/img/chapter5/sprint2/web-app/10-production-orders.png)
+![Production · Órdenes de producción (US57)](assets/img/chapter5/sprint2/web-app/10-production-orders.png)
 
 *Figura: Production · Órdenes de producción (US57).*
 
-![Production · Lotes con filtros y lote seleccionado (US14, US15, US16)](../assets/img/chapter5/sprint2/web-app/11-production-batches.png)
+![Production · Lotes con filtros y lote seleccionado (US14, US15, US16)](assets/img/chapter5/sprint2/web-app/11-production-batches.png)
 
 *Figura: Production · Lotes con filtros y lote seleccionado (US14, US15, US16).*
 
-![Production · IoT overview con telemetría (US25, US26)](../assets/img/chapter5/sprint2/web-app/12-iot-overview.png)
+![Production · IoT overview con telemetría (US25, US26)](assets/img/chapter5/sprint2/web-app/12-iot-overview.png)
 
 *Figura: Production · IoT overview con telemetría (US25, US26).*
 
-![Production · Equipos y sensores IoT (US23, US37, US38)](../assets/img/chapter5/sprint2/web-app/13-equipment.png)
+![Production · Equipos y sensores IoT (US23, US37, US38)](assets/img/chapter5/sprint2/web-app/13-equipment.png)
 
 *Figura: Production · Equipos y sensores IoT (US23, US37, US38).*
 
-![Production · Incidentes (US56, US22)](../assets/img/chapter5/sprint2/web-app/14-incidents.png)
+![Production · Incidentes (US56, US22)](assets/img/chapter5/sprint2/web-app/14-incidents.png)
 
 *Figura: Production · Incidentes (US56, US22).*
 
-![Administration · Resumen de administración (US50)](../assets/img/chapter5/sprint2/web-app/15-admin-overview.png)
+![Administration · Resumen de administración (US50)](assets/img/chapter5/sprint2/web-app/15-admin-overview.png)
 
 *Figura: Administration · Resumen de administración (US50).*
 
-![Administration · Usuarios y perfiles (US07, US55)](../assets/img/chapter5/sprint2/web-app/16-admin-users.png)
+![Administration · Usuarios y perfiles (US07, US55)](assets/img/chapter5/sprint2/web-app/16-admin-users.png)
 
 *Figura: Administration · Usuarios y perfiles (US07, US55).*
 
-![Administration · Invitación de usuarios (US55)](../assets/img/chapter5/sprint2/web-app/21-admin-invite.png)
+![Administration · Invitación de usuarios (US55)](assets/img/chapter5/sprint2/web-app/21-admin-invite.png)
 
 *Figura: Administration · Invitación de usuarios (US55).*
 
-![Administration · Tareas y colaboración (US40, US41)](../assets/img/chapter5/sprint2/web-app/22-admin-tasks.png)
+![Administration · Tareas y colaboración (US40, US41)](assets/img/chapter5/sprint2/web-app/22-admin-tasks.png)
 
 *Figura: Administration · Tareas y colaboración (US40, US41).*
 
-![Administration · Suscripción y pagos (US51, US52, US53)](../assets/img/chapter5/sprint2/web-app/17-admin-subscription.png)
+![Administration · Suscripción y pagos (US51, US52, US53)](assets/img/chapter5/sprint2/web-app/17-admin-subscription.png)
 
 *Figura: Administration · Suscripción y pagos (US51, US52, US53).*
 
-![Administration · Suscripción y pagos en español](../assets/img/chapter5/sprint2/web-app/18-admin-subscription-es.png)
+![Administration · Suscripción y pagos en español](assets/img/chapter5/sprint2/web-app/18-admin-subscription-es.png)
 
 *Figura: Administration · Suscripción y pagos en español.*
 
-![Registro de la organización (US50)](../assets/img/chapter5/sprint2/web-app/19-register.png)
+![Registro de la organización (US50)](assets/img/chapter5/sprint2/web-app/19-register.png)
 
 *Figura: Registro de la organización (US50).*
 
-![Inicio de sesión en mobile](../assets/img/chapter5/sprint2/web-app/20-mobile-sign-in.png)
+![Inicio de sesión en mobile](assets/img/chapter5/sprint2/web-app/20-mobile-sign-in.png)
 
 *Figura: Inicio de sesión en mobile.*
 
 Video de navegación del producto: upc-pre-202620-1asi0730-8130-IngesCompanyCC-productnavigation-sprint-2 (duración: 11:30), ver en Microsoft Stream: https://shorturl.at/0Cnai. Muestra la navegación del Website y de la Web Application implementados en el Sprint 2.
 
-[![Video de navegación del producto del Sprint 2](../assets/img/chapter5/sprint2/product-navigation-sprint-2.jpg)](https://shorturl.at/0Cnai)
+[![Video de navegación del producto del Sprint 2](assets/img/chapter5/sprint2/product-navigation-sprint-2.jpg)](https://shorturl.at/0Cnai)
 
 *Figura: Cuadro del video de navegación del producto del Sprint 2 (Website).*
 
@@ -815,15 +815,15 @@ En este Sprint se prepararon y publicaron las versiones estables de ambos produc
 - **Website:** la rama `release/v1.0.2` se fusionó en `main` con el tag `v1.0.2`. El Website se publica en GitHub Pages desde `main` en https://ingescompanycc.github.io/doofplus-website/.
 - **Web Application:** la rama `release/v1.0.2` se fusionó en `main` con el tag `v1.0.2`. El repositorio incluye `firebase.json`, que configura Firebase Hosting como Single Page Application, y el script `npm run server:prod`, que publica la Fake API en un Web Service de Render. La Web Application está publicada en Firebase Hosting en https://ingescompanycc-frontend.web.app y la Fake API en Render en https://ingescompanycc-api.onrender.com/api/v1.
 
-![Tag v1.0.2 del Website](../assets/img/chapter5/sprint2/github/release-landing-v1.0.2.png)
+![Tag v1.0.2 del Website](assets/img/chapter5/sprint2/github/release-landing-v1.0.2.png)
 
 *Figura: Tag v1.0.2 del repositorio del Website.*
 
-![Tag v1.0.2 de la Web Application](../assets/img/chapter5/sprint2/github/release-frontend-v1.0.2.png)
+![Tag v1.0.2 de la Web Application](assets/img/chapter5/sprint2/github/release-frontend-v1.0.2.png)
 
 *Figura: Tag v1.0.2 del repositorio de la Web Application.*
 
-![Website publicado](../assets/img/chapter5/evidencia/pages.png)
+![Website publicado](assets/img/chapter5/evidencia/pages.png)
 
 *Figura: Website publicado en GitHub Pages.*
 
@@ -839,19 +839,19 @@ Los cinco integrantes participaron en el Sprint: en el Website, en la Web Applic
 | Angulo Ramírez, Marcelo Martín | Zock2005 | 17 | 3 | 20 |
 | Yarleque Ruiz, Cristina Marcela | Cris06luna | 0 | 6 | 6 |
 
-![Contributors del Website](../assets/img/chapter5/sprint2/github/insights-landing-contributors.png)
+![Contributors del Website](assets/img/chapter5/sprint2/github/insights-landing-contributors.png)
 
 *Figura: Contributors del repositorio del Website.*
 
-![Contributors de la Web Application](../assets/img/chapter5/sprint2/github/insights-frontend-contributors.png)
+![Contributors de la Web Application](assets/img/chapter5/sprint2/github/insights-frontend-contributors.png)
 
 *Figura: Contributors del repositorio de la Web Application.*
 
-![Network del Website](../assets/img/chapter5/sprint2/github/insights-landing-network.png)
+![Network del Website](assets/img/chapter5/sprint2/github/insights-landing-network.png)
 
 *Figura: Network graph del repositorio del Website.*
 
-![Network de la Web Application](../assets/img/chapter5/sprint2/github/insights-frontend-network.png)
+![Network de la Web Application](assets/img/chapter5/sprint2/github/insights-frontend-network.png)
 
 *Figura: Network graph del repositorio de la Web Application.*
 
@@ -894,7 +894,7 @@ En el Sprint 3 se consideraron el Website y la Web Application y, en los RESTful
 
 El objetivo del Sprint fue entregar la primera versión desplegada de los RESTful Web Services. El Sprint Backlog 3 junta tres bloques: las mejoras del Website y de la Web Application hechas desde el 18/10 (T184 a T198), las tareas de los Web Services por Technical Story (T137 a T165) y la autenticación con JWT (TS02, T199 a T201). Una tarea está en *Done* solo cuando su rama se unió a `develop`; lo que no se termine pasa al Sprint 4. Al cierre del Sprint hay 42 tareas en *Done*, 2 en *In-Process* y 3 en *To-do*, con 177 horas estimadas en total.
 
-![Sprint 3 en Jira Software: 20 actividades, 16 finalizadas y 4 en curso, con sus responsables](../assets/img/chapter5/evidencia/jira-sprint3.png)
+![Sprint 3 en Jira Software: 20 actividades, 16 finalizadas y 4 en curso, con sus responsables](assets/img/chapter5/evidencia/jira-sprint3.png)
 
 **Enlace al board en Jira:** https://inges-company-cc.atlassian.net/jira/software/projects/UPC/boards/1
 
@@ -1398,7 +1398,7 @@ Video de navegación del producto: upc-pre-202620-1asi0730-8130-IngesCompanyCC-p
 - **Web Application:** 5:01 - 10:00.
 - **RESTful Web Services (Scalar):** 10:01 - 14:58.
 
-[![Video de navegación del producto del Sprint 3](../assets/img/chapter5/sprint3/product-navigation-sprint-3.jpg)](https://shorturl.at/ct3fQ)
+[![Video de navegación del producto del Sprint 3](assets/img/chapter5/sprint3/product-navigation-sprint-3.jpg)](https://shorturl.at/ct3fQ)
 
 *Figura: Cuadro del video de navegación del producto del Sprint 3 (minuto 7:30, documentos de calidad en la Web Application conectada al API).*
 
@@ -1744,11 +1744,11 @@ En este Sprint la Web Application trabaja solo con los RESTful Web Services: se 
 
 Las siguientes capturas muestran las vistas principales que se implementaron en este Sprint:
 
-![Rechazo de una orden de producción planificada con su motivo](../assets/img/chapter5/sprint4/production-order-rejection.png)
+![Rechazo de una orden de producción planificada con su motivo](assets/img/chapter5/sprint4/production-order-rejection.png)
 
 *Figura: Rechazo de una orden de producción planificada en la Web Application: el jefe de producción escribe el motivo antes de confirmar (US57).*
 
-![Inventario de equipos con el estado de su calibración](../assets/img/chapter5/sprint4/equipment-calibration-not-fit.png)
+![Inventario de equipos con el estado de su calibración](assets/img/chapter5/sprint4/equipment-calibration-not-fit.png)
 
 *Figura: Inventario de equipos en la Web Application: los equipos con la calibración vencida quedan como no aptos y no pueden asociarse a un lote.*
 
@@ -1758,7 +1758,7 @@ Video de navegación del producto: upc-pre-202620-1asi0730-8130-IngesCompanyCC-p
 - **Web Application:** 4:43 - 22:10.
 - **RESTful Web Services (Scalar):** 22:11 - 26:30.
 
-[![Video de navegación del producto del Sprint 4](../assets/img/chapter5/sprint4/product-navigation-sprint-4.jpg)](https://shorturl.at/L4ttL)
+[![Video de navegación del producto del Sprint 4](assets/img/chapter5/sprint4/product-navigation-sprint-4.jpg)](https://shorturl.at/L4ttL)
 
 *Figura: Cuadro del video de navegación del producto del Sprint 4 (minuto 18:50, creación de un lote de demostración en la Web Application).*
 
@@ -2055,7 +2055,7 @@ En el marco de la TB2 se realizaron seis sesiones de validación de las funciona
 | Apellido | Collasos Zotelo |
 | Edad | 64  |
 | Distrito | San Miguel  |
-| Evidencia | ![Entrevista 1 - Segmento 1](../assets/img/chapter5/validation/entrevista-julia-zotelo.jpg) |
+| Evidencia | ![Entrevista 1 - Segmento 1](assets/img/chapter5/validation/entrevista-julia-zotelo.jpg) |
 | Link | https://shorturl.at/FKU1x|
 | Inicio | 00:00 min |
 | Duración | 04:59 min |
@@ -2068,7 +2068,7 @@ En el marco de la TB2 se realizaron seis sesiones de validación de las funciona
 | Apellido | Morocho Pinedo |
 | Edad | 27  |
 | Distrito | Chorrillos  |
-| Evidencia | ![Entrevista 2 - Segmento 1](../assets/img/chapter5/validation/entrevista-mariana-pinedo.jpg) |
+| Evidencia | ![Entrevista 2 - Segmento 1](assets/img/chapter5/validation/entrevista-mariana-pinedo.jpg) |
 | Link | https://shorturl.at/FKU1x|
 | Inicio | 05:00 min |
 | Duración | 04:59 min |
@@ -2081,7 +2081,7 @@ En el marco de la TB2 se realizaron seis sesiones de validación de las funciona
 | Apellido | Aguirre Rodríguez |
 | Edad | 29 |
 | Distrito | Chorrillos|
-| Evidencia | ![Entrevista 3 - Segmento 1](../assets/img/chapter5/validation/entrevista-guillermo-rodiguez.jpg) |
+| Evidencia | ![Entrevista 3 - Segmento 1](assets/img/chapter5/validation/entrevista-guillermo-rodiguez.jpg) |
 | Link | https://shorturl.at/FKU1x|
 | Inicio | 10:00 min |
 | Duración | 04:58 min |
@@ -2096,7 +2096,7 @@ En el marco de la TB2 se realizaron seis sesiones de validación de las funciona
 | Apellido | Valle Vega |
 | Edad | 68 |
 | Distrito | Cercado de Arequipa  |
-| Evidencia | ![Entrevista 1 - Segmento 2](../assets/img/chapter5/validation/entrevista-alberto-vega.jpg) |
+| Evidencia | ![Entrevista 1 - Segmento 2](assets/img/chapter5/validation/entrevista-alberto-vega.jpg) |
 | Link | https://shorturl.at/FKU1x|
 | Inicio | 14:58 min |
 | Duración | 04:59 min |
@@ -2109,7 +2109,7 @@ En el marco de la TB2 se realizaron seis sesiones de validación de las funciona
 | Apellido | Alanya Mercado |
 | Edad | 35  |
 | Distrito | Cercado de Lima  |
-| Evidencia | ![Entrevista 2 - Segmento 2](../assets/img/chapter5/validation/entrevista-mariela-mercado.jpg) |
+| Evidencia | ![Entrevista 2 - Segmento 2](assets/img/chapter5/validation/entrevista-mariela-mercado.jpg) |
 | Link | https://shorturl.at/FKU1x|
 | Inicio | 19:58 min |
 | Duración | 04:59 min |
@@ -2122,7 +2122,7 @@ En el marco de la TB2 se realizaron seis sesiones de validación de las funciona
 | Apellido | Cruz |
 | Edad | 23 |
 | Distrito | Chorrillos |
-| Evidencia | ![Entrevista 3 - Segmento 2](../assets/img/chapter5/validation/entrevista-jorge-cruz.jpg) |
+| Evidencia | ![Entrevista 3 - Segmento 2](assets/img/chapter5/validation/entrevista-jorge-cruz.jpg) |
 | Link | https://shorturl.at/FKU1x|
 | Inicio | 24:58 min |
 | Duración | 04:59 min |
@@ -2330,305 +2330,7 @@ El video About-the-Product está dirigido a los visitantes del Website que quier
 
 **Duración:** 00:02:03
 
-[![Video About-the-Product](../assets/img/chapter5/screenshots/about-the-product-sprint-4.jpg)](https://youtu.be/pIhZN9ZCKF0)
+[![Video About-the-Product](assets/img/chapter5/screenshots/about-the-product-sprint-4.jpg)](https://youtu.be/pIhZN9ZCKF0)
 
 - **Microsoft Stream:** https://shorturl.at/uu8b6
 - **YouTube:** https://youtu.be/pIhZN9ZCKF0
-
-# Conclusiones
-
-## Conclusiones y recomendaciones
-
-### Conclusiones
-
-1. **Sobre el Problem Statement:** El needfinding (2.2.3) respalda el problema planteado: los entrevistados gestionan su información con Excel (100% en Producción y 67% en QA/QC), Word, papel y WhatsApp (100% en ambos segmentos). En la validación (5.3.2), los seis entrevistados ejecutaron los flujos que se les asignaron —consulta de documentos, desviaciones, CAPA y liberación de lotes en QA/QC; órdenes, lotes, materias primas e IoT en Producción—, lo que respalda que la plataforma reúne en un solo lugar lo que hoy está disperso. El criterio de éxito del 80% de consultas resueltas en la plataforma solo puede medirse en los seis meses posteriores al lanzamiento, por lo que aún no se comprueba.
-2. **Assumptions frente al comportamiento real:** De usuario, se confirmó que QA/QC es usuario principal (Julia, Mariana y Domingo ejecutaron los flujos QA-2 y QA-3, y los tres consideraron que la plataforma puede ser una buena opción para su área) y que Producción valora la comunicación rápida con el área de calidad (Alberto y Mariela destacaron el chat integrado). Se confirmó parcialmente que Producción necesita una vista consolidada del lote: el entrevistado la usó, pero indicó que el detalle del lote carece de información clave. De negocio (precio de US$ 199 a 599, urgencia por DIGEMID, decisión de compra del jefe de QA, ThingsBoard), las sesiones no incluyeron preguntas para contrastarlos; solo Jorge manifestó intención de adoptar la plataforma.
-3. **Hypothesis Statements:** Ninguna hipótesis puede darse por confirmada con seis sesiones sin medición de tiempos ni de uso real.
-    - H1 (−50% de búsqueda): parcial. Julia, Mariana y Domingo recorrieron el repositorio de documentos y sus versiones vigentes, y Julia, el flujo de aprobación; no se midió el tiempo.
-    - H2 (−40% de liberación y trazabilidad): parcial. Los tres entrevistados de Producción consultaron lotes; uno señaló que su detalle es insuficiente (problema #5). En QA/QC, Mariana y Domingo revisaron la trazabilidad de un lote y su liberación con firma electrónica (QA-6), y pidieron más orientación para ese proceso (#11) y un PDF con el historial completo del lote (#14); no se midió el tiempo.
-    - H3 (90% de desviaciones cerradas con causa raíz y CAPA): parcial. Julia, Mariana y Domingo revisaron una desviación y el seguimiento de sus acciones CAPA; se pidió un formulario guiado para registrar acciones preventivas (#10); el cierre a tiempo no es medible aún.
-    - H4 (−80% del tiempo de auditoría): no comprobada; ninguna sesión generó paquetes de evidencia. Solo hay indicios: se pidió especificar los límites al reportar o generar documentos (#7) y exportar en un solo PDF el historial de un lote para las auditorías (#14).
-    - H5 (uso diario ≥ 70%): no medible aún; Jorge la consideró muy útil para su trabajo diario.
-    - H6 (cero errores de transcripción con IoT): no medible aún; Mariela y Jorge revisaron el resumen IoT, los equipos y las incidencias.
-    - H7 (−40% de espera en aprobaciones): no comprobada; el chat valorado mejora la comunicación, pero las solicitudes de aprobación no se probaron, y Domingo pidió avisos por correo para las firmas urgentes (#13).
-    - H8 (100% de auditorías sin observaciones críticas): no comprobable hasta contar con auditorías reales; solo se observó el flujo de aprobación con firma en QA-2.
-4. **Criterios de éxito (Lean UX) y heurísticas:** Los seis entrevistados ejecutaron los flujos asignados. En 5.3.3 se registraron catorce problemas: uno de severidad 3 (la primera petición al API puede tardar cerca de un minuto por el plan gratuito de Render), trece de severidad 2 y ninguno de severidad 4. El problema #3 (Scalar con `http://` y versión 1.0.0) ya se corrigió en la TB2. Los criterios numéricos del Problem Statement (80%, 50%, 80% y 10 laboratorios) corresponden a los seis meses posteriores al lanzamiento y no se midieron. La muestra de seis sesiones es pequeña, así que estos resultados son formativos.
-5. **Producto final:** Se entregó el Website (GitHub Pages) y la Web Application (Firebase Hosting), conectada a los RESTful Web Services desplegados en Render, con seis bounded contexts.
-
-### Recomendaciones
-
-1. **Roadmap · corto plazo:** Corregir el problema de severidad 3 (mostrar Conectando con DoofPlus y usar un plan que no suspenda el servicio) y los de severidad 2 (idioma según el navegador, saturación en Producción, detalle del lote, agrupación de resultados, límites en formularios, proveedores registrados, guías para usuarios nuevos, avisos de firmas urgentes y exportación del historial del lote).
-2. **Roadmap · mediano plazo:** Validar con usuarios las tareas que ninguna sesión ejecutó (invitar usuarios y gestionar la suscripción) y ampliar las sesiones QA/QC. Medir tiempos en esas pruebas para poder contrastar H1, H2, H4 y H7. Dado que WhatsApp es el canal de comunicación del 100% de los entrevistados, evaluar el envío de avisos por ese canal además del correo.
-3. **Modelo de negocio:** Contrastar con laboratorios reales el rango de precios (US$ 199 a 599) y quién decide la compra, y hacer pilotos con 2 o 3 laboratorios para medir los criterios de éxito de seis meses.
-
-## Video About-The-Team
-
-### Resumen del video
-
-El video About-The-Team presenta una síntesis del proceso de trabajo desarrollado por el equipo a lo largo del proyecto. Combina imágenes y video de sesiones reales de trabajo con una narración en voz en off que guía al espectador por las etapas principales: la organización del equipo, la distribución de roles, el desarrollo de las actividades y los resultados obtenidos. De este modo muestra la dinámica colaborativa y la manera en que se abordaron los desafíos del proyecto.
-
-Además, el video incluye el testimonio ante cámara de cada participante, quien describe las actividades que realizó, el logro de los outcomes planteados y las competencias que desarrolló durante la experiencia. Estos testimonios aportan una mirada personal y complementan la visión global del trabajo en equipo, y muestran el aprendizaje alcanzado de forma individual y colectiva.
-
-**Duración total:** 00:11:36
-
-### Cuadro de video representativo
-
-[![About-The-Team](../assets/img/chapter5/screenshots/about-the-team-sprint-4.jpg)](https://youtu.be/HmIA9O-sa2c)
-
-*Cuadro representativo del video About-The-Team.*
-
-### Pauta de secuencias de contenido
-
-| N.º | Sección / Secuencia                        | Tiempo de inicio (hh:mm:ss) | Descripción breve                                                                                                                                                                                                      |
-|:---:|--------------------------------------------|:---------------------------:|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1 | Introducción / Presentación del equipo     | 00:00:00 | Startup IngesCompanyCC, desarrolladora de Doofplus, empezamos escuchando a los usuarios, haciendo entrevistas, oyendo sus problemas, gracias a esto se pudo hacer el needfinding, para luego pasar a DDD               |
-| 2 | Proceso de trabajo del equipo (voz en off) | 00:00:20 | Narración del trabajo del equipo a lo largo del curso, centrada en lo desarrollado en el Sprint 4 y en las correcciones aplicadas después de la revisión del AV2. |
-| 3 | Testimonio de Marcelo Angulo               | 00:06:21 | Trabajó en las entrevistas con los segmentos objetivos. Además, se encargó de la programación del bounded context Monitoring. <br> Para el outcome: trabajó comunicandose de forma clara tanto en oral como en escrito |
-| 4 | Testimonio de Yhoshua Cobades              | 00:07:15 | Trabajó en los aspectos de Domain Driven Design (Lenguaje Ubicuo), se encargó de los bounded context Quality y Manufacturing. <br> Para el outcome: expuso en el diseño del dominio                                    |
-| 5 | Testimonio de Daniel Rojas                    | 00:08:00 | Diseñó la arquitectura C4, diagramas c4, se encargó del bounded context Subscriptions. <br> Para el outcome: se encargó de explicar a sus compañeros sobre el código que implementaba.                                 |
-| 6 | Testimonio de Cristina Yarleque            | 00:08:52 | Lideró las especializaciones de los requisitos, se encargó del bounded context Organizations. <br> Para el outcome: contribuyó las metas y tareas de cada sprint.                                                      |
-| 7 | Testimonio de Rodolfo Zavaleta             | 00:09:52 | Presentó al equipo, trabajó en la arquitectura del código de la Web Application, se encargó del bounded context Manufacturing y Shared. <br> Para el outcome: expuso el proyecto a un público de negocio.              |
-| 8 | Cierre | 00:11:24 | Imagen de despedida con el logo de DoofPlus y la URL del Website (ingescompanycc.github.io/doofplus-website). |
-
-### Enlaces del video
-
-| Plataforma | URL                                                                                                                                                                                                                                                                                                                      | Uso |
-|------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----|
-| Microsoft Stream | https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f397_upc_edu_pe/IQB_1iXV6UTVTosKrQUDUKAtATgXyXE7ipCN4pO-MqNxP8A?e=c1qzNF  | Versión publicada |
-| YouTube | https://youtu.be/HmIA9O-sa2c |
-
-
-# Bibliografía
-
-<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
-Adzic, G. (2012). <em>Impact mapping: Making a big impact with software products and projects</em>. Provoking Thoughts.
-</div>
-
-<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
-Agencia Andina. (2024, 8 de diciembre). <em>Sector farmacéutico proyecta un crecimiento de 4% para el 2025</em>. https://andina.pe/agencia/noticia-sector-farmaceutico-proyecta-un-crecimiento-4-para-2025-1010718.aspx
-</div>
-
-<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
-Brandolini, A. (2021). <em>Introducing EventStorming: An act of deliberate collective learning</em>. Leanpub. https://leanpub.com/introducing_eventstorming
-</div>
-
-<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
-Brown, S. (2018). <em>Software Architecture for Developers: Visualise, document and explore your software architecture</em>. Leanpub.
-</div>
-
-<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
-Brown, S. (s. f.). <em>The C4 model for visualising software architecture</em>. https://c4model.com/
-</div>
-
-<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
-Brown, T. (2009). <em>Change by design: How design thinking transforms organizations and inspires innovation</em>. HarperBusiness.
-</div>
-
-<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
-Conventional Commits. (s. f.). <em>Conventional Commits 1.0.0</em>. https://www.conventionalcommits.org/en/v1.0.0/
-</div>
-
-<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
-Driessen, V. (2010, 5 de enero). <em>A successful Git branching model</em>. https://nvie.com/posts/a-successful-git-branching-model/
-</div>
-
-<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
-DrugXafe. (2025). <em>DrugXafe: Sistema de Seguimiento y Rastreo Farmacéutico</em>. tiga. https://www.tigahealth.com/es/productos/drugxafe-sistema-de-seguimiento-y-rastreo-farmaceutico/
-</div>
-
-<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
-Evans, E. (2004). <em>Domain-driven design: Tackling complexity in the heart of software</em>. Addison-Wesley Professional.
-</div>
-
-<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
-Fielding, R. T. (2000). <em>Architectural styles and the design of network-based software architectures</em> [Tesis doctoral, University of California, Irvine]. https://ics.uci.edu/~fielding/pubs/dissertation/top.htm
-</div>
-
-<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
-Gestión. (2026, 29 de septiembre). <em>Buenas prácticas: solo 4 de cada 10 laboratorios inspeccionados lograron certificación</em>. https://gestion.pe/peru/buenas-practicas-de-manufactura-solo-4-de-cada-10-laboratorios-inspeccionados-lograron-certificacion-noticia/
-</div>
-
-<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
-Google. (s. f.). <em>Firebase Hosting documentation</em>. https://firebase.google.com/docs/hosting
-</div>
-
-<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
-Google. (s. f.). <em>Material Design 3</em>. https://m3.material.io/
-</div>
-
-<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
-Gothelf, J., & Seiden, J. (2021). <em>Lean UX: Designing great products with agile teams</em> (3rd ed.). O'Reilly Media.
-</div>
-
-<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
-Jones, M., Bradley, J., & Sakimura, N. (2015). <em>JSON Web Token (JWT)</em> (RFC 7519). Internet Engineering Task Force. https://doi.org/10.17487/RFC7519
-</div>
-
-<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
-LoLimsa. (2026). <em>EMPRESA DE SOFTWARE MÉDICO. Expertos en tecnología para la salud</em>. https://www.lolimsa.com.pe
-</div>
-
-<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
-Martin, R. C. (2017). <em>Clean architecture: A craftsman's guide to software structure and design</em>. Prentice Hall.
-</div>
-
-<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
-MasterControl. (2024). <em>Quality Management System (QMS) Software for Life Sciences</em>. https://www.mastercontrol.com/
-</div>
-
-<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
-Microsoft. (s. f.). <em>ASP.NET Core documentation</em>. https://learn.microsoft.com/en-us/aspnet/core/
-</div>
-
-<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
-Microsoft. (s. f.). <em>Entity Framework Core documentation</em>. https://learn.microsoft.com/en-us/ef/core/
-</div>
-
-<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
-Minero, T., & Kuger, L. (2024). The 7th ISPE Pharma 4.0™ survey: Digital transformation. <em>Pharmaceutical Engineering</em>. https://ispe.org/pharmaceutical-engineering/september-october-2024/7th-ispe-pharma-40tm-survey-digital
-</div>
-
-<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
-Nielsen, J. (2024, 30 de enero). <em>10 usability heuristics for user interface design</em>. Nielsen Norman Group. https://www.nngroup.com/articles/ten-usability-heuristics/
-</div>
-
-<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
-Niubiz. (s. f.). <em>Niubiz: soluciones de pago</em>. https://www.niubiz.com.pe/
-</div>
-
-<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
-OpenAPI Initiative. (2021). <em>OpenAPI Specification v3.1.0</em>. https://spec.openapis.org/oas/v3.1.0
-</div>
-
-<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
-Oracle. (s. f.). <em>MySQL 8.0 reference manual</em>. https://dev.mysql.com/doc/refman/8.0/en/
-</div>
-
-<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
-Organización Mundial de la Salud. (2014). Annex 2: WHO good manufacturing practices for pharmaceutical products: Main principles. En <em>WHO Expert Committee on Specifications for Pharmaceutical Preparations: Forty-eighth report</em> (WHO Technical Report Series, n.º 986). https://www.who.int/publications/m/item/trs986-annex2
-</div>
-
-<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
-Osterwalder, A., & Pigneur, Y. (2010). <em>Business model generation: A handbook for visionaries, game changers, and challengers</em>. John Wiley & Sons.
-</div>
-
-<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
-Patton, J. (2014). <em>User story mapping: Discover the whole story, build the right product</em>. O'Reilly Media.
-</div>
-
-<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
-Pinia. (s. f.). <em>Pinia: The intuitive store for Vue.js</em>. https://pinia.vuejs.org/
-</div>
-
-<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
-Preston-Werner, T. (s. f.). <em>Semantic Versioning 2.0.0</em>. https://semver.org/
-</div>
-
-<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
-PrimeTek. (s. f.). <em>PrimeVue: The next-generation Vue UI component library</em>. https://primevue.org/
-</div>
-
-<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
-Railway. (s. f.). <em>Railway documentation</em>. https://docs.railway.com/
-</div>
-
-<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
-Render. (s. f.). <em>Render documentation</em>. https://render.com/docs
-</div>
-
-<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
-Ries, E. (2011). <em>The lean startup: How today's entrepreneurs use continuous innovation to create radically successful businesses</em>. Crown Business.
-</div>
-
-<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
-Scalar. (s. f.). <em>Scalar API Reference for ASP.NET Core</em>. https://scalar.com/
-</div>
-
-<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
-Schwaber, K., & Sutherland, J. (2020). <em>The Scrum Guide</em>. Scrum.org.
-</div>
-
-<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
-ThingsBoard. (s. f.). <em>ThingsBoard documentation</em>. https://thingsboard.io/docs/
-</div>
-
-<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
-Tuesta, P. (2025, 9 de abril). <em>51 laboratorios extranjeros sin certificación de buenas prácticas aún venden medicinas en Perú</em>. Salud con Lupa. https://saludconlupa.com/noticias/51-laboratorios-extranjeros-sin-certificacion-de-buenas-practicas-aun-venden-medicinas-en-peru/
-</div>
-
-<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
-tuhub. (2025). <em>Más control en la operación. Menos pérdidas invisibles.</em>. https://tuhub.co
-</div>
-
-<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
-Tulip Interfaces. (2024). <em>Frontline Operations Platform for Manufacturing</em>. https://tulip.co/
-</div>
-
-<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
-Veeva Systems. (2024). <em>Veeva Vault Quality: Modernizing Quality Management</em>. https://www.veeva.com/products/vault-quality/
-</div>
-
-<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
-Vernon, V. (2013). <em>Implementing Domain-Driven Design</em>. Addison-Wesley Professional.
-</div>
-
-<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
-Vue I18n. (s. f.). <em>Vue I18n: Internationalization plugin for Vue.js</em>. https://vue-i18n.intlify.dev/
-</div>
-
-<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
-Vue Router. (s. f.). <em>Vue Router: The official router for Vue.js</em>. https://router.vuejs.org/
-</div>
-
-<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
-Vue.js. (2024). <em>Vue.js: The Progressive JavaScript Framework</em>. https://vuejs.org/
-</div>
-
-<div style="padding-left: 40px; text-indent: -40px; margin-bottom: 15px;">
-World Wide Web Consortium. (2023). <em>Accessible Rich Internet Applications (WAI-ARIA) 1.2</em>. https://www.w3.org/TR/wai-aria-1.2/
-</div>
-
-# Anexos
-
-## Anexo A. Videos de Exposiciones
-
-En este anexo se incluyen los hipervínculos a los videos de exposición de cada entrega:
-
-| Entrega | Título del video | Enlace |
-|---|---|---|
-| AV1 (Sprint 1) | upc-pre-202620-1asi0730-8130-IngesCompanyCC-expo-av1 | https://shorturl.at/03BUc (16:30) |
-| TB1 (Sprints 1 y 2) | upc-pre-202620-1asi0730-8130-IngesCompanyCC-expo-tb1 | https://shorturl.at/BltNr (21:11) |
-| AV2 (Sprint 3) | upc-pre-202620-1asi0730-8130-IngesCompanyCC-expo-av2 | https://shorturl.at/orqYI (17:32) |
-| TB2 (Sprint 4) | upc-pre-202620-1asi0730-8130-IngesCompanyCC-expo-tb2 | Microsoft Stream: https://shorturl.at/seqdC · YouTube: https://www.youtube.com/watch?v=APbh3oVLsfk |
-| TB2 (Sprint 4) | upc-pre-202620-1asi0730-8130-IngesCompanyCC-expo-tb2 |  () |
-
----
-
-## Anexo B. Videos de evidencia
-
-En este anexo se reúnen los enlaces a los videos de evidencia que se presentan en las secciones del informe, con la nomenclatura del Anexo C del enunciado del trabajo final.
-
-| Video | Nombre según el enunciado | Sección | Enlace |
-|---|---|---|---|
-| Entrevistas de needfinding | upc-pre-202620-1asi0730-8130-IngesCompanyCC-needfinding-sprint-1 | [2.2.2. Registro de entrevistas](chapter2.md#222-registro-de-entrevistas) | https://shorturl.at/c0pBO |
-| Navegación del prototipo | upc-pre-202620-1asi0730-8130-IngesCompanyCC-prototypenavigation-sprint-3 | [4.5. Web Applications Prototyping](chapter4.md#45-web-applications-prototyping) | Microsoft Stream: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202321425_upc_edu_pe/IQB6KXl0Q3rpS73VQX4ZXL-IAdP6slQTYltOl3rXLg04FwE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=BPBEqj · YouTube: https://youtu.be/uWBS95rbGdk |
-| Navegación del producto (Sprint 2) | upc-pre-202620-1asi0730-8130-IngesCompanyCC-productnavigation-sprint-2 | [5.2.2.5. Execution Evidence for Sprint Review](#5225-execution-evidence-for-sprint-review) | https://shorturl.at/0Cnai |
-| Navegación del producto (Sprint 3) | upc-pre-202620-1asi0730-8130-IngesCompanyCC-productnavigation-sprint-3 | [5.2.3.5. Execution Evidence for Sprint Review](#5235-execution-evidence-for-sprint-review) | https://shorturl.at/ct3fQ (Website 0:00 - 5:00, Web Application 5:01 - 10:00, RESTful Web Services 10:01 - 14:58) |
-| Navegación del producto (Sprint 4) | upc-pre-202620-1asi0730-8130-IngesCompanyCC-productnavigation-sprint-4 | [5.2.4.5. Execution Evidence for Sprint Review](#5245-execution-evidence-for-sprint-review) | https://shorturl.at/L4ttL (Website 0:00 - 4:42, Web Application 4:43 - 22:10, RESTful Web Services 22:11 - 26:30) |
-| Entrevistas de validación (Sprint 3) | upc-pre-202620-1asi0730-8130-IngesCompanyCC-validation-sprint-3 | [5.3.2. Registro de Entrevistas](#532-registro-de-entrevistas) | Microsoft Stream: https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231h117_upc_edu_pe/IQDJAfIdWoNbSriTZiPR585zAY1BmbEPbGyUv3jFS-vgPYU · YouTube: https://youtu.be/inIPauYigW0 |
-| Entrevistas de validación (Sprint 4) | upc-pre-202620-1asi0730-8130-IngesCompanyCC-validation-sprint-4 | [5.3.2. Registro de Entrevistas](#532-registro-de-entrevistas) | https://shorturl.at/FKU1x|
-| About-the-Product | upc-pre-202620-1asi0730-8130-IngesCompanyCC-about-the-product-sprint-4 | [5.4. Video About-the-Product](#54-video-about-the-product) | Microsoft Stream: https://shorturl.at/uu8b6 · YouTube: https://youtu.be/pIhZN9ZCKF0 |
-| About-the-Team | upc-pre-202620-1asi0730-8130-IngesCompanyCC-about-the-team-sprint-4 | [Video About-The-Team](#video-about-the-team) | Microsoft Stream: https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f397_upc_edu_pe/IQB_1iXV6UTVTosKrQUDUKAtATgXyXE7ipCN4pO-MqNxP8A?e=c1qzNF · YouTube: https://youtu.be/HmIA9O-sa2c |
-
----
-
-## Anexo C. Repositorios y productos desplegados
-
-En este anexo se reúnen los repositorios de la organización IngesCompanyCC en GitHub y las URL públicas de los productos de la solución.
-
-| Producto | Repositorio | URL pública |
-|---|---|---|
-| Project Report | https://github.com/IngesCompanyCC/doofplus-report | – |
-| Website (Landing Page) | https://github.com/IngesCompanyCC/doofplus-website | https://ingescompanycc.github.io/doofplus-website/ |
-| Web Application | https://github.com/IngesCompanyCC/doofplus-web-application | https://ingescompanycc-frontend.web.app |
-| RESTful Web Services | https://github.com/IngesCompanyCC/doofplus-platform | https://doofplus-platform-aw.onrender.com/scalar |
