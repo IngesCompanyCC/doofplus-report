@@ -265,6 +265,7 @@ u20241f733 &nbsp; &nbsp; Zavaleta Gutierrez, Rodolfo Martin
 | 4.9.0   | 29/11/2026 | Rojas Ambicho, Nestor Daniel | Versión de la entrega TB2: enlace de Microsoft Stream del video About-the-Team final y commits de la entrega TB2 en Project Report Collaboration Insights. |
 | 4.9.1   | 29/11/2026 | Rojas Ambicho, Nestor Daniel | Anexo A: enlace del video de exposición de la TB2 (`expo-tb2`). |
 | 4.9.2   | 29/11/2026 | Rojas Ambicho, Nestor Daniel | Anexo A: enlace de Microsoft Stream del video de exposición de la TB2. |
+| 4.9.3   | 30/11/2026 | Rojas Ambicho, Nestor Daniel | Exportación a PDF: el encabezado de cada página muestra el curso 1ASI0730 - Aplicaciones Web. |
 
 
 ---
