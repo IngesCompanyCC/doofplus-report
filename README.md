@@ -515,10 +515,10 @@ Para la entrega TB2 (16/11/2026 al 29/11/2026) se agregó la sección 5.2.4 Spri
     - [Recomendaciones](report/16-conclusions.md#recomendaciones)
   - [Video About-the-Team](report/16-conclusions.md#video-about-the-team)
 - [Bibliografía](report/99-bibliography.md#bibliografía)
-- [Anexos](report/15-product-implementation-validation-and-deployment.md#anexos)
-  - [Anexo A. Videos de Exposiciones](report/15-product-implementation-validation-and-deployment.md#anexo-a-videos-de-exposiciones)
-  - [Anexo B. Videos de evidencia](report/15-product-implementation-validation-and-deployment.md#anexo-b-videos-de-evidencia)
-  - [Anexo C. Repositorios y productos desplegados](report/15-product-implementation-validation-and-deployment.md#anexo-c-repositorios-y-productos-desplegados)
+- [Anexos](report/annexes/annexes.md#anexos)
+  - [Anexo A. Videos de Exposiciones](report/annexes/annexes.md#anexo-a-videos-de-exposiciones)
+  - [Anexo B. Videos de evidencia](report/annexes/annexes.md#anexo-b-videos-de-evidencia)
+  - [Anexo C. Repositorios y productos desplegados](report/annexes/annexes.md#anexo-c-repositorios-y-productos-desplegados)
 
 ---
 
