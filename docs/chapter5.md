@@ -2364,7 +2364,7 @@ El video About-The-Team presenta una síntesis del proceso de trabajo desarrolla
 
 Además, el video incluye el testimonio ante cámara de cada participante, quien describe las actividades que realizó, el logro de los outcomes planteados y las competencias que desarrolló durante la experiencia. Estos testimonios aportan una mirada personal y complementan la visión global del trabajo en equipo, y muestran el aprendizaje alcanzado de forma individual y colectiva.
 
-**Duración total:** [00:11:36]
+**Duración total:** 00:11:36
 
 ### Cuadro de video representativo
 

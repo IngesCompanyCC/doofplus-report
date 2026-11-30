@@ -254,6 +254,13 @@ u20241f733 &nbsp; &nbsp; Zavaleta Gutierrez, Rodolfo Martin
 | 4.8.73  | 29/11/2026 | Zavaleta Gutierrez, Rodolfo Martin | Capítulo V: 5.4 con el enlace de Microsoft Stream de la versión final del video About-the-Product y los testimonios de un usuario de cada segmento (Julia Collasos Zotelo y Alberto Valle Vega). |
 | 4.8.74  | 29/11/2026 | Zavaleta Gutierrez, Rodolfo Martin | Capítulo V y Anexo B: versión final del video About-the-Team (`about-the-team-sprint-4`, 00:11:36), con su cuadro representativo y su enlace de YouTube. |
 | 4.8.75  | 29/11/2026 | Zavaleta Gutierrez, Rodolfo Martin | Capítulo V: pauta de secuencias del video About-the-Team final con el tiempo de inicio de cada sección y el cierre con el logo y la URL del Website. |
+| 4.8.76  | 29/11/2026 | Angulo Ramírez, Marcelo Martín | Capítulo V: 5.2.4.5 y Anexo B con el video de navegación del producto del Sprint 4 (`productnavigation-sprint-4`, 26:30), su captura y el minuto en que empieza cada producto. |
+| 4.8.77  | 29/11/2026 | Rojas Ambicho, Nestor Daniel | Anexo B: enlaces de Microsoft Stream del video About-the-Product, de la navegación del prototipo y de las entrevistas de validación del Sprint 3. |
+| 4.8.78  | 29/11/2026 | Rojas Ambicho, Nestor Daniel | Student Outcome: párrafo introductorio idéntico al del enunciado. Conclusiones: sección que agrupa Conclusiones y recomendaciones y el Video About-the-Team, con su entrada en la tabla de contenidos. |
+| 4.8.79  | 29/11/2026 | Rojas Ambicho, Nestor Daniel | Capítulo V: 5.2.4.5 con las capturas de las vistas principales del Sprint 4 (rechazo de una orden de producción e inventario de equipos con el estado de su calibración). |
+| 4.8.80  | 29/11/2026 | Angulo Ramírez, Marcelo Martín | Capítulo V: 5.3.2 con la tercera entrevista del segmento QA/QC y el video final de validación (`validation-sprint-4`) con el inicio y la duración de las seis entrevistas; 5.3.3 con los problemas 9 a 14; Anexo B con el enlace del video. |
+| 4.8.81  | 29/11/2026 | Rojas Ambicho, Nestor Daniel | Capítulo V: 5.3.2 con los datos corregidos de la tercera entrevista de QA/QC; 5.3.3 con los 14 problemas en la tabla resumen. Conclusiones y recomendaciones contrastadas con las seis sesiones de validación. |
+| 4.8.82  | 29/11/2026 | Rojas Ambicho, Nestor Daniel | Capítulo V: duración del video About-the-Team. Project Report Collaboration Insights: commits de la entrega TB2 por integrante. |
 
 
 ---
@@ -337,11 +344,11 @@ Para la entrega TB2 (16/11/2026 al 29/11/2026) se agregó la sección 5.2.4 Spri
 
 | Team Member | GitHub Username | Commits |
 |---|---|:---:|
-| Zavaleta Gutierrez, Rodolfo Martin | gutierrezrodolfo360-bit | 13 |
-| Rojas Ambicho, Nestor Daniel | danRO-20 | 10 |
-| Angulo Ramírez, Marcelo Martín | Zock2005 | 8 |
+| Rojas Ambicho, Nestor Daniel | danRO-20 | 30 |
+| Angulo Ramírez, Marcelo Martín | Zock2005 | 20 |
+| Zavaleta Gutierrez, Rodolfo Martin | gutierrezrodolfo360-bit | 20 |
+| Yarleque Ruiz, Cristina Marcela | Cris06luna | 7 |
 | Cobades Zamora, Yhoshua Hebert | YhoshuaCZ | 3 |
-| Yarleque Ruiz, Cristina Marcela | Cris06luna | 0 |
 
 ![Contributors del repositorio del informe - TB2](assets/img/readme/insights/tb2-contributors.png)
 
