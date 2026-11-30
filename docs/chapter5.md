@@ -2228,14 +2228,14 @@ Recomendación: confirmar el registro con un mensaje y resaltar el proveedor nue
 
 ## 5.4. Video About-the-Product
 
-El video About-the-Product está dirigido a los visitantes del Website que quieren conocer el modelo de negocio de DoofPlus y a los usuarios de la Web Application de los laboratorios farmacéuticos. Resume el modelo de negocio de DoofPlus y las características principales del producto para los especialistas QA/QC y los supervisores de producción, y se reproduce en la sección del producto del Website.
+El video About-the-Product está dirigido a los visitantes del Website que quieren conocer el modelo de negocio de DoofPlus y a los usuarios de la Web Application de los laboratorios farmacéuticos. Resume el modelo de negocio de DoofPlus y las características principales del producto para los especialistas QA/QC y los supervisores de producción, y se reproduce en la sección del producto del Website. La versión final (`upc-pre-202620-1asi0730-8130-IngesCompanyCC-about-the-product-sprint-4`) incluye el testimonio de Julia Collasos Zotelo, especialista QA/QC entrevistada en la validación (5.3.2).
 
-**Duración:** 00:02:41
+**Duración:** 00:02:03
 
-![Video About-the-Product](../assets/img/chapter5/screenshots/about-the-product.png)
+[![Video About-the-Product](../assets/img/chapter5/screenshots/about-the-product-sprint-4.jpg)](https://youtu.be/pIhZN9ZCKF0)
 
 - **Microsoft Stream:** https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231h117_upc_edu_pe/IQD67i89t5nPQbnN8YPxIrulAX0VVWMwZsYa9bOdPo2Yu3o?e=3U79az
-- **YouTube:** https://youtu.be/m5nkEdCl6PY
+- **YouTube:** https://youtu.be/pIhZN9ZCKF0
 
 ## Conclusiones y recomendaciones
 
@@ -2513,7 +2513,7 @@ En este anexo se reúnen los enlaces a los videos de evidencia que se presentan 
 | Navegación del producto (Sprint 3) | upc-pre-202620-1asi0730-8130-IngesCompanyCC-productnavigation-sprint-3 | [5.2.3.5. Execution Evidence for Sprint Review](#5235-execution-evidence-for-sprint-review) | https://shorturl.at/ct3fQ (Website 0:00 - 5:00, Web Application 5:01 - 10:00, RESTful Web Services 10:01 - 14:58) |
 | Entrevistas de validación (Sprint 3) | upc-pre-202620-1asi0730-8130-IngesCompanyCC-validation-sprint-3 | [5.3.2. Registro de Entrevistas](#532-registro-de-entrevistas) | https://youtu.be/inIPauYigW0 |
 | Entrevistas de validación (Sprint 4) | upc-pre-202620-1asi0730-8130-IngesCompanyCC-validation-sprint-4 | [5.3.2. Registro de Entrevistas](#532-registro-de-entrevistas) | https://shorturl.at/RJb7R|
-| About-the-Product | upc-pre-202620-1asi0730-8130-IngesCompanyCC-about-the-product-sprint-3 | [5.4. Video About-the-Product](#54-video-about-the-product) | https://youtu.be/m5nkEdCl6PY |
+| About-the-Product | upc-pre-202620-1asi0730-8130-IngesCompanyCC-about-the-product-sprint-4 | [5.4. Video About-the-Product](#54-video-about-the-product) | https://youtu.be/pIhZN9ZCKF0 |
 | About-the-Team | upc-pre-202620-1asi0730-8130-IngesCompanyCC-about-the-team-sprint-3 | [Video About-The-Team](#video-about-the-team) | https://www.youtube.com/watch?v=pE0AvoDX4XY |
 
 ---
