@@ -12,6 +12,7 @@ css:
 
 input-files:
   - report/front-matter/01-cover.md
+  - report/front-matter/02-version-history.md
   - README.md
   - report/11-introduction.md
   - report/12-requirements-elicitation-and-analysis.md
