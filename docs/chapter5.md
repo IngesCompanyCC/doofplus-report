@@ -1738,15 +1738,15 @@ En este Sprint la Web Application trabaja solo con los RESTful Web Services: se 
 - **Web Application:** https://ingescompanycc-frontend.web.app
 - **RESTful Web Services (Scalar):** https://doofplus-platform-aw.onrender.com/scalar
 
-Video de navegación del producto: upc-pre-202620-1asi0730-8130-IngesCompanyCC-productnavigation-sprint-4 (duración: [DURACIÓN]), ver en Microsoft Stream: [ENLACE DE STREAM]. Muestra la navegación de los tres productos en este orden:
+Video de navegación del producto: upc-pre-202620-1asi0730-8130-IngesCompanyCC-productnavigation-sprint-4 (duración: 26:30), ver en Microsoft Stream: https://shorturl.at/L4ttL. Muestra la navegación de los tres productos en este orden:
 
-- **Website:** 0:00 - [FIN].
-- **Web Application:** [INICIO] - [FIN].
-- **RESTful Web Services (Scalar):** [INICIO] - [FIN].
+- **Website:** 0:00 - 4:42.
+- **Web Application:** 4:43 - 22:10.
+- **RESTful Web Services (Scalar):** 22:11 - 26:30.
 
-[![Video de navegación del producto del Sprint 4](../assets/img/chapter5/sprint4/product-navigation-sprint-4.jpg)]([ENLACE DE STREAM])
+[![Video de navegación del producto del Sprint 4](../assets/img/chapter5/sprint4/product-navigation-sprint-4.jpg)](https://shorturl.at/L4ttL)
 
-*Figura: Cuadro del video de navegación del producto del Sprint 4 (minuto [MINUTO], [QUÉ SE VE EN LA CAPTURA]).*
+*Figura: Cuadro del video de navegación del producto del Sprint 4 (minuto 18:50, creo un lote de demostración en la Web Application).*
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
 
