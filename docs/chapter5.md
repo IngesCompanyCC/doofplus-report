@@ -2228,13 +2228,13 @@ Recomendación: confirmar el registro con un mensaje y resaltar el proveedor nue
 
 ## 5.4. Video About-the-Product
 
-El video About-the-Product está dirigido a los visitantes del Website que quieren conocer el modelo de negocio de DoofPlus y a los usuarios de la Web Application de los laboratorios farmacéuticos. Resume el modelo de negocio de DoofPlus y las características principales del producto para los especialistas QA/QC y los supervisores de producción, y se reproduce en la sección del producto del Website. La versión final (`upc-pre-202620-1asi0730-8130-IngesCompanyCC-about-the-product-sprint-4`) incluye el testimonio de Julia Collasos Zotelo, especialista QA/QC entrevistada en la validación (5.3.2).
+El video About-the-Product está dirigido a los visitantes del Website que quieren conocer el modelo de negocio de DoofPlus y a los usuarios de la Web Application de los laboratorios farmacéuticos. Resume el modelo de negocio de DoofPlus y las características principales del producto para los especialistas QA/QC y los supervisores de producción, y se reproduce en la sección del producto del Website. La versión final (`upc-pre-202620-1asi0730-8130-IngesCompanyCC-about-the-product-sprint-4`) incluye una opinión de cada segmento objetivo, de usuarios entrevistados en la validación (5.3.2): Julia Collasos Zotelo, especialista de QA/QC, y Alberto Valle Vega, supervisor de producción.
 
 **Duración:** 00:02:03
 
 [![Video About-the-Product](../assets/img/chapter5/screenshots/about-the-product-sprint-4.jpg)](https://youtu.be/pIhZN9ZCKF0)
 
-- **Microsoft Stream:** https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231h117_upc_edu_pe/IQD67i89t5nPQbnN8YPxIrulAX0VVWMwZsYa9bOdPo2Yu3o?e=3U79az
+- **Microsoft Stream:** https://shorturl.at/uu8b6
 - **YouTube:** https://youtu.be/pIhZN9ZCKF0
 
 ## Conclusiones y recomendaciones
