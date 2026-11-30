@@ -261,6 +261,7 @@ u20241f733 &nbsp; &nbsp; Zavaleta Gutierrez, Rodolfo Martin
 | 4.8.80  | 29/11/2026 | Angulo Ramírez, Marcelo Martín | Capítulo V: 5.3.2 con la tercera entrevista del segmento QA/QC y el video final de validación (`validation-sprint-4`) con el inicio y la duración de las seis entrevistas; 5.3.3 con los problemas 9 a 14; Anexo B con el enlace del video. |
 | 4.8.81  | 29/11/2026 | Rojas Ambicho, Nestor Daniel | Capítulo V: 5.3.2 con los datos corregidos de la tercera entrevista de QA/QC; 5.3.3 con los 14 problemas en la tabla resumen. Conclusiones y recomendaciones contrastadas con las seis sesiones de validación. |
 | 4.8.82  | 29/11/2026 | Rojas Ambicho, Nestor Daniel | Capítulo V: duración del video About-the-Team. Project Report Collaboration Insights: commits de la entrega TB2 por integrante. |
+| 4.8.83  | 29/11/2026 | Zavaleta Gutierrez, Rodolfo Martin | Capítulo V: la secuencia del proceso de trabajo del video About-the-Team describe el Sprint 4 y las correcciones posteriores a la revisión del AV2. |
 
 
 ---
