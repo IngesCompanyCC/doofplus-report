@@ -11,6 +11,7 @@ css:
   - pandoc/report.css
 
 input-files:
+  - report/front-matter/01-cover.md
   - README.md
   - report/11-introduction.md
   - report/12-requirements-elicitation-and-analysis.md
@@ -27,6 +28,7 @@ output-file: build/upc-pre-202620-1asi0730-8130-IngesCompanyCC-report.pdf
 resource-path:
   - .
   - report
+  - report/front-matter
 
 # Marks the README cover and inserts the table of contents.
 filters:
