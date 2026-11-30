@@ -2247,6 +2247,8 @@ El video About-the-Product está dirigido a los visitantes del Website que quier
 - **Microsoft Stream:** https://shorturl.at/uu8b6
 - **YouTube:** https://youtu.be/pIhZN9ZCKF0
 
+# Conclusiones
+
 ## Conclusiones y recomendaciones
 
 ### Conclusiones
