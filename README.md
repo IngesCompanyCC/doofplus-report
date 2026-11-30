@@ -1,3 +1,15 @@
+# Informe del Trabajo Final - DoofPlus
+
+Informe del startup **IngesCompanyCC** para el curso **1ASI0730 Aplicaciones Web** (NRC 8130, periodo 202620). El informe se escribe como Docs-as-Code: cada sección es un archivo Markdown dentro de [`report/`](report), numerado en el orden en que se compila, y el PDF de cada entrega se exporta con Pandoc (ver [`pandoc/README.md`](pandoc/README.md)).
+
+| Carpeta o archivo | Contenido |
+|---|---|
+| `report/front-matter/01-09` | Carátula, Registro de Versiones, Collaboration Insights y Student Outcome. |
+| `report/11-89` | Capítulos I a V y Conclusiones. |
+| `report/99-bibliography.md` | Bibliografía. |
+| `report/annexes/` | Anexos. |
+| `report/assets/` | Imágenes y fuentes de los diagramas (Structurizr, Mermaid, Lean UX Canvas). |
+
 ## Contenido
 
 - [Carátula](report/front-matter/01-cover.md)
