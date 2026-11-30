@@ -2180,6 +2180,8 @@ No están incluidas en esta versión de la evaluación las siguientes tareas, po
 | 6 | Los datos que resultan de cada acción no están bien agrupados | 2 | Information Architecture: Is it usable? |
 | 7 | Al reportar o generar documentos no se especifican sus límites | 2 | Usability: Prevención de errores |
 | 8 | Los proveedores no quedan bien marcados después de registrarse | 2 | Usability: Visibilidad del estado del sistema |
+| 9 | En el resumen de calidad no se diferencian con claridad algunos de sus elementos | 2 | Usability: Estética y diseño minimalista |
+| 10 | Las funcionalidades más complejas no tienen una guía para quien usa la aplicación por primera vez | 2 | Usability: Ayuda y documentación |
 
 **DESCRIPCIÓN DE PROBLEMAS:**
 
@@ -2256,6 +2258,24 @@ Heurística violada: Usability - Visibilidad del estado del sistema
 Problema: en la misma sesión, la especialista de Aseguramiento de la Calidad indicó que los proveedores deberían quedar mejor marcados después de registrarse.
 
 Recomendación: confirmar el registro con un mensaje y resaltar el proveedor nuevo en la lista (o abrir su detalle) justo después de guardarlo.
+
+**PROBLEMA #9: En el resumen de calidad no se diferencian con claridad algunos de sus elementos**
+
+Severidad: 2
+Heurística violada: Usability - Estética y diseño minimalista
+
+Problema: la segunda especialista de Aseguramiento de la Calidad (5.3.2) recorrió el resumen de calidad, los documentos, una desviación con su CAPA y la trazabilidad de un lote hasta su liberación, y señaló que la diferenciación entre ciertos elementos del resumen de calidad debería ser más clara.
+
+Recomendación: distinguir cada bloque del resumen de calidad (desviaciones, acciones CAPA y cola de liberación) con un título, un ícono y un color propios, y separar visualmente los indicadores de las listas de trabajo.
+
+**PROBLEMA #10: Las funcionalidades más complejas no tienen una guía para quien usa la aplicación por primera vez**
+
+Severidad: 2
+Heurística violada: Usability - Ayuda y documentación
+
+Problema: en la misma sesión, la especialista completó todas las tareas, incluida la liberación de un lote, pero indicó que algunos procesos podrían ser más intuitivos para usuarios nuevos y recomendó contar con tutoriales o guías paso a paso para las funcionalidades complejas.
+
+Recomendación: agregar una guía paso a paso la primera vez que se abre la liberación de lotes y el seguimiento de desviaciones y CAPA, y un enlace de ayuda en cada pantalla que explique sus pasos.
 
 **Aspectos que cumplen las heurísticas:** los usuarios de los dos segmentos valoraron el chat entre equipos en la misma página y el formato con que se presenta la información; cada entorno de la pantalla de inicio de sesión explica qué módulos tiene antes de elegirlo; el formulario marca cada campo obligatorio vacío con un mensaje claro («Enter a valid work email.», «Enter your password.»), permite mostrar la contraseña, explica antes de empezar que se pedirá un código de dos pasos y desactiva «Verify» hasta que el código tiene 6 dígitos; las dos aplicaciones tienen enlaces a los términos y la privacidad en el pie de página.
 
