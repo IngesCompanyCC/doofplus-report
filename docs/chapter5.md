@@ -2072,15 +2072,15 @@ En el marco de la TB2 se realizaron seis sesiones de validación de las funciona
 | Número | 3 |
 |---------|--------|
 | **Campo** | **Información** |
-| Nombre | Domingo Guillermo Aguirre Rodríguez|
-| Apellido | Químico farmacéutico|
-| Edad | 29 años|
+| Nombre | Domingo Guillermo |
+| Apellido | Aguirre Rodríguez |
+| Edad | 29 |
 | Distrito | Chorrillos|
 | Evidencia | ![Entrevista 3 - Segmento 1](../assets/img/chapter5/validation/entrevista-guillermo-rodiguez.jpg) |
 | Link | https://shorturl.at/FKU1x|
 | Inicio | 10:00 min |
-| Duración | 4:58 min |
-| Resumen | Domingo Guillermo Aguirre Rodríguez, químico farmacéutico y analista de control de calidad en un laboratorio farmacéutico, participó en una entrevista realizada por Rodolfo Martín Zárate Gutiérrez mediante videollamada, con la aplicación Dashpla compartida en pantalla. Domingo completó las tareas asignadas: en el flujo QA-1 ingresó a Dashpla y accedió al entorno de QA/QC; en el flujo QA-2 gestionó la documentación de calidad revisando procedimientos y versiones vigentes; en el flujo QA-3 revisó una desviación y las acciones CAPA asociadas; y en el flujo QA-6 revisó la trazabilidad completa de un lote y el proceso de liberación mediante firma electrónica. Domingo consideró que la plataforma puede ser una buena opción para laboratorios farmacéuticos, destacando la centralización de la información de calidad, la mejora de la trazabilidad y la reducción de procesos manuales. Asimismo, sugirió incorporar notificaciones automáticas por correo para firmas urgentes y una funcionalidad para exportar el historial completo de un lote en un único archivo PDF. |
+| Duración | 04:58 min |
+| Resumen | Domingo Guillermo Aguirre Rodríguez, químico farmacéutico y analista de control de calidad en un laboratorio farmacéutico, participó en una entrevista realizada por Zavaleta Gutierrez, Rodolfo Martin el 28/11/2026 por videollamada, con la Web Application de DoofPlus compartida en pantalla. Domingo completó las tareas asignadas: en el flujo QA-1 ingresó a DoofPlus y accedió al entorno de QA/QC; en el flujo QA-2 gestionó la documentación de calidad revisando procedimientos y versiones vigentes; en el flujo QA-3 revisó una desviación y las acciones CAPA asociadas; y en el flujo QA-6 revisó la trazabilidad completa de un lote y el proceso de liberación mediante firma electrónica. Domingo consideró que la plataforma puede ser una buena opción para laboratorios farmacéuticos, destacando la centralización de la información de calidad, la mejora de la trazabilidad y la reducción de procesos manuales. Asimismo, sugirió incorporar notificaciones automáticas por correo para firmas urgentes y una funcionalidad para exportar el historial completo de un lote en un único archivo PDF. |
 
 **Segmento: Jefe o Supervisor de Producción Farmacéutica**
 
@@ -2125,7 +2125,7 @@ En el marco de la TB2 se realizaron seis sesiones de validación de las funciona
 
 ### 5.3.3. Evaluaciones según heurísticas
 
-Para el AV2 el equipo hizo una primera evaluación heurística sobre los productos publicados, con el formato del curso (Anexo D): una revisión interna del equipo y la primera entrevista de validación. En la TB2 la evaluación se actualizó con todas las sesiones de validación de los dos segmentos registradas en 5.3.2: los problemas 5 a 8 salen de lo que los usuarios señalaron en ellas.
+Para el AV2 el equipo hizo una primera evaluación heurística sobre los productos publicados, con el formato del curso (Anexo D): una revisión interna del equipo y la primera entrevista de validación. En la TB2 la evaluación se actualizó con todas las sesiones de validación de los dos segmentos registradas en 5.3.2: los problemas 5 a 14 salen de lo que los usuarios señalaron en ellas.
 
 **UX Heuristics & Principles Evaluation**
 **Usability – Inclusive Design – Information Architecture**
@@ -2180,6 +2180,12 @@ No están incluidas en esta versión de la evaluación las siguientes tareas, po
 | 6 | Los datos que resultan de cada acción no están bien agrupados | 2 | Information Architecture: Is it usable? |
 | 7 | Al reportar o generar documentos no se especifican sus límites | 2 | Usability: Prevención de errores |
 | 8 | Los proveedores no quedan bien marcados después de registrarse | 2 | Usability: Visibilidad del estado del sistema |
+| 9 | La cola de prioridades y las decisiones no se diferencian claramente | 2 | Usability: Reconocimiento antes que recuerdo |
+| 10 | El proceso para registrar acciones preventivas no es intuitivo | 2 | Usability: Correspondencia entre el sistema y el mundo real |
+| 11 | El proceso de liberación de lotes requiere mayor orientación para usuarios nuevos | 2 | Usability: Ayuda y documentación |
+| 12 | No existe una guía rápida para comprender los flujos de calidad más complejos | 2 | Usability: Ayuda y documentación |
+| 13 | No existe un mecanismo de notificación para aprobaciones o firmas urgentes | 2 | Usability: Visibilidad del estado del sistema |
+| 14 | No es posible exportar fácilmente el historial completo de un lote | 2 | Usability: Flexibilidad y eficiencia de uso |
 
 **DESCRIPCIÓN DE PROBLEMAS:**
 
@@ -2305,7 +2311,7 @@ Recomendación: implementar notificaciones automáticas por correo electrónico 
 **PROBLEMA #14: No es posible exportar fácilmente el historial completo de un lote**
 
 Severidad: 2
-Heurística violada: Flexibility and Efficiency of Use
+Heurística violada: Usability - Flexibilidad y eficiencia de uso
 
 Problema: durante la revisión de la trazabilidad y liberación de lotes, el entrevistado indicó que sería útil disponer de un único documento consolidado con toda la información histórica del lote para auditorías, revisiones regulatorias y consultas posteriores.
 
@@ -2330,24 +2336,24 @@ El video About-the-Product está dirigido a los visitantes del Website que quier
 
 ### Conclusiones
 
-1. **Sobre el Problem Statement:** El needfinding (2.2.3) respalda el problema planteado: los entrevistados gestionan su información con Excel (100% en Producción y 67% en QA/QC), Word, papel y WhatsApp (100% en ambos segmentos). En la validación (5.3.2), los cuatro entrevistados ejecutaron los flujos que se les asignaron —consulta de documentos, desviaciones y CAPA en QA/QC; órdenes, lotes, materias primas e IoT en Producción—, lo que respalda que la plataforma reúne en un solo lugar lo que hoy está disperso. El criterio de éxito del 80% de consultas resueltas en la plataforma solo puede medirse en los seis meses posteriores al lanzamiento, por lo que aún no se comprueba.
-2. **Assumptions frente al comportamiento real:** De usuario, se confirmó que QA/QC es usuario principal (Julia ejecutó los flujos QA-2 y QA-3 y consideró que la plataforma puede ser una buena opción para su área) y que Producción valora la comunicación rápida con el área de calidad (Alberto y Mariela destacaron el chat integrado). Se confirmó parcialmente que Producción necesita una vista consolidada del lote: el entrevistado la usó, pero indicó que el detalle del lote carece de información clave. De negocio (precio de US$ 199 a 599, urgencia por DIGEMID, decisión de compra del jefe de QA, ThingsBoard), las sesiones no incluyeron preguntas para contrastarlos; solo Jorge manifestó intención de adoptar la plataforma.
-3. **Hypothesis Statements:** Ninguna hipótesis puede darse por confirmada con cuatro sesiones sin medición de tiempos ni de uso real.
-    - H1 (−50% de búsqueda): parcial. Julia recorrió el repositorio de documentos, sus versiones y el flujo de aprobación; no se midió el tiempo.
-    - H2 (−40% de liberación y trazabilidad): parcial. Tres entrevistados consultaron lotes; uno señaló que su detalle es insuficiente (problema #5). Nadie ejecutó la liberación con firma electrónica.
-    - H3 (90% de desviaciones cerradas con causa raíz y CAPA): parcial. Julia revisó una desviación, su evaluación de riesgo y el seguimiento CAPA; el cierre a tiempo no es medible aún.
-    - H4 (−80% del tiempo de auditoría): no comprobada; ninguna sesión generó paquetes de evidencia. Solo hay un indicio: se pidió especificar los límites al reportar o generar documentos (#7).
+1. **Sobre el Problem Statement:** El needfinding (2.2.3) respalda el problema planteado: los entrevistados gestionan su información con Excel (100% en Producción y 67% en QA/QC), Word, papel y WhatsApp (100% en ambos segmentos). En la validación (5.3.2), los seis entrevistados ejecutaron los flujos que se les asignaron —consulta de documentos, desviaciones, CAPA y liberación de lotes en QA/QC; órdenes, lotes, materias primas e IoT en Producción—, lo que respalda que la plataforma reúne en un solo lugar lo que hoy está disperso. El criterio de éxito del 80% de consultas resueltas en la plataforma solo puede medirse en los seis meses posteriores al lanzamiento, por lo que aún no se comprueba.
+2. **Assumptions frente al comportamiento real:** De usuario, se confirmó que QA/QC es usuario principal (Julia, Mariana y Domingo ejecutaron los flujos QA-2 y QA-3, y los tres consideraron que la plataforma puede ser una buena opción para su área) y que Producción valora la comunicación rápida con el área de calidad (Alberto y Mariela destacaron el chat integrado). Se confirmó parcialmente que Producción necesita una vista consolidada del lote: el entrevistado la usó, pero indicó que el detalle del lote carece de información clave. De negocio (precio de US$ 199 a 599, urgencia por DIGEMID, decisión de compra del jefe de QA, ThingsBoard), las sesiones no incluyeron preguntas para contrastarlos; solo Jorge manifestó intención de adoptar la plataforma.
+3. **Hypothesis Statements:** Ninguna hipótesis puede darse por confirmada con seis sesiones sin medición de tiempos ni de uso real.
+    - H1 (−50% de búsqueda): parcial. Julia, Mariana y Domingo recorrieron el repositorio de documentos y sus versiones vigentes, y Julia, el flujo de aprobación; no se midió el tiempo.
+    - H2 (−40% de liberación y trazabilidad): parcial. Los tres entrevistados de Producción consultaron lotes; uno señaló que su detalle es insuficiente (problema #5). En QA/QC, Mariana y Domingo revisaron la trazabilidad de un lote y su liberación con firma electrónica (QA-6), y pidieron más orientación para ese proceso (#11) y un PDF con el historial completo del lote (#14); no se midió el tiempo.
+    - H3 (90% de desviaciones cerradas con causa raíz y CAPA): parcial. Julia, Mariana y Domingo revisaron una desviación y el seguimiento de sus acciones CAPA; se pidió un formulario guiado para registrar acciones preventivas (#10); el cierre a tiempo no es medible aún.
+    - H4 (−80% del tiempo de auditoría): no comprobada; ninguna sesión generó paquetes de evidencia. Solo hay indicios: se pidió especificar los límites al reportar o generar documentos (#7) y exportar en un solo PDF el historial de un lote para las auditorías (#14).
     - H5 (uso diario ≥ 70%): no medible aún; Jorge la consideró muy útil para su trabajo diario.
     - H6 (cero errores de transcripción con IoT): no medible aún; Mariela y Jorge revisaron el resumen IoT, los equipos y las incidencias.
-    - H7 (−40% de espera en aprobaciones): no comprobada; el chat valorado mejora la comunicación, pero las solicitudes de aprobación no se probaron.
+    - H7 (−40% de espera en aprobaciones): no comprobada; el chat valorado mejora la comunicación, pero las solicitudes de aprobación no se probaron, y Domingo pidió avisos por correo para las firmas urgentes (#13).
     - H8 (100% de auditorías sin observaciones críticas): no comprobable hasta contar con auditorías reales; solo se observó el flujo de aprobación con firma en QA-2.
-4. **Criterios de éxito (Lean UX) y heurísticas:** Los cuatro entrevistados ejecutaron los flujos asignados. En 5.3.3 se registraron ocho problemas: uno de severidad 3 (la primera petición al API puede tardar cerca de un minuto por el plan gratuito de Render), siete de severidad 2 y ninguno de severidad 4. El problema #3 (Scalar con `http://` y versión 1.0.0) ya se corrigió en la TB2. Los criterios numéricos del Problem Statement (80%, 50%, 80% y 10 laboratorios) corresponden a los seis meses posteriores al lanzamiento y no se midieron. La muestra de cuatro sesiones es pequeña, así que estos resultados son formativos.
+4. **Criterios de éxito (Lean UX) y heurísticas:** Los seis entrevistados ejecutaron los flujos asignados. En 5.3.3 se registraron catorce problemas: uno de severidad 3 (la primera petición al API puede tardar cerca de un minuto por el plan gratuito de Render), trece de severidad 2 y ninguno de severidad 4. El problema #3 (Scalar con `http://` y versión 1.0.0) ya se corrigió en la TB2. Los criterios numéricos del Problem Statement (80%, 50%, 80% y 10 laboratorios) corresponden a los seis meses posteriores al lanzamiento y no se midieron. La muestra de seis sesiones es pequeña, así que estos resultados son formativos.
 5. **Producto final:** Se entregó el Website (GitHub Pages) y la Web Application (Firebase Hosting), conectada a los RESTful Web Services desplegados en Render, con seis bounded contexts.
 
 ### Recomendaciones
 
-1. **Roadmap · corto plazo:** Corregir el problema de severidad 3 (mostrar Conectando con DoofPlus y usar un plan que no suspenda el servicio) y los de severidad 2 (idioma según el navegador, saturación en Producción, detalle del lote, agrupación de resultados, límites en formularios y proveedores registrados).
-2. **Roadmap · mediano plazo:** Validar con usuarios las tareas que ninguna sesión ejecutó (liberar un lote con firma electrónica; invitar usuarios y gestionar la suscripción) y ampliar las sesiones QA/QC. Medir tiempos en esas pruebas para poder contrastar H1, H2, H4 y H7. Dado que WhatsApp es el canal de comunicación del 100% de los entrevistados, evaluar el envío de avisos por ese canal además del correo.
+1. **Roadmap · corto plazo:** Corregir el problema de severidad 3 (mostrar Conectando con DoofPlus y usar un plan que no suspenda el servicio) y los de severidad 2 (idioma según el navegador, saturación en Producción, detalle del lote, agrupación de resultados, límites en formularios, proveedores registrados, guías para usuarios nuevos, avisos de firmas urgentes y exportación del historial del lote).
+2. **Roadmap · mediano plazo:** Validar con usuarios las tareas que ninguna sesión ejecutó (invitar usuarios y gestionar la suscripción) y ampliar las sesiones QA/QC. Medir tiempos en esas pruebas para poder contrastar H1, H2, H4 y H7. Dado que WhatsApp es el canal de comunicación del 100% de los entrevistados, evaluar el envío de avisos por ese canal además del correo.
 3. **Modelo de negocio:** Contrastar con laboratorios reales el rango de precios (US$ 199 a 599) y quién decide la compra, y hacer pilotos con 2 o 3 laboratorios para medir los criterios de éxito de seis meses.
 
 ## Video About-The-Team
