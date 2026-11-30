@@ -2394,7 +2394,7 @@ Además, el video incluye el testimonio ante cámara de cada participante, quien
 
 | Plataforma | URL                                                                                                                                                                                                                                                                                                                      | Uso |
 |------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----|
-| Microsoft Stream | https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f733_upc_edu_pe/IQBeNDq299hNSpRA02HN5jW1AbcEics4_MkcHq4V26kerIA?e=cSbY1Q&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D  | Versión publicada |
+| Microsoft Stream | https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f397_upc_edu_pe/IQB_1iXV6UTVTosKrQUDUKAtATgXyXE7ipCN4pO-MqNxP8A?e=c1qzNF  | Versión publicada |
 | YouTube | https://youtu.be/HmIA9O-sa2c |
 
 
@@ -2599,6 +2599,7 @@ En este anexo se incluyen los hipervínculos a los videos de exposición de cada
 | AV1 (Sprint 1) | upc-pre-202620-1asi0730-8130-IngesCompanyCC-expo-av1 | https://shorturl.at/03BUc (16:30) |
 | TB1 (Sprints 1 y 2) | upc-pre-202620-1asi0730-8130-IngesCompanyCC-expo-tb1 | https://shorturl.at/BltNr (21:11) |
 | AV2 (Sprint 3) | upc-pre-202620-1asi0730-8130-IngesCompanyCC-expo-av2 | https://shorturl.at/orqYI (17:32) |
+| TB2 (Sprint 4) | upc-pre-202620-1asi0730-8130-IngesCompanyCC-expo-tb2 |  () |
 
 ---
 
@@ -2616,7 +2617,7 @@ En este anexo se reúnen los enlaces a los videos de evidencia que se presentan 
 | Entrevistas de validación (Sprint 3) | upc-pre-202620-1asi0730-8130-IngesCompanyCC-validation-sprint-3 | [5.3.2. Registro de Entrevistas](#532-registro-de-entrevistas) | Microsoft Stream: https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231h117_upc_edu_pe/IQDJAfIdWoNbSriTZiPR585zAY1BmbEPbGyUv3jFS-vgPYU · YouTube: https://youtu.be/inIPauYigW0 |
 | Entrevistas de validación (Sprint 4) | upc-pre-202620-1asi0730-8130-IngesCompanyCC-validation-sprint-4 | [5.3.2. Registro de Entrevistas](#532-registro-de-entrevistas) | https://shorturl.at/FKU1x|
 | About-the-Product | upc-pre-202620-1asi0730-8130-IngesCompanyCC-about-the-product-sprint-4 | [5.4. Video About-the-Product](#54-video-about-the-product) | Microsoft Stream: https://shorturl.at/uu8b6 · YouTube: https://youtu.be/pIhZN9ZCKF0 |
-| About-the-Team | upc-pre-202620-1asi0730-8130-IngesCompanyCC-about-the-team-sprint-4 | [Video About-The-Team](#video-about-the-team) | https://youtu.be/HmIA9O-sa2c |
+| About-the-Team | upc-pre-202620-1asi0730-8130-IngesCompanyCC-about-the-team-sprint-4 | [Video About-The-Team](#video-about-the-team) | Microsoft Stream: https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f397_upc_edu_pe/IQB_1iXV6UTVTosKrQUDUKAtATgXyXE7ipCN4pO-MqNxP8A?e=c1qzNF · YouTube: https://youtu.be/HmIA9O-sa2c |
 
 ---
 
