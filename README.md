@@ -248,6 +248,7 @@ u20241f733 &nbsp; &nbsp; Zavaleta Gutierrez, Rodolfo Martin
 | 4.8.67  | 29/11/2026 | Rojas Ambicho, Nestor Daniel | Carátula: «Informe de Trabajo Final». Student Outcome: conclusiones del equipo de la TB2 en los dos criterios. |
 | 4.8.68  | 29/11/2026 | Yarleque Ruiz, Cristina Marcela | Capítulo II: tecnología, dispositivos y canales de cada entrevistado en 2.2.2 y sus porcentajes en 2.2.3. |
 | 4.8.69  | 29/11/2026 | Yarleque Ruiz, Cristina Marcela | Capítulo II y Capítulo V: actualización de dispositivos, canales y herramientas tecnológicas de las User Personas y sus segmentos desde las entrevistas de validación. |
+| 4.8.70  | 29/11/2026 | Zavaleta Gutierrez, Rodolfo Martin | Capítulo V: 5.4 y Anexo B con la versión final del video About-the-Product (`about-the-product-sprint-4`, 02:03), su captura y su enlace de YouTube. |
 | 4.8.70  | 29/11/2026 | Yarleque Ruiz, Cristina Marcela | Capítulo II: Brands & Influences de las User Personas desde las entrevistas de validación. |
 | 4.8.71  | 29/11/2026 | Yarleque Ruiz, Cristina Marcela | Capítulo VI: redacción y actualización de las Conclusiones generales del proyecto. |
 
