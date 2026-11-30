@@ -2524,7 +2524,7 @@ En este anexo se reúnen los enlaces a los videos de evidencia que se presentan 
 | Navegación del producto (Sprint 4) | upc-pre-202620-1asi0730-8130-IngesCompanyCC-productnavigation-sprint-4 | [5.2.4.5. Execution Evidence for Sprint Review](#5245-execution-evidence-for-sprint-review) | https://shorturl.at/L4ttL (Website 0:00 - 4:42, Web Application 4:43 - 22:10, RESTful Web Services 22:11 - 26:30) |
 | Entrevistas de validación (Sprint 3) | upc-pre-202620-1asi0730-8130-IngesCompanyCC-validation-sprint-3 | [5.3.2. Registro de Entrevistas](#532-registro-de-entrevistas) | https://youtu.be/inIPauYigW0 |
 | Entrevistas de validación (Sprint 4) | upc-pre-202620-1asi0730-8130-IngesCompanyCC-validation-sprint-4 | [5.3.2. Registro de Entrevistas](#532-registro-de-entrevistas) | https://shorturl.at/RJb7R|
-| About-the-Product | upc-pre-202620-1asi0730-8130-IngesCompanyCC-about-the-product-sprint-4 | [5.4. Video About-the-Product](#54-video-about-the-product) | https://youtu.be/pIhZN9ZCKF0 |
+| About-the-Product | upc-pre-202620-1asi0730-8130-IngesCompanyCC-about-the-product-sprint-4 | [5.4. Video About-the-Product](#54-video-about-the-product) | Microsoft Stream: https://shorturl.at/uu8b6 · YouTube: https://youtu.be/pIhZN9ZCKF0 |
 | About-the-Team | upc-pre-202620-1asi0730-8130-IngesCompanyCC-about-the-team-sprint-3 | [Video About-The-Team](#video-about-the-team) | https://www.youtube.com/watch?v=pE0AvoDX4XY |
 
 ---
