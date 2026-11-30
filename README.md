@@ -263,6 +263,7 @@ u20241f733 &nbsp; &nbsp; Zavaleta Gutierrez, Rodolfo Martin
 | 4.8.82  | 29/11/2026 | Rojas Ambicho, Nestor Daniel | Capítulo V: duración del video About-the-Team. Project Report Collaboration Insights: commits de la entrega TB2 por integrante. |
 | 4.8.83  | 29/11/2026 | Zavaleta Gutierrez, Rodolfo Martin | Capítulo V: la secuencia del proceso de trabajo del video About-the-Team describe el Sprint 4 y las correcciones posteriores a la revisión del AV2. |
 | 4.9.0   | 29/11/2026 | Rojas Ambicho, Nestor Daniel | Versión de la entrega TB2: enlace de Microsoft Stream del video About-the-Team final y commits de la entrega TB2 en Project Report Collaboration Insights. |
+| 4.9.1   | 29/11/2026 | Rojas Ambicho, Nestor Daniel | Anexo A: enlace del video de exposición de la TB2 (`expo-tb2`). |
 
 
 ---
