@@ -2364,11 +2364,11 @@ El video About-The-Team presenta una síntesis del proceso de trabajo desarrolla
 
 Además, el video incluye el testimonio ante cámara de cada participante, quien describe las actividades que realizó, el logro de los outcomes planteados y las competencias que desarrolló durante la experiencia. Estos testimonios aportan una mirada personal y complementan la visión global del trabajo en equipo, y muestran el aprendizaje alcanzado de forma individual y colectiva.
 
-**Duración total:** [00:10:04]
+**Duración total:** [00:11:36]
 
 ### Cuadro de video representativo
 
-[![About-The-Team](https://img.youtube.com/vi/pE0AvoDX4XY/maxresdefault.jpg)](https://www.youtube.com/watch?v=pE0AvoDX4XY)
+[![About-The-Team](../assets/img/chapter5/screenshots/about-the-team-sprint-4.jpg)](https://youtu.be/HmIA9O-sa2c)
 
 *Cuadro representativo del video About-The-Team.*
 
@@ -2389,7 +2389,7 @@ Además, el video incluye el testimonio ante cámara de cada participante, quien
 | Plataforma | URL                                                                                                                                                                                                                                                                                                                      | Uso |
 |------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----|
 | Microsoft Stream | https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f733_upc_edu_pe/IQBeNDq299hNSpRA02HN5jW1AbcEics4_MkcHq4V26kerIA?e=cSbY1Q&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D  | Versión publicada |
-| YouTube | https://www.youtube.com/watch?v=pE0AvoDX4XY                                                                                                                                                                                                                                                                              | Versión incrustada en el Landing Page |
+| YouTube | https://youtu.be/HmIA9O-sa2c |
 
 
 # Bibliografía
@@ -2610,7 +2610,7 @@ En este anexo se reúnen los enlaces a los videos de evidencia que se presentan 
 | Entrevistas de validación (Sprint 3) | upc-pre-202620-1asi0730-8130-IngesCompanyCC-validation-sprint-3 | [5.3.2. Registro de Entrevistas](#532-registro-de-entrevistas) | Microsoft Stream: https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231h117_upc_edu_pe/IQDJAfIdWoNbSriTZiPR585zAY1BmbEPbGyUv3jFS-vgPYU · YouTube: https://youtu.be/inIPauYigW0 |
 | Entrevistas de validación (Sprint 4) | upc-pre-202620-1asi0730-8130-IngesCompanyCC-validation-sprint-4 | [5.3.2. Registro de Entrevistas](#532-registro-de-entrevistas) | https://shorturl.at/FKU1x|
 | About-the-Product | upc-pre-202620-1asi0730-8130-IngesCompanyCC-about-the-product-sprint-4 | [5.4. Video About-the-Product](#54-video-about-the-product) | Microsoft Stream: https://shorturl.at/uu8b6 · YouTube: https://youtu.be/pIhZN9ZCKF0 |
-| About-the-Team | upc-pre-202620-1asi0730-8130-IngesCompanyCC-about-the-team-sprint-3 | [Video About-The-Team](#video-about-the-team) | https://www.youtube.com/watch?v=pE0AvoDX4XY |
+| About-the-Team | upc-pre-202620-1asi0730-8130-IngesCompanyCC-about-the-team-sprint-4 | [Video About-The-Team](#video-about-the-team) | https://youtu.be/HmIA9O-sa2c |
 
 ---
 
