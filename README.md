@@ -1,5 +1,5 @@
 <div align="center">
-    <img src="assets/img/readme/UPC.png" alt="UPC Logo" width="auto" height="120">
+    <img src="report/assets/img/readme/UPC.png" alt="UPC Logo" width="auto" height="120">
 
 Universidad Peruana de Ciencias Aplicadas
 
@@ -292,7 +292,7 @@ Para la entrega AV1 (hasta el 21/09/2026) se creó el repositorio del informe co
 | Yarleque Ruiz, Cristina Marcela | Cris06luna | 16 |
 | Cobades Zamora, Yhoshua Hebert | YhoshuaCZ | 11 |
 
-![Contributors del repositorio del informe - AV1](assets/img/readme/insights/av1-contributors.png)
+![Contributors del repositorio del informe - AV1](report/assets/img/readme/insights/av1-contributors.png)
 
 **Entrega TB1**
 
@@ -308,7 +308,7 @@ La siguiente tabla resume los commits de cada integrante en el repositorio hasta
 
 La siguiente captura muestra los analíticos de colaboración de GitHub (Insights → Contributors) del repositorio del informe para la entrega TB1, con los commits de cada integrante en la rama `main`:
 
-![Contributors del repositorio del informe - TB1](assets/img/readme/insights/tb1-contributors.png)
+![Contributors del repositorio del informe - TB1](report/assets/img/readme/insights/tb1-contributors.png)
 
 **Mejoras aplicadas según la retroalimentación del TB1**
 
@@ -341,7 +341,7 @@ Para la entrega AV2 (10/10/2026 al 15/11/2026) se agregó la sección 5.2.3 Spri
 
 La cantidad de commits cuenta los commits de `main` sin merges desde el 10/10/2026. La captura de *Contributors* de GitHub muestra los commits de todo el proyecto.
 
-![Contributors del repositorio del informe - AV2](assets/img/readme/insights/av2-contributors.png)
+![Contributors del repositorio del informe - AV2](report/assets/img/readme/insights/av2-contributors.png)
 
 **Entrega TB2**
 
@@ -355,7 +355,7 @@ Para la entrega TB2 (16/11/2026 al 29/11/2026) se agregó la sección 5.2.4 Spri
 | Yarleque Ruiz, Cristina Marcela | Cris06luna | 7 |
 | Cobades Zamora, Yhoshua Hebert | YhoshuaCZ | 3 |
 
-![Contributors del repositorio del informe - TB2](assets/img/readme/insights/tb2-contributors.png)
+![Contributors del repositorio del informe - TB2](report/assets/img/readme/insights/tb2-contributors.png)
 
 ## Contenido
 

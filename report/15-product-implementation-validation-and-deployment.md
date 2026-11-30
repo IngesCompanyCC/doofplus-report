@@ -163,7 +163,7 @@ En el Sprint 1 se consideraron cuatro aspectos: la base del Website, la configur
 
 El objetivo de este Sprint fue construir la base del Website y dejar configurado el proyecto de la Web Application. Las tareas se registraron en el board del Sprint 1 en Jira Software.
 
-![Sprint 1 en Jira Software: actividades finalizadas y responsables](../assets/img/chapter5/evidencia/jira-sprint1.png)
+![Sprint 1 en Jira Software: actividades finalizadas y responsables](assets/img/chapter5/evidencia/jira-sprint1.png)
 
 **Enlace al board en Jira:** https://inges-company-cc.atlassian.net/jira/software/projects/UPC/boards/1
 
@@ -215,7 +215,7 @@ Durante el Sprint 1 se creó el repositorio del Website con su navegación, el h
 
 En este Sprint se logró la base del Website, bilingüe (inglés y español), con la barra de navegación, el hero con la propuesta de valor y la tarjeta de estado de lote. La siguiente captura muestra el Website al cierre del Sprint (commit `185d2c0`):
 
-![Website al cierre del Sprint 1](../assets/img/chapter5/screenshots/s1-full.png)
+![Website al cierre del Sprint 1](assets/img/chapter5/screenshots/s1-full.png)
 
 *Figura: Website al cierre del Sprint 1: navegación, hero y selector de idioma.*
 
@@ -278,7 +278,7 @@ En el Sprint 2 se consideraron ocho aspectos: el Website y, en la Web Applicatio
 
 El objetivo del Sprint fue completar el Website y entregar la primera versión de la Web Application. Las tareas se organizaron por User Story; las del Website incluyen la reimplementación de las secciones del Sprint 1 sobre el diseño del capítulo 4. Las tareas se registraron en el board del Sprint 2 en Jira Software.
 
-![Sprint 2 en Jira Software: 64 actividades finalizadas y responsables](../assets/img/chapter5/evidencia/jira-sprint2.png)
+![Sprint 2 en Jira Software: 64 actividades finalizadas y responsables](assets/img/chapter5/evidencia/jira-sprint2.png)
 
 **Enlace al board en Jira:** https://inges-company-cc.atlassian.net/jira/software/projects/UPC/boards/1
 
@@ -568,163 +568,163 @@ En este Sprint se completó el Website, publicada en GitHub Pages, y se implemen
 
 **Website:** https://ingescompanycc.github.io/doofplus-website/
 
-![Hero con la propuesta de valor (US01)](../assets/img/chapter5/sprint2/landing/01-home.png)
+![Hero con la propuesta de valor (US01)](assets/img/chapter5/sprint2/landing/01-home.png)
 
 *Figura: Hero con la propuesta de valor (US01).*
 
-![Acceso por segmento: Choose your workspace (US48)](../assets/img/chapter5/sprint2/landing/02-workspace.png)
+![Acceso por segmento: Choose your workspace (US48)](assets/img/chapter5/sprint2/landing/02-workspace.png)
 
 *Figura: Acceso por segmento: Choose your workspace (US48).*
 
-![Servicios (US02)](../assets/img/chapter5/sprint2/landing/03-services.png)
+![Servicios (US02)](assets/img/chapter5/sprint2/landing/03-services.png)
 
 *Figura: Servicios (US02).*
 
-![Características con acordeón y vista previa (US02)](../assets/img/chapter5/sprint2/landing/04-features.png)
+![Características con acordeón y vista previa (US02)](assets/img/chapter5/sprint2/landing/04-features.png)
 
 *Figura: Características con acordeón y vista previa (US02).*
 
-![Video About the Product (US49)](../assets/img/chapter5/sprint2/landing/05-product.png)
+![Video About the Product (US49)](assets/img/chapter5/sprint2/landing/05-product.png)
 
 *Figura: Video About the Product (US49).*
 
-![Beneficios](../assets/img/chapter5/sprint2/landing/06-benefits.png)
+![Beneficios](assets/img/chapter5/sprint2/landing/06-benefits.png)
 
 *Figura: Beneficios.*
 
-![Planes con toggle mensual/anual (US03)](../assets/img/chapter5/sprint2/landing/07-plans.png)
+![Planes con toggle mensual/anual (US03)](assets/img/chapter5/sprint2/landing/07-plans.png)
 
 *Figura: Planes con toggle mensual/anual (US03).*
 
-![About us: misión y visión (US45)](../assets/img/chapter5/sprint2/landing/08-about.png)
+![About us: misión y visión (US45)](assets/img/chapter5/sprint2/landing/08-about.png)
 
 *Figura: About us: misión y visión (US45).*
 
-![Our Team y video About the Team (US45, US49)](../assets/img/chapter5/sprint2/landing/09-team.png)
+![Our Team y video About the Team (US45, US49)](assets/img/chapter5/sprint2/landing/09-team.png)
 
 *Figura: Our Team y video About the Team (US45, US49).*
 
-![Testimonios](../assets/img/chapter5/sprint2/landing/10-testimonials.png)
+![Testimonios](assets/img/chapter5/sprint2/landing/10-testimonials.png)
 
 *Figura: Testimonios.*
 
-![Preguntas frecuentes (US05)](../assets/img/chapter5/sprint2/landing/11-faq.png)
+![Preguntas frecuentes (US05)](assets/img/chapter5/sprint2/landing/11-faq.png)
 
 *Figura: Preguntas frecuentes (US05).*
 
-![Llamada a la acción final y footer con datos de contacto y redes sociales](../assets/img/chapter5/sprint2/landing/12-contact.png)
+![Llamada a la acción final y footer con datos de contacto y redes sociales](assets/img/chapter5/sprint2/landing/12-contact.png)
 
 *Figura: Llamada a la acción final y footer con datos de contacto y redes sociales.*
 
-![Website en español (US46)](../assets/img/chapter5/sprint2/landing/13-home-es.png)
+![Website en español (US46)](assets/img/chapter5/sprint2/landing/13-home-es.png)
 
 *Figura: Website en español (US46).*
 
-![Términos de Servicio (US47)](../assets/img/chapter5/sprint2/landing/14-terms.png)
+![Términos de Servicio (US47)](assets/img/chapter5/sprint2/landing/14-terms.png)
 
 *Figura: Términos de Servicio (US47).*
 
-![Vista mobile](../assets/img/chapter5/sprint2/landing/15-mobile-home.png)
+![Vista mobile](assets/img/chapter5/sprint2/landing/15-mobile-home.png)
 
 *Figura: Vista mobile.*
 
-![Menú de navegación en mobile (US44)](../assets/img/chapter5/sprint2/landing/16-mobile-menu.png)
+![Menú de navegación en mobile (US44)](assets/img/chapter5/sprint2/landing/16-mobile-menu.png)
 
 *Figura: Menú de navegación en mobile (US44).*
 
 **Web Application:** https://ingescompanycc-frontend.web.app (cuentas de prueba por rol, QA/QC, Producción y Administración, en la sección *Demo access* del README del repositorio).
 
-![Elección de entorno (US06)](../assets/img/chapter5/sprint2/web-app/01-sign-in.png)
+![Elección de entorno (US06)](assets/img/chapter5/sprint2/web-app/01-sign-in.png)
 
 *Figura: Elección de entorno (US06).*
 
-![Verificación con código 2FA (US06)](../assets/img/chapter5/sprint2/web-app/02-two-factor.png)
+![Verificación con código 2FA (US06)](assets/img/chapter5/sprint2/web-app/02-two-factor.png)
 
 *Figura: Verificación con código 2FA (US06).*
 
-![QA/QC · Quality overview (US31)](../assets/img/chapter5/sprint2/web-app/03-qa-overview.png)
+![QA/QC · Quality overview (US31)](assets/img/chapter5/sprint2/web-app/03-qa-overview.png)
 
 *Figura: QA/QC · Quality overview (US31).*
 
-![QA/QC · Quality documents con versiones y aprobación (US09, US12, US13)](../assets/img/chapter5/sprint2/web-app/04-qa-documents.png)
+![QA/QC · Quality documents con versiones y aprobación (US09, US12, US13)](assets/img/chapter5/sprint2/web-app/04-qa-documents.png)
 
 *Figura: QA/QC · Quality documents con versiones y aprobación (US09, US12, US13).*
 
-![QA/QC · Deviation report y evaluación de riesgo (US18)](../assets/img/chapter5/sprint2/web-app/05-qa-deviations.png)
+![QA/QC · Deviation report y evaluación de riesgo (US18)](assets/img/chapter5/sprint2/web-app/05-qa-deviations.png)
 
 *Figura: QA/QC · Deviation report y evaluación de riesgo (US18).*
 
-![QA/QC · Plan CAPA (US19, US20, US21)](../assets/img/chapter5/sprint2/web-app/06-qa-capa.png)
+![QA/QC · Plan CAPA (US19, US20, US21)](assets/img/chapter5/sprint2/web-app/06-qa-capa.png)
 
 *Figura: QA/QC · Plan CAPA (US19, US20, US21).*
 
-![QA/QC · Liberación de lotes con firma electrónica (US54, US08)](../assets/img/chapter5/sprint2/web-app/07-qa-batch-release.png)
+![QA/QC · Liberación de lotes con firma electrónica (US54, US08)](assets/img/chapter5/sprint2/web-app/07-qa-batch-release.png)
 
 *Figura: QA/QC · Liberación de lotes con firma electrónica (US54, US08).*
 
-![QA/QC · Audit trail (US27)](../assets/img/chapter5/sprint2/web-app/08-qa-audit-trail.png)
+![QA/QC · Audit trail (US27)](assets/img/chapter5/sprint2/web-app/08-qa-audit-trail.png)
 
 *Figura: QA/QC · Audit trail (US27).*
 
-![Production · Production overview (US32)](../assets/img/chapter5/sprint2/web-app/09-production-overview.png)
+![Production · Production overview (US32)](assets/img/chapter5/sprint2/web-app/09-production-overview.png)
 
 *Figura: Production · Production overview (US32).*
 
-![Production · Órdenes de producción (US57)](../assets/img/chapter5/sprint2/web-app/10-production-orders.png)
+![Production · Órdenes de producción (US57)](assets/img/chapter5/sprint2/web-app/10-production-orders.png)
 
 *Figura: Production · Órdenes de producción (US57).*
 
-![Production · Lotes con filtros y lote seleccionado (US14, US15, US16)](../assets/img/chapter5/sprint2/web-app/11-production-batches.png)
+![Production · Lotes con filtros y lote seleccionado (US14, US15, US16)](assets/img/chapter5/sprint2/web-app/11-production-batches.png)
 
 *Figura: Production · Lotes con filtros y lote seleccionado (US14, US15, US16).*
 
-![Production · IoT overview con telemetría (US25, US26)](../assets/img/chapter5/sprint2/web-app/12-iot-overview.png)
+![Production · IoT overview con telemetría (US25, US26)](assets/img/chapter5/sprint2/web-app/12-iot-overview.png)
 
 *Figura: Production · IoT overview con telemetría (US25, US26).*
 
-![Production · Equipos y sensores IoT (US23, US37, US38)](../assets/img/chapter5/sprint2/web-app/13-equipment.png)
+![Production · Equipos y sensores IoT (US23, US37, US38)](assets/img/chapter5/sprint2/web-app/13-equipment.png)
 
 *Figura: Production · Equipos y sensores IoT (US23, US37, US38).*
 
-![Production · Incidentes (US56, US22)](../assets/img/chapter5/sprint2/web-app/14-incidents.png)
+![Production · Incidentes (US56, US22)](assets/img/chapter5/sprint2/web-app/14-incidents.png)
 
 *Figura: Production · Incidentes (US56, US22).*
 
-![Administration · Resumen de administración (US50)](../assets/img/chapter5/sprint2/web-app/15-admin-overview.png)
+![Administration · Resumen de administración (US50)](assets/img/chapter5/sprint2/web-app/15-admin-overview.png)
 
 *Figura: Administration · Resumen de administración (US50).*
 
-![Administration · Usuarios y perfiles (US07, US55)](../assets/img/chapter5/sprint2/web-app/16-admin-users.png)
+![Administration · Usuarios y perfiles (US07, US55)](assets/img/chapter5/sprint2/web-app/16-admin-users.png)
 
 *Figura: Administration · Usuarios y perfiles (US07, US55).*
 
-![Administration · Invitación de usuarios (US55)](../assets/img/chapter5/sprint2/web-app/21-admin-invite.png)
+![Administration · Invitación de usuarios (US55)](assets/img/chapter5/sprint2/web-app/21-admin-invite.png)
 
 *Figura: Administration · Invitación de usuarios (US55).*
 
-![Administration · Tareas y colaboración (US40, US41)](../assets/img/chapter5/sprint2/web-app/22-admin-tasks.png)
+![Administration · Tareas y colaboración (US40, US41)](assets/img/chapter5/sprint2/web-app/22-admin-tasks.png)
 
 *Figura: Administration · Tareas y colaboración (US40, US41).*
 
-![Administration · Suscripción y pagos (US51, US52, US53)](../assets/img/chapter5/sprint2/web-app/17-admin-subscription.png)
+![Administration · Suscripción y pagos (US51, US52, US53)](assets/img/chapter5/sprint2/web-app/17-admin-subscription.png)
 
 *Figura: Administration · Suscripción y pagos (US51, US52, US53).*
 
-![Administration · Suscripción y pagos en español](../assets/img/chapter5/sprint2/web-app/18-admin-subscription-es.png)
+![Administration · Suscripción y pagos en español](assets/img/chapter5/sprint2/web-app/18-admin-subscription-es.png)
 
 *Figura: Administration · Suscripción y pagos en español.*
 
-![Registro de la organización (US50)](../assets/img/chapter5/sprint2/web-app/19-register.png)
+![Registro de la organización (US50)](assets/img/chapter5/sprint2/web-app/19-register.png)
 
 *Figura: Registro de la organización (US50).*
 
-![Inicio de sesión en mobile](../assets/img/chapter5/sprint2/web-app/20-mobile-sign-in.png)
+![Inicio de sesión en mobile](assets/img/chapter5/sprint2/web-app/20-mobile-sign-in.png)
 
 *Figura: Inicio de sesión en mobile.*
 
 Video de navegación del producto: upc-pre-202620-1asi0730-8130-IngesCompanyCC-productnavigation-sprint-2 (duración: 11:30), ver en Microsoft Stream: https://shorturl.at/0Cnai. Muestra la navegación del Website y de la Web Application implementados en el Sprint 2.
 
-[![Video de navegación del producto del Sprint 2](../assets/img/chapter5/sprint2/product-navigation-sprint-2.jpg)](https://shorturl.at/0Cnai)
+[![Video de navegación del producto del Sprint 2](assets/img/chapter5/sprint2/product-navigation-sprint-2.jpg)](https://shorturl.at/0Cnai)
 
 *Figura: Cuadro del video de navegación del producto del Sprint 2 (Website).*
 
@@ -815,15 +815,15 @@ En este Sprint se prepararon y publicaron las versiones estables de ambos produc
 - **Website:** la rama `release/v1.0.2` se fusionó en `main` con el tag `v1.0.2`. El Website se publica en GitHub Pages desde `main` en https://ingescompanycc.github.io/doofplus-website/.
 - **Web Application:** la rama `release/v1.0.2` se fusionó en `main` con el tag `v1.0.2`. El repositorio incluye `firebase.json`, que configura Firebase Hosting como Single Page Application, y el script `npm run server:prod`, que publica la Fake API en un Web Service de Render. La Web Application está publicada en Firebase Hosting en https://ingescompanycc-frontend.web.app y la Fake API en Render en https://ingescompanycc-api.onrender.com/api/v1.
 
-![Tag v1.0.2 del Website](../assets/img/chapter5/sprint2/github/release-landing-v1.0.2.png)
+![Tag v1.0.2 del Website](assets/img/chapter5/sprint2/github/release-landing-v1.0.2.png)
 
 *Figura: Tag v1.0.2 del repositorio del Website.*
 
-![Tag v1.0.2 de la Web Application](../assets/img/chapter5/sprint2/github/release-frontend-v1.0.2.png)
+![Tag v1.0.2 de la Web Application](assets/img/chapter5/sprint2/github/release-frontend-v1.0.2.png)
 
 *Figura: Tag v1.0.2 del repositorio de la Web Application.*
 
-![Website publicado](../assets/img/chapter5/evidencia/pages.png)
+![Website publicado](assets/img/chapter5/evidencia/pages.png)
 
 *Figura: Website publicado en GitHub Pages.*
 
@@ -839,19 +839,19 @@ Los cinco integrantes participaron en el Sprint: en el Website, en la Web Applic
 | Angulo Ramírez, Marcelo Martín | Zock2005 | 17 | 3 | 20 |
 | Yarleque Ruiz, Cristina Marcela | Cris06luna | 0 | 6 | 6 |
 
-![Contributors del Website](../assets/img/chapter5/sprint2/github/insights-landing-contributors.png)
+![Contributors del Website](assets/img/chapter5/sprint2/github/insights-landing-contributors.png)
 
 *Figura: Contributors del repositorio del Website.*
 
-![Contributors de la Web Application](../assets/img/chapter5/sprint2/github/insights-frontend-contributors.png)
+![Contributors de la Web Application](assets/img/chapter5/sprint2/github/insights-frontend-contributors.png)
 
 *Figura: Contributors del repositorio de la Web Application.*
 
-![Network del Website](../assets/img/chapter5/sprint2/github/insights-landing-network.png)
+![Network del Website](assets/img/chapter5/sprint2/github/insights-landing-network.png)
 
 *Figura: Network graph del repositorio del Website.*
 
-![Network de la Web Application](../assets/img/chapter5/sprint2/github/insights-frontend-network.png)
+![Network de la Web Application](assets/img/chapter5/sprint2/github/insights-frontend-network.png)
 
 *Figura: Network graph del repositorio de la Web Application.*
 
@@ -894,7 +894,7 @@ En el Sprint 3 se consideraron el Website y la Web Application y, en los RESTful
 
 El objetivo del Sprint fue entregar la primera versión desplegada de los RESTful Web Services. El Sprint Backlog 3 junta tres bloques: las mejoras del Website y de la Web Application hechas desde el 18/10 (T184 a T198), las tareas de los Web Services por Technical Story (T137 a T165) y la autenticación con JWT (TS02, T199 a T201). Una tarea está en *Done* solo cuando su rama se unió a `develop`; lo que no se termine pasa al Sprint 4. Al cierre del Sprint hay 42 tareas en *Done*, 2 en *In-Process* y 3 en *To-do*, con 177 horas estimadas en total.
 
-![Sprint 3 en Jira Software: 20 actividades, 16 finalizadas y 4 en curso, con sus responsables](../assets/img/chapter5/evidencia/jira-sprint3.png)
+![Sprint 3 en Jira Software: 20 actividades, 16 finalizadas y 4 en curso, con sus responsables](assets/img/chapter5/evidencia/jira-sprint3.png)
 
 **Enlace al board en Jira:** https://inges-company-cc.atlassian.net/jira/software/projects/UPC/boards/1
 
@@ -1398,7 +1398,7 @@ Video de navegación del producto: upc-pre-202620-1asi0730-8130-IngesCompanyCC-p
 - **Web Application:** 5:01 - 10:00.
 - **RESTful Web Services (Scalar):** 10:01 - 14:58.
 
-[![Video de navegación del producto del Sprint 3](../assets/img/chapter5/sprint3/product-navigation-sprint-3.jpg)](https://shorturl.at/ct3fQ)
+[![Video de navegación del producto del Sprint 3](assets/img/chapter5/sprint3/product-navigation-sprint-3.jpg)](https://shorturl.at/ct3fQ)
 
 *Figura: Cuadro del video de navegación del producto del Sprint 3 (minuto 7:30, documentos de calidad en la Web Application conectada al API).*
 
@@ -1744,11 +1744,11 @@ En este Sprint la Web Application trabaja solo con los RESTful Web Services: se 
 
 Las siguientes capturas muestran las vistas principales que se implementaron en este Sprint:
 
-![Rechazo de una orden de producción planificada con su motivo](../assets/img/chapter5/sprint4/production-order-rejection.png)
+![Rechazo de una orden de producción planificada con su motivo](assets/img/chapter5/sprint4/production-order-rejection.png)
 
 *Figura: Rechazo de una orden de producción planificada en la Web Application: el jefe de producción escribe el motivo antes de confirmar (US57).*
 
-![Inventario de equipos con el estado de su calibración](../assets/img/chapter5/sprint4/equipment-calibration-not-fit.png)
+![Inventario de equipos con el estado de su calibración](assets/img/chapter5/sprint4/equipment-calibration-not-fit.png)
 
 *Figura: Inventario de equipos en la Web Application: los equipos con la calibración vencida quedan como no aptos y no pueden asociarse a un lote.*
 
@@ -1758,7 +1758,7 @@ Video de navegación del producto: upc-pre-202620-1asi0730-8130-IngesCompanyCC-p
 - **Web Application:** 4:43 - 22:10.
 - **RESTful Web Services (Scalar):** 22:11 - 26:30.
 
-[![Video de navegación del producto del Sprint 4](../assets/img/chapter5/sprint4/product-navigation-sprint-4.jpg)](https://shorturl.at/L4ttL)
+[![Video de navegación del producto del Sprint 4](assets/img/chapter5/sprint4/product-navigation-sprint-4.jpg)](https://shorturl.at/L4ttL)
 
 *Figura: Cuadro del video de navegación del producto del Sprint 4 (minuto 18:50, creación de un lote de demostración en la Web Application).*
 
@@ -2055,7 +2055,7 @@ En el marco de la TB2 se realizaron seis sesiones de validación de las funciona
 | Apellido | Collasos Zotelo |
 | Edad | 64  |
 | Distrito | San Miguel  |
-| Evidencia | ![Entrevista 1 - Segmento 1](../assets/img/chapter5/validation/entrevista-julia-zotelo.jpg) |
+| Evidencia | ![Entrevista 1 - Segmento 1](assets/img/chapter5/validation/entrevista-julia-zotelo.jpg) |
 | Link | https://shorturl.at/FKU1x|
 | Inicio | 00:00 min |
 | Duración | 04:59 min |
@@ -2068,7 +2068,7 @@ En el marco de la TB2 se realizaron seis sesiones de validación de las funciona
 | Apellido | Morocho Pinedo |
 | Edad | 27  |
 | Distrito | Chorrillos  |
-| Evidencia | ![Entrevista 2 - Segmento 1](../assets/img/chapter5/validation/entrevista-mariana-pinedo.jpg) |
+| Evidencia | ![Entrevista 2 - Segmento 1](assets/img/chapter5/validation/entrevista-mariana-pinedo.jpg) |
 | Link | https://shorturl.at/FKU1x|
 | Inicio | 05:00 min |
 | Duración | 04:59 min |
@@ -2081,7 +2081,7 @@ En el marco de la TB2 se realizaron seis sesiones de validación de las funciona
 | Apellido | Aguirre Rodríguez |
 | Edad | 29 |
 | Distrito | Chorrillos|
-| Evidencia | ![Entrevista 3 - Segmento 1](../assets/img/chapter5/validation/entrevista-guillermo-rodiguez.jpg) |
+| Evidencia | ![Entrevista 3 - Segmento 1](assets/img/chapter5/validation/entrevista-guillermo-rodiguez.jpg) |
 | Link | https://shorturl.at/FKU1x|
 | Inicio | 10:00 min |
 | Duración | 04:58 min |
@@ -2096,7 +2096,7 @@ En el marco de la TB2 se realizaron seis sesiones de validación de las funciona
 | Apellido | Valle Vega |
 | Edad | 68 |
 | Distrito | Cercado de Arequipa  |
-| Evidencia | ![Entrevista 1 - Segmento 2](../assets/img/chapter5/validation/entrevista-alberto-vega.jpg) |
+| Evidencia | ![Entrevista 1 - Segmento 2](assets/img/chapter5/validation/entrevista-alberto-vega.jpg) |
 | Link | https://shorturl.at/FKU1x|
 | Inicio | 14:58 min |
 | Duración | 04:59 min |
@@ -2109,7 +2109,7 @@ En el marco de la TB2 se realizaron seis sesiones de validación de las funciona
 | Apellido | Alanya Mercado |
 | Edad | 35  |
 | Distrito | Cercado de Lima  |
-| Evidencia | ![Entrevista 2 - Segmento 2](../assets/img/chapter5/validation/entrevista-mariela-mercado.jpg) |
+| Evidencia | ![Entrevista 2 - Segmento 2](assets/img/chapter5/validation/entrevista-mariela-mercado.jpg) |
 | Link | https://shorturl.at/FKU1x|
 | Inicio | 19:58 min |
 | Duración | 04:59 min |
@@ -2122,7 +2122,7 @@ En el marco de la TB2 se realizaron seis sesiones de validación de las funciona
 | Apellido | Cruz |
 | Edad | 23 |
 | Distrito | Chorrillos |
-| Evidencia | ![Entrevista 3 - Segmento 2](../assets/img/chapter5/validation/entrevista-jorge-cruz.jpg) |
+| Evidencia | ![Entrevista 3 - Segmento 2](assets/img/chapter5/validation/entrevista-jorge-cruz.jpg) |
 | Link | https://shorturl.at/FKU1x|
 | Inicio | 24:58 min |
 | Duración | 04:59 min |
@@ -2330,7 +2330,7 @@ El video About-the-Product está dirigido a los visitantes del Website que quier
 
 **Duración:** 00:02:03
 
-[![Video About-the-Product](../assets/img/chapter5/screenshots/about-the-product-sprint-4.jpg)](https://youtu.be/pIhZN9ZCKF0)
+[![Video About-the-Product](assets/img/chapter5/screenshots/about-the-product-sprint-4.jpg)](https://youtu.be/pIhZN9ZCKF0)
 
 - **Microsoft Stream:** https://shorturl.at/uu8b6
 - **YouTube:** https://youtu.be/pIhZN9ZCKF0

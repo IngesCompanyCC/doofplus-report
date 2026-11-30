@@ -23,7 +23,7 @@ input-files:
 
 output-file: build/upc-pre-202620-1asi0730-8130-IngesCompanyCC-report.pdf
 
-# README.md uses assets/... and the chapters use ../assets/...
+# README.md uses report/assets/... and the chapters use assets/...
 resource-path:
   - .
   - report

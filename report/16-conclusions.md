@@ -36,7 +36,7 @@ Además, el video incluye el testimonio ante cámara de cada participante, quien
 
 ### Cuadro de video representativo
 
-[![About-The-Team](../assets/img/chapter5/screenshots/about-the-team-sprint-4.jpg)](https://youtu.be/HmIA9O-sa2c)
+[![About-The-Team](assets/img/chapter5/screenshots/about-the-team-sprint-4.jpg)](https://youtu.be/HmIA9O-sa2c)
 
 *Cuadro representativo del video About-The-Team.*
 
