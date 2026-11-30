@@ -12,18 +12,18 @@ css:
 
 input-files:
   - README.md
-  - docs/chapter1.md
-  - docs/chapter2.md
-  - docs/chapter3.md
-  - docs/chapter4.md
-  - docs/chapter5.md
+  - report/11-introduction.md
+  - report/12-requirements-elicitation-and-analysis.md
+  - report/13-requirements-specification.md
+  - report/14-product-design.md
+  - report/15-product-implementation-validation-and-deployment.md
 
 output-file: build/upc-pre-202620-1asi0730-8130-IngesCompanyCC-report.pdf
 
 # README.md uses assets/... and the chapters use ../assets/...
 resource-path:
   - .
-  - docs
+  - report
 
 # Marks the README cover and inserts the table of contents.
 filters:
