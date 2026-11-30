@@ -1630,7 +1630,7 @@ El objetivo del Sprint es completar, asegurar y probar los RESTful Web Services 
 | — | Tareas técnicas | T210 | Platform: pruebas de Manufacturing, IoT Monitoring y Organizations | Pruebas unitarias con xUnit de los value objects y aggregates de esos bounded contexts. | 4 | Yarleque Ruiz, Cristina Marcela | Done |
 | — | Tareas técnicas | T211 | Web App: quitar la Fake API y actualizar el README | Quitar json-server, su base de datos de ejemplo y sus scripts, y documentar la conexión con los RESTful Web Services. | 4 | Yarleque Ruiz, Cristina Marcela | Done |
 | — | Tareas técnicas | T212 | Platform y Web App: release y despliegue final | Publicar las versiones finales de los RESTful Web Services en Render y de la Web Application en Firebase Hosting. | 4 | Rojas Ambicho, Nestor Daniel | Done |
-| — | Tareas técnicas | T213 | Website: videos finales y release | Incrustar los videos finales About-the-Product y About-the-Team en el Website y publicar su versión final en GitHub Pages. | 4 | Rojas Ambicho, Nestor Daniel | To-do |
+| — | Tareas técnicas | T213 | Website: videos finales y release | Incrustar los videos finales About-the-Product y About-the-Team en el Website y publicar su versión final en GitHub Pages. | 4 | Rojas Ambicho, Nestor Daniel | Done |
 | — | Tareas técnicas | T218 | Platform: rechazo de una orden de producción con su motivo | Rechazar una orden de producción planificada con su motivo en el sub-recurso /rejections. | 4 | Zavaleta Gutierrez, Rodolfo Martin | Done |
 | — | Tareas técnicas | T219 | Platform: pruebas unitarias y de integración de Manufacturing | Pruebas de los value objects y del ciclo de vida de lotes y órdenes, y pruebas por HTTP de los endpoints de lotes, órdenes y materias primas; un comando sobre un registro inexistente responde 404. | 6 | Zavaleta Gutierrez, Rodolfo Martin | Done |
 | — | Tareas técnicas | T220 | Web App: rechazo de una orden de producción con su motivo | Rechazar desde la lista y el detalle de órdenes una orden planificada, con su motivo, mediante POST /api/v1/production-orders/{productionOrderId}/rejections, y mostrar el estado Rechazada con el motivo. | 4 | Cobades Zamora, Yhoshua Hebert | Done |
@@ -1653,6 +1653,10 @@ En el Sprint 4 se trabajó siguiendo GitFlow: una feature branch por cambio, int
 | IngesCompanyCC/doofplus-web-application | develop | `dfb21d4` | Merge branch 'feature/remove-fake-api' into develop | — | 29/11/2026 |
 | IngesCompanyCC/doofplus-web-application | feature/reject-production-order | `51fdef0` | feat(manufacturing): reject a planned production order with its reason | — | 29/11/2026 |
 | IngesCompanyCC/doofplus-web-application | develop | `8620cd8` | Merge branch 'feature/reject-production-order' into develop | — | 29/11/2026 |
+| IngesCompanyCC/doofplus-website | feature/final-about-videos | `2faea0a` | feat(videos): embed the final about-the-product and about-the-team videos | — | 29/11/2026 |
+| IngesCompanyCC/doofplus-website | develop | `10da847` | Merge branch 'feature/final-about-videos' into develop | — | 29/11/2026 |
+| IngesCompanyCC/doofplus-website | release/v4.0.0 | `349c6df` | chore(release): prepare version 4.0.0 | — | 29/11/2026 |
+| IngesCompanyCC/doofplus-website | main | `580757c` | Merge branch 'release/v4.0.0' into main | — | 29/11/2026 |
 | IngesCompanyCC/doofplus-web-application | release/v3.0.0 | `c163647` | chore(release): prepare version 3.0.0 | — | 29/11/2026 |
 | IngesCompanyCC/doofplus-web-application | main | `6f77789` | Merge branch 'release/v3.0.0' into main | — | 29/11/2026 |
 
@@ -1908,6 +1912,7 @@ En este Sprint se publicaron las siguientes versiones, siguiendo GitFlow:
 
 - **RESTful Web Services:** `hotfix/v1.1.1` (25/11/2026) se fusionó en `main` y en `develop`, con el tag `v1.1.1`: el sign-up deja de tomar el rol y la organización que envía el cliente. Al cierre del Sprint se publicó `release/v2.0.0` (29/11/2026), con el tag `v2.0.0`: rutas sin verbos, token JWT en todos los endpoints salvo los públicos, CORS restringido a los productos de la solución, secreto JWT obligatorio, OpenAPI con la versión del proyecto y `https`, fachada de Organizations, historial de calibraciones y mantenimientos, rechazo de órdenes de producción y 233 pruebas automatizadas. El API se publica como contenedor Docker en Render desde `main`, con la base de datos MySQL en Railway. URL: https://doofplus-platform-aw.onrender.com/scalar
 - **Web Application:** `release/v3.0.0` (29/11/2026) se fusionó en `main` y en `develop`, con el tag `v3.0.0`: usa las rutas en plural de los RESTful Web Services `v2.0.0`, ya no incluye la Fake API y permite rechazar una orden de producción. Después se publicó `hotfix/v3.0.1` (29/11/2026), con las cuentas de prueba de cada entorno en el README. Se publica en Firebase Hosting. URL: https://ingescompanycc-frontend.web.app
+- **Website:** `release/v4.0.0` (29/11/2026) se fusionó en `main` y en `develop`, con el tag `v4.0.0`: los reproductores About-the-Product y About-the-Team muestran los videos finales de la TB2. Se publica en GitHub Pages desde `main`. URL: https://ingescompanycc.github.io/doofplus-website/.
 
 #### 5.2.4.8. Team Collaboration Insights during Sprint
 
