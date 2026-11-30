@@ -214,6 +214,7 @@
 | 4.9.1   | 29/11/2026 | Rojas Ambicho, Nestor Daniel | Anexo A: enlace del video de exposición de la TB2 (`expo-tb2`). |
 | 4.9.2   | 29/11/2026 | Rojas Ambicho, Nestor Daniel | Anexo A: enlace de Microsoft Stream del video de exposición de la TB2. |
 | 4.9.3   | 30/11/2026 | Rojas Ambicho, Nestor Daniel | Exportación a PDF: el encabezado de cada página muestra el curso 1ASI0730 - Aplicaciones Web. |
+| 5.0.0   | 30/11/2026 | Cobades Zamora, Yhoshua Hebert | Cambio incompatible (BREAKING CHANGE): estructura Docs-as-Code, como en el informe de Open Source: carátula, Registro de Versiones, Collaboration Insights y Student Outcome en `report/front-matter/`; capítulos, conclusiones y bibliografía en archivos numerados de `report/`; anexos en `report/annexes/` e imágenes en `report/assets/`. El `README.md` queda con la lista «Contenido» enlazada y el PDF exportado tiene el mismo contenido; las ramas abiertas antes de este cambio deben pasar sus ediciones a las nuevas rutas. |
 
 
 ---
