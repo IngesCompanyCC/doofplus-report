@@ -2039,7 +2039,7 @@ Durante las tareas se anota, para cada una: si la completó, cuánto tardó, dó
 
 ### 5.3.2. Registro de Entrevistas
 
-En el marco de la TB2 se realizaron cinco sesiones de validación de las funcionalidades implementadas hasta el Sprint 4, con representantes de los dos segmentos objetivo, con la Web Application publicada en pantalla compartida.
+En el marco de la TB2 se realizaron seis sesiones de validación de las funcionalidades implementadas hasta el Sprint 4, con representantes de los dos segmentos objetivo, con la Web Application publicada en pantalla compartida.
 
 **Segmento: Especialista de Aseguramiento y Control de Calidad (QA/QC)**
 
@@ -2068,6 +2068,19 @@ En el marco de la TB2 se realizaron cinco sesiones de validación de las funcion
 | Inicio | 05:00 min |
 | Duración | 04:59 min |
 | Resumen | Mariana Morocho, profesional del área de Calidad, participó en una entrevista realizada por Cobades Zamora, Yhoshua Hebert el 28/11/2026 por videollamada, con la aplicación DoofPlus compartida en pantalla. Mariana completó las tareas asignadas: en el flujo QA-1 ingresó a DoofPlus y accedió al entorno de QA/QC; en el flujo QA-2 buscó procedimientos y revisó versiones vigentes de documentación de calidad; en el flujo QA-3 revisó una desviación y el seguimiento de las acciones CAPA asociadas; y en el flujo QA-6 revisó la trazabilidad de un lote y realizó su liberación. Mariana consideró que la plataforma puede ser una buena opción para la gestión de calidad, pero señaló que algunos procesos podrían ser más intuitivos para usuarios nuevos. Indicó que la diferenciación entre ciertos elementos del resumen de calidad debería ser más clara y recomendó contar con tutoriales o guías paso a paso para facilitar la comprensión de funcionalidades complejas. |
+
+| Número | 3 |
+|---------|--------|
+| **Campo** | **Información** |
+| Nombre | [NOMBRE] |
+| Apellido | [APELLIDOS] |
+| Edad | [EDAD] |
+| Distrito | [DISTRITO] |
+| Evidencia | ![Entrevista 3 - Segmento 1](../assets/img/chapter5/validation/[ARCHIVO-DE-LA-CAPTURA].jpg) |
+| Link | [ENLACE DE STREAM DEL VIDEO DE VALIDACIÓN] |
+| Inicio | [MM:SS] min |
+| Duración | [MM:SS] min |
+| Resumen | [QUIÉN ES, QUIÉN LA ENTREVISTÓ Y CUÁNDO, CÓMO (VIDEOLLAMADA O PRESENCIAL), TAREAS QUE COMPLETÓ, QUÉ VALORÓ Y QUÉ PROBLEMAS ENCONTRÓ] |
 
 **Segmento: Jefe o Supervisor de Producción Farmacéutica**
 
