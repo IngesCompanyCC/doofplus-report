@@ -262,6 +262,7 @@ u20241f733 &nbsp; &nbsp; Zavaleta Gutierrez, Rodolfo Martin
 | 4.8.81  | 29/11/2026 | Rojas Ambicho, Nestor Daniel | Capítulo V: 5.3.2 con los datos corregidos de la tercera entrevista de QA/QC; 5.3.3 con los 14 problemas en la tabla resumen. Conclusiones y recomendaciones contrastadas con las seis sesiones de validación. |
 | 4.8.82  | 29/11/2026 | Rojas Ambicho, Nestor Daniel | Capítulo V: duración del video About-the-Team. Project Report Collaboration Insights: commits de la entrega TB2 por integrante. |
 | 4.8.83  | 29/11/2026 | Zavaleta Gutierrez, Rodolfo Martin | Capítulo V: la secuencia del proceso de trabajo del video About-the-Team describe el Sprint 4 y las correcciones posteriores a la revisión del AV2. |
+| 4.9.0   | 29/11/2026 | Rojas Ambicho, Nestor Daniel | Versión de la entrega TB2: enlace de Microsoft Stream del video About-the-Team final y commits de la entrega TB2 en Project Report Collaboration Insights. |
 
 
 ---
@@ -345,9 +346,9 @@ Para la entrega TB2 (16/11/2026 al 29/11/2026) se agregó la sección 5.2.4 Spri
 
 | Team Member | GitHub Username | Commits |
 |---|---|:---:|
-| Rojas Ambicho, Nestor Daniel | danRO-20 | 30 |
+| Rojas Ambicho, Nestor Daniel | danRO-20 | 34 |
+| Zavaleta Gutierrez, Rodolfo Martin | gutierrezrodolfo360-bit | 22 |
 | Angulo Ramírez, Marcelo Martín | Zock2005 | 20 |
-| Zavaleta Gutierrez, Rodolfo Martin | gutierrezrodolfo360-bit | 20 |
 | Yarleque Ruiz, Cristina Marcela | Cris06luna | 7 |
 | Cobades Zamora, Yhoshua Hebert | YhoshuaCZ | 3 |
 
