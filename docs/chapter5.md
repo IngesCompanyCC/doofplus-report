@@ -1738,6 +1738,16 @@ En este Sprint la Web Application trabaja solo con los RESTful Web Services: se 
 - **Web Application:** https://ingescompanycc-frontend.web.app
 - **RESTful Web Services (Scalar):** https://doofplus-platform-aw.onrender.com/scalar
 
+Las siguientes capturas muestran las vistas principales que se implementaron en este Sprint:
+
+![Rechazo de una orden de producción planificada con su motivo](../assets/img/chapter5/sprint4/production-order-rejection.png)
+
+*Figura: Rechazo de una orden de producción planificada en la Web Application: el jefe de producción escribe el motivo antes de confirmar (US57).*
+
+![Inventario de equipos con el estado de su calibración](../assets/img/chapter5/sprint4/equipment-calibration-not-fit.png)
+
+*Figura: Inventario de equipos en la Web Application: los equipos con la calibración vencida quedan como no aptos y no pueden asociarse a un lote.*
+
 Video de navegación del producto: upc-pre-202620-1asi0730-8130-IngesCompanyCC-productnavigation-sprint-4 (duración: 26:30), ver en Microsoft Stream: https://shorturl.at/L4ttL. Muestra la navegación de los tres productos en este orden:
 
 - **Website:** 0:00 - 4:42.
